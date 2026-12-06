@@ -1,0 +1,10 @@
+# Verification and figure scripts
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.8
+# Calculation scripts (structure generation and static energies)
+ase==3.29.0
+mace-torch==0.3.16
+chgnet==0.4.2
+torch==2.10.0
