@@ -1,11 +1,14 @@
 # HESS Discovery
 
-Code and data for the manuscript-consistent high-entropy carbide discovery
-workflow. The current repository implements the sequential Eq. (1)-(5)
-candidate-selection operator used in the revised paper, not the retired
-posterior/coverage weighted composite score.
+The [V10 manuscript and Supplementary Materials](manuscript/v10/compiled_pdfs/)
+accompany *Basin-guided joint selection of higher-order carbides: host formation
+and matrix-cation incorporation*. See the [V10 data and reproduction guide](supplementary_data/v10/)
+for the submitted tables, frozen scores, checkpoint, validation and figure scripts.
 
-## Manuscript Workflow
+## Earlier repository workflow
+
+The sections below describe the earlier implementation and its checkpoints.
+For the analysis in V10, use the archived inputs and commands linked above.
 
 ### 1. GNN EFA Prediction
 
@@ -103,9 +106,8 @@ benchmark.
 
 ## Supplementary Data Archives
 
-The submission-ready Supplementary Data 1-4 ZIP archives are mirrored in
-`supplementary_data/` for repository-level reproducibility of the submitted
-data packages.
+The four ZIP files directly under `supplementary_data/` accompany the earlier
+submission. The V10 materials are in [supplementary_data/v10/](supplementary_data/v10/).
 
 Supplementary Data 4 contains the 22-composition HEC6 EFA summary and
 representative AFLOW-POCC/VASP inputs/scripts. It does not contain the

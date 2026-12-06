@@ -1,0 +1,52 @@
+{
+  "description": "Measured XRD scans with the original SEM, EDS and SPS panels.",
+  "raw_counts_unchanged": true,
+  "raw_angles_unchanged": true,
+  "normalization": "Divide every intensity by its raw maximum between 34 and 36 degrees (matrix 111). No background subtraction, smoothing or resampling.",
+  "main_figure_2": {
+    "SEM_source": "experimental_grid_original.png",
+    "SEM_crops": "[780,86+605*i,1417,635+605*i]; i=0..5 for Re,Y,Sc,ReSc,ScY,ReY",
+    "SEM_scale_bars": {
+      "main_length_pixels": 104,
+      "main_micrometres": 30,
+      "inset_length_pixels": 83,
+      "inset_micrometres": 5,
+      "display": "Source-calibrated bar lengths preserved. White bars and labels redrawn on small black annotation backgrounds."
+    },
+    "preserved_EDS_source_pixel_rectangle": [
+      5140,
+      340,
+      8180,
+      8460
+    ]
+  },
+  "figure_S18": {
+    "layout": "Two pages, three samples per page; capital panel labels.",
+    "preserved_SPS_and_SEM_source_pixel_rectangle": [
+      0,
+      0,
+      1417,
+      3686
+    ],
+    "ScY_SPS_source": "Erik_HEC10_Characterization_2026.pdf, page 3",
+    "ScY_SPS_display": "Original curve graphics cropped to the original data limits. Existing numeric axes and Fixed pressure annotation re-typeset at readable size; no trace digitization or recalculation."
+  },
+  "inputs": {
+    "experimental_grid_original.png": "cfddb148a84caa6bd7d4e42f1b9f45a1cb9612423eb3d52424c8992144cbf9de",
+    "figure2_original.png": "f22ecebbdb8784ce08e347eb9719d9d41fa8da8a4b8b1c4d93af9791c4d6c1f5",
+    "sources/Erik_HEC10_Characterization_2026.pdf": "a8d69e0af9fdac8b0047626b24f18c76c93ef02984826dd67bd00392ca7a14c7",
+    "raw_xrd/HEC8+Re.xy": "f2d3bf1a291c7b37bd8bc38ca52ba6d033c0acf7bd349eb5f342286cd1875245",
+    "raw_xrd/HEC8+Sc.xy": "fa5baa5be1e2b80c130c3902ceb84cf409fd0763842ca702f286f56a097904c3",
+    "raw_xrd/HEC8+Sc+Re.xy": "64151926de3cf1b02f25bc3d6494ea7ed5d58beef4d799135475e9170d2c43c3",
+    "raw_xrd/HEC8+Y+Re.xy": "87aab67f09bb8ccd8f0dc0f242ce40d07f71dd0dafb4966ff915c575e70aca28",
+    "raw_xrd/HEC8+Y.xy": "fce7e6b157b8d73d17a0aea55ee47a9301d5bd6bb6ea26265a222ce6b39a104c",
+    "raw_xrd/HEC8+Sc+Y.xy": "3d4da0ed4b825b81bdf0d31fcd947998634393389c7158a83873abb19aef159a"
+  },
+  "outputs": {
+    "figure2_current.pdf": "13b1978bec847b11b627f8065ffbe2f2bc840b64f92eeba80e1daaa532f09f79",
+    "figS_full_experimental_grid_part1.pdf": "9a593704d4129a3c5188e43a1b8c3aa5d9836504e2fa8cecf968824a1cda7e3c",
+    "figS_full_experimental_grid_part2.pdf": "b13baef6254487a0985288a24433f7769f68d74623bace4dd72e5f7861ff7355",
+    "figS_hec9_xrd_current.pdf": "6ac3450f1b2541607bc7a8500f5a8906a570b4bdfaf87919cd81b7dfc8eef49f",
+    "S29_full_and_low_angle_raw_counts.pdf": "659f27c2de6a8ca5120c96697cdd1c696cdccb3eee9634839fbb6119707cf306"
+  }
+}

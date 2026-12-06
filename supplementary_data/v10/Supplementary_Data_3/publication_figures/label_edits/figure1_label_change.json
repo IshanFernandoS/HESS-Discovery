@@ -1,0 +1,20 @@
+{
+  "change": {
+    "from": "HEC8 Backbone",
+    "to": "HEC8 base composition"
+  },
+  "source_sha256": "893c8bb95240e7054e01c1f408fa5a6f9af2a5c4a2d4ff3e3f23168a8ccb6026",
+  "output_sha256": "bea33c006a16ad298f02b499a9e7cbe49a74d29a305e2a8b3cd4dab565042b9b",
+  "label_rectangle_points": [
+    30.7,
+    292.5,
+    147.0,
+    303.2
+  ],
+  "render_scale": 3,
+  "changed_pixels": 3537,
+  "changed_pixels_outside_label": 0,
+  "metadata_preserved": true,
+  "embedded_attachments_preserved": true,
+  "numerical_data_unchanged": true
+}

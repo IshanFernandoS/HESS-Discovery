@@ -1,0 +1,37 @@
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Computational ranking and measured matrix-cation incorporation across experimental and literature carbides.} Fixed raw GNN-predicted EFA and joint-selection frequency are shown with the reported retention ratio and normalized effective cation number, $N_{\mathrm{eff}}/n$. Ranks are pooled across the eleven distinct measured nominal chemistries, not the full 3,301-composition screening universe; rank~1 denotes the highest score, and score ties receive average ranks. Kong25 and Su23 are separate reports of the same nominal chemistry and therefore share computational scores and ranks. Joint frequency $f$ is the fraction of 1,600 threshold pairs selecting the composition, not a predicted retention fraction. Ranking by $f$ and by $I=(f-f_0)/(1-f_0)$ is identical. Measurements and source scopes are those reported in Table~\ref{tab:retention_cohort} and Section~S17; exact chemistry identities are listed in Table~\ref{tab:figure4_external_diagnostics}.}
+\label{tab:composition_ranking_measured_outcomes}
+\begingroup
+\small\linespread{1.0}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Source / sample & \makecell{Raw\ GNN-EFA} & \makecell{EFA\\rank} & \makecell{Joint\\frequency $f$} & \makecell{Joint\\rank} & \makecell{Retention\\ratio} & $N_{\mathrm{eff}}/n$ \\
+\midrule
+HEC9 Re & 37.98 & 2 & 0.949375 & 1 & 0.621 & 0.986 \\
+HEC9 Sc & 36.65 & 7 & 0.864375 & 2 & 0.540 & 0.981 \\
+Wang20 no Cr (HEC8) & 37.87 & 3 & 0.858750 & 3 & 0.816 & 0.996 \\
+HEC10 Re+Sc & 36.84 & 6 & 0.729375 & 4 & 0.200 & 0.926 \\
+Wang20 CrMo (HEC8) & 37.34 & 4 & 0.599375 & 5 & 0.480 & 0.973 \\
+Wang20 CrW (HEC8) & 36.90 & 5 & 0.412500 & 6 & 0.464 & 0.971 \\
+Kong25 (HEC5) & 38.93 & 1 & 0.117500 & 7 & 0.291$^{\dagger}$ & 0.920 \\
+Su23 (HEC5) & 38.93 & 1 & 0.117500 & 7 & 0.1935$^{\dagger}$ & 0.904 \\
+HEC10 Re+Y & 30.26 & 9 & 0.098750 & 8 & 0.040$^{*}$ & 0.890 \\
+HEC9 Y & 29.15 & 10 & 0.000000 & 10 & 0.000$^{*}$ & 0.886 \\
+HEC10 Sc+Y & 28.97 & 11 & 0.000000 & 10 & 0.010$^{*}$ & 0.903 \\
+Wang22 (HEC5) & 34.44 & 8 & 0.000000 & 10 & $\simeq$0.125$^{\dagger}$ & --- \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+EFA is expressed in $(\mathrm{eV}\,\mathrm{atom}^{-1})^{-1}$. Frequencies retain the exact six-decimal values on the 1,600-point grid; all ranks use unrounded scores. The three zero-frequency chemistries share average joint rank~10.\\
+$^{\dagger}$Kong25, Su23 and Wang22 use source-defined Cr-specific ratios rather than complete-vector minima. Kong25 and Su23 evenness values use separately reported local cation vectors, not the same sampling summaries as the Cr-retention entries. Wang22 lacks an eligible complete vector, so its evenness is not calculated.\\
+$^{*}$Y measurements are at or near EDS background; the original numerical ratios are retained without asserting precise zero or analytically resolved differences. These local matrix ratios are not whole-sample elemental recovery fractions. Retention and evenness are complementary summaries of the same composition evidence, not independent experimental confirmations.
+\end{minipage}
+\endgroup
+\end{table}
+\FloatBarrier

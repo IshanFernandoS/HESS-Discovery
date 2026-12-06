@@ -1,0 +1,2 @@
+# Preserve the bytes of supplied release assets across checkouts.
+* -text

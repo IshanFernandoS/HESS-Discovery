@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{\textbf{Fixed Filter-1/Filter-2 ablation comparison.} Apparent phase values use the 45 labelled records in the released phase table; archived study-held-out values are reproduced separately. Candidate counts use the fixed reference cut and 3,301-composition pool. Retention correlations are exploratory and share source, order and chemistry dependence.}
+\label{tab:filter_ablation}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{llll}
+\toprule
+Pipeline or endpoint & Cohort & Metric & Value \\
+\midrule
+Filter 1 only & 45 labelled records (apparent) & AUROC & 0.951 \\
+EFA only & 45 labelled records (apparent) & AUROC & 0.940 \\
+Sequential & 45 labelled records (apparent) & AUROC & 0.943 \\
+Filter 1 only & study-held-out archive & balanced accuracy / single retention / multiphase rejection & 0.698 / 0.449 / 0.947 \\
+Filter 1 only & order-6 archive & phase AUROC & 0.807 \\
+EFA only & order-6 archive & phase AUROC & 0.829 \\
+Sequential & order-6 archive & phase AUROC & 0.904 \\
+Filter 1 only & 3,301 candidates & selected / reduction & 993 / 0.699 \\
+EFA only & 3,301 candidates; own threshold & selected / reduction & 1231 / 0.627 \\
+Sequential & 3,301 candidates & selected / reduction & 498 / 0.849 \\
+EFA only, matched budget & 3,301 candidates & overlap with sequential & 201 / 498 selected \\
+Retention & new samples & $r\_{\min}$ Spearman & 0.986 joint index \\
+Retention & pooled cohort & $r\_{\min}$ Spearman & 0.910 joint index \\
+Retention & literature only & $r\_{\min}$ Spearman & 0.986 joint index \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

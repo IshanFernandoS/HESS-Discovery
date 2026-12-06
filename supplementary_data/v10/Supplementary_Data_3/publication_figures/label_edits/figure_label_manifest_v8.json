@@ -1,0 +1,111 @@
+{
+  "scope": "Terminology-only labels; scientific data and images unchanged.",
+  "files": [
+    {
+      "relative_path": "figures/figS_retention_spreads20261017.pdf",
+      "source_sha256": "b1afc0b744d2a0145b87e224bc09c2904f0d2b939e7e4b6f25ac5a5f011ed383",
+      "output_sha256": "9900de2f2ee4745bf54a9a97251d8fa03b9f8d99978a22b0c748218394a11a89",
+      "operations": [
+        {
+          "old": "New specimens",
+          "new": "New samples"
+        },
+        {
+          "old": "6 specimens",
+          "new": "6 samples"
+        }
+      ],
+      "label_rectangles_points": [
+        [
+          30.101575088500976,
+          11.820159149169921,
+          96.33167724609375,
+          22.817559051513673
+        ],
+        [
+          30.101575088500976,
+          28.468194198608398,
+          77.2894790649414,
+          38.3475959777832
+        ]
+      ],
+      "render_comparison_scale": 3,
+      "changed_pixels": 3110,
+      "changed_pixels_outside_label_rectangles": 0,
+      "metadata_preserved": true,
+      "embedded_attachments_preserved": true
+    },
+    {
+      "relative_path": "figures/figS_filter1_relationships20261018.pdf",
+      "source_sha256": "5e259abf142b640996dca813854988300bcf550c4c37688ecac81463b692dada",
+      "output_sha256": "a9f4cb770f71ec622824065ba1cb197633e8015fdcb23352a4d5a58291148363",
+      "operations": [
+        {
+          "old": "New specimens",
+          "new": "New samples"
+        }
+      ],
+      "label_rectangles_points": [
+        [
+          96.0241195678711,
+          12.521708679199218,
+          153.78582458496095,
+          22.17750816345215
+        ]
+      ],
+      "render_comparison_scale": 3,
+      "changed_pixels": 1466,
+      "changed_pixels_outside_label_rectangles": 0,
+      "metadata_preserved": true,
+      "embedded_attachments_preserved": true
+    },
+    {
+      "relative_path": "figures/figS06_composition_paths.pdf",
+      "source_sha256": "669a4a3d7ad22bccf903a00802c347e3689d413d38f9366489761f02dea745c2",
+      "output_sha256": "c78f5c0dd5981ab161f358c8d8740ced6f1c4296510d49018a302ea41b9592d3",
+      "operations": [
+        {
+          "old": "Mo\u2013V\u2013W\nbackbone",
+          "new": "Mo\u2013V\u2013W\nbase\ncomposition"
+        }
+      ],
+      "label_rectangles_points": [
+        [
+          232.0,
+          220.0,
+          275.0,
+          249.0
+        ]
+      ],
+      "render_comparison_scale": 3,
+      "changed_pixels": 2982,
+      "changed_pixels_outside_label_rectangles": 0,
+      "metadata_preserved": true,
+      "embedded_attachments_preserved": true
+    },
+    {
+      "relative_path": "figures/figure4_current.pdf",
+      "source_sha256": "fa70c85cef1bccfcaaab7e0aed01400f53eaa6cec55fd5cd72cd1fe598259a3b",
+      "output_sha256": "a742e730a0fa9f64215b08af3aaa277ed63e2d758873ecd16460e9d3076e2031",
+      "operations": [
+        {
+          "old": "Excluded Specimen",
+          "new": "Excluded sample"
+        }
+      ],
+      "label_rectangles_points": [
+        [
+          372.0,
+          84.0,
+          391.5,
+          213.0
+        ]
+      ],
+      "render_comparison_scale": 3,
+      "changed_pixels": 6618,
+      "changed_pixels_outside_label_rectangles": 0,
+      "metadata_preserved": true,
+      "embedded_attachments_preserved": true
+    }
+  ]
+}

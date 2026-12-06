@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Rank associations between screening scores and measured matrix-cation composition.} Entries are Spearman correlations calculated using identical observations for each score within a row, with average ranks assigned to ties. The EFA-only control averages selection across 40 within-order retained-fraction cutoffs without Filter~1. Compositional evenness is $N_{\mathrm{eff}}/n$ and derives from the same composition measurements rather than independent experiments. Cohorts overlap, repeated literature chemistry is retained where indicated, and low reported Y measurements follow the original numerical convention, with tied-outcome sensitivity reported separately.}
+\label{tab:retrospective_rank_summary}
+\begingroup
+\small\linespread{1.0}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.35\linewidth}*{4}{>{\centering\arraybackslash}p{0.14\linewidth}}@{}}
+\toprule
+Endpoint and cohort & Reports / chemistries & Raw GNN-predicted EFA & EFA-only selection frequency & Joint-selection index \\
+\midrule
+Minimum retention: six new samples & 6 / 6 & 0.886 & 0.943 & \textbf{0.986} \\
+\addlinespace[4pt]
+Reported retention: combined experimental and literature cohort\textsuperscript{a} & 12 / 11 & 0.644 & 0.789 & \textbf{0.910} \\
+\addlinespace[4pt]
+Minimum retention: complete-vector subset\textsuperscript{b} & 9 / 9 & 0.867 & 0.795 & \textbf{0.895} \\
+\addlinespace[4pt]
+Compositional evenness: six new samples & 6 / 6 & 0.771 & 0.886 & \textbf{0.899} \\
+\addlinespace[4pt]
+Compositional evenness: combined complete vectors & 11 / 10 & 0.469 & 0.831 & \textbf{0.927} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\footnotesize
+\textsuperscript{a}The combined retention cohort includes three source-defined Cr-specific ratios rather than complete-vector minima.\\
+\textsuperscript{b}The nine-record subset contains the six new samples and three Wang20 literature records whose primary retention measurements are complete-vector minima; it excludes the three Cr-specific primary summaries. Separately reported Kong/Su local vectors contribute to the eleven-vector evenness cohort, not to this nine-record subset.
+\end{minipage}
+\endgroup
+\end{table}

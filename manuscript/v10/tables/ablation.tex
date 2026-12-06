@@ -1,0 +1,21 @@
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{\textbf{Evidence-term omission with eight-input geometry held fixed.} This tests aggregation sensitivity. It is not a refitted descriptor ablation, and omitted descriptors still influenced the fixed GMM geometry. Radius mismatch is absent throughout every row.}
+\label{tab:s11_descriptor_ablation}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{ll}
+\toprule
+Omitted evidence term & Apparent rank AUROC \\
+\midrule
+Formation enthalpy & 0.966 \\
+Formation gap & 0.974 \\
+Electronegativity mismatch & 0.946 \\
+Carbon affinity & 0.951 \\
+Minimum melting point & 0.954 \\
+Valence count & 0.949 \\
+CFDI & 0.906 \\
+MSI & 0.946 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

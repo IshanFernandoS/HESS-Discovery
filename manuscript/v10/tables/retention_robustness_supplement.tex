@@ -1,0 +1,79 @@
+\clearpage
+\subsection*{S25. Sensitivity of joint-selection priorities and retention associations}
+\makeatletter
+\begingroup\def\@currentlabel{S25}\label{sec:retention_robustness}\endgroup
+\makeatother
+
+This analysis separates numerical-index sensitivity, query-rank changes and sample influence using the same six characterized HEC9/HEC10 samples from one experimental source group. HEC11 is processing-censored and excluded; the local-matrix endpoint is defined in Section~S6.
+
+\paragraph{Fixed scores and outcome conventions.}
+The original numerical outcome-ranking convention is retained alongside a rank-only sensitivity check in which HEC9 Y, HEC10 Re+Y and HEC10 Sc+Y receive a common average outcome rank. This does not replace near-background measurements by zero, impute a detection limit or modify their reported concentrations. With the candidate universe fixed, computational scores and their ties remain unchanged. Sample omissions recalculate ranks and correlations among the five retained observations only; they do not delete the corresponding composition from the screening universe. These are influence checks, not cross-validation.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Joint-index retention associations under two outcome-rank conventions.} The same six samples are used in both rows. Tying near-background Y changes outcome ranks only, not concentrations or computational scores. Values are rounded to three decimals.}
+\label{tab:robustness_rank_conventions}
+\begin{tabular}{lrr}
+\toprule
+Outcome-rank convention & $n$ & Joint-index $\rho$ \\
+\midrule
+Original numerical & 6 & 0.986 \\
+Near-background Y tied & 6 & 0.955 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Sample-omission sensitivity of the joint-index retention association.} Each row omits the indicated sample from the correlation calculation only ($n=5$). Computational scores and the candidate universe remain fixed. The overlapping subsets are not independent validation sets. The two columns use the original numerical outcomes or tied near-background-Y outcome ranks; coefficients are rounded to three decimals.}
+\label{tab:robustness_omissions}
+\begin{tabular}{lrr}
+\toprule
+Omitted sample & Original numerical $\rho$ & Near-background Y tied $\rho$ \\
+\midrule
+HEC9 Re & 0.975 & 0.918 \\
+HEC9 Sc & 0.975 & 0.918 \\
+HEC9 Y & 1.000 & 0.975 \\
+HEC10 Re+Sc & 0.975 & 0.918 \\
+HEC10 Sc+Y & 1.000 & 0.975 \\
+HEC10 Re+Y & 0.975 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+
+\paragraph{Candidate-pool perturbation protocol.}
+Raw Filter-1 support $B$, predicted EFA, descriptor preprocessing, the fitted eight-input mapping and the selected GNN checkpoint are fixed. Non-query compositions are deleted independently while all six characterized query compositions remain in their order-specific pools; presence does not force passage through either filter. Only within-order support ranks, conditional EFA ranks, screening membership and integrated inclusion frequencies are recalculated. The canonical implementation retains eight-decimal score rounding, descending average ranks, the midrank fraction $q=(\mathrm{rank}-0.5)/N$, inclusive cut boundaries, the equally weighted $40\times40$ grid over $[0.05,0.50]^2$, and the normalization $I=(f-0.075625)/(1-0.075625)$ without clipping.
+
+The archived 20\% analysis uses 200 draws with NumPy PCG64 seed~0, following the original order-major schedule. All six queries are protected jointly, unlike the original sample-wise sensitivity ranges that protect one query at a time. The latter ranges are retained separately in Table~\ref{tab:retention_cohort} and Fig.~\ref{fig:retention_spreads_sensitivity}. Table~\ref{tab:robustness_pool} summarizes the index's retention correlations across the archived jointly protected 20\% draws.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Joint-index retention-association ranges under the archived 20\% pool perturbations.} Both outcome conventions use the same 200 perturbed candidate pools and six protected queries. Entries are the observed minimum and maximum Spearman coefficients, not confidence limits. The repeated draws do not increase the number of independent samples.}
+\label{tab:robustness_pool}
+\begin{tabular}{lrr}
+\toprule
+Outcome-rank convention & Minimum $\rho$ & Maximum $\rho$ \\
+\midrule
+Original numerical & 0.886 & 1.000 \\
+Near-background Y tied & 0.880 & 0.955 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+
+\paragraph{Composition-level random-deletion summaries.}
+Table~\ref{tab:index_pool_sensitivity_full} reports the composition-level index and rank summaries for all eight deletion probabilities from 0.10 to 0.80, without selecting settings by their retention associations. Table~\ref{tab:index_pool_sensitivity} displays 0.20, 0.50 and 0.80 in the main manuscript. Index entries are medians and empirical 5th--95th percentiles; query-rank ranges are observed minima--maxima among the six characterized compositions, not among the entire candidate universe. The mean top-two inclusion weight is retained as a weight rather than interpreted automatically as a discrete selection frequency. These additional analyses test sensitivity using the existing data; they do not add new experimental observations.
+
+The first four median priorities persist across deletion probabilities, although individual ranks can change. At 10\% deletion, changes to the complete ranking concern the lowest-priority tie, not the leading four ranks. At 80\%, the first three observed rank ranges are 1--2, 1--3 and 1--4 (Table~\ref{tab:index_pool_sensitivity_full}); numerical index changes therefore need not imply changes in median priority.
+
+\input{tables/index_pool_sensitivity_full}
+\FloatBarrier
+
+\paragraph{Structured-universe boundary checks.}
+The original relevant pools contain 220 HEC9 and 66 HEC10 compositions. With raw scores and fitted models fixed, removing candidates in other cation orders leaves the six query indices unchanged. Exhaustive omission of each of the 280 non-query HEC9/HEC10 competitors preserves the original top-two query set, HEC9 Re and HEC9 Sc. The same pair is retained after excluding Cr-containing candidates (55 HEC9 and 11 HEC10 remain) and after requiring at least seven of the eight base composition metals (52 HEC9 and 38 HEC10 remain).
+
+Requiring all eight base composition metals instead leaves only four HEC9 and six HEC10 candidates. In this exact-family universe, the leading query pair changes to HEC9 Sc and HEC10 Re+Y, and its mean reported $r_{\min}$ is 0.290 rather than 0.5805 for the original pair. The joint-index retention correlation falls to 0.116 for the original numerical outcomes and $-0.154$ when near-background Y ranks are tied. This adverse restriction is chemically targeted and substantially smaller than the randomly thinned pools. It shows that the index is not invariant to severe redefinition of the reference universe and should not be treated as an intrinsic composition property.
+
+\paragraph{Interpretation and reproducibility.}
+All six samples share one base composition and one experimental source group. Random deletion, sample omission and structured-universe restrictions assess different aspects of sensitivity; none introduces synthesis replication or tests a refitted model on new metals. Supplementary Data~1 provides the 20\% competitor-pool inputs, deletion masks and numerical records, together with the composition-level medians, ranges and inclusion weights tabulated here.

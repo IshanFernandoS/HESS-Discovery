@@ -1,0 +1,42 @@
+\begin{table}[p]
+\centering
+\small\linespread{1.0}\selectfont
+\caption{\textbf{Composition-level sensitivity of the joint-selection
+index to random competitor deletion.}
+Baseline indices use the complete declared candidate universe.
+At each indicated deletion probability, non-query compositions
+were independently removed while all six characterized
+compositions remained in their order-specific pools; their
+presence did not force passage through either filter.
+Raw descriptor support, GNN-predicted EFA, fitted preprocessing
+and models, and the $40\times40$ threshold grid were held fixed.
+Within-order support ranks, conditional EFA ranks and joint-selection
+indices were recalculated.
+Index entries give the median and empirical 5th--95th percentiles.
+The final column reports the median and observed minimum--maximum
+rank at 80\% deletion among the six characterized compositions,
+with rank~1 denoting the highest priority and average ranks
+assigned to ties.
+HEC9 Y and HEC10 Sc+Y are tied at baseline rank~5.5.
+These ranges describe internal candidate-pool sensitivity,
+not experimental confidence intervals.
+The perturbation protocol and results for all eight deletion
+probabilities are provided in Section~S25.}
+\label{tab:index_pool_sensitivity}
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{1.45}
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{lrcccc}
+\toprule
+\textbf{Composition} & \makecell{Baseline\\$I$} & \makecell{20\% deletion\\Median $I$\\{[5th--95th]}} & \makecell{50\% deletion\\Median $I$\\{[5th--95th]}} & \makecell{80\% deletion\\Median $I$\\{[5th--95th]}} & \makecell{80\% deletion\\Median rank\\{[min--max]}} \\
+\midrule
+HEC9 Re & $0.945$ & \makecell{$0.919$\\$[0.907, 0.968]$} & \makecell{$0.892$\\$[0.838, 0.960]$} & \makecell{$0.803$\\$[0.675, 0.903]$} & $1\;[1\text{--}2]$ \\
+HEC9 Sc & $0.853$ & \makecell{$0.839$\\$[0.794, 0.906]$} & \makecell{$0.798$\\$[0.690, 0.896]$} & \makecell{$0.683$\\$[0.478, 0.822]$} & $2\;[1\text{--}3]$ \\
+HEC10 Re+Sc & $0.707$ & \makecell{$0.666$\\$[0.606, 0.774]$} & \makecell{$0.602$\\$[0.464, 0.761]$} & \makecell{$0.416$\\$[0.217, 0.626]$} & $3\;[1\text{--}4]$ \\
+HEC10 Re+Y & $0.025$ & \makecell{$0.026$\\$[-0.057, 0.167]$} & \makecell{$0.048$\\$[-0.079, 0.269]$} & \makecell{$0.062$\\$[-0.078, 0.279]$} & $4\;[3\text{--}6]$ \\
+HEC9 Y & $-0.082$ & \makecell{$-0.082$\\$[-0.082, -0.077]$} & \makecell{$-0.082$\\$[-0.082, -0.042]$} & \makecell{$-0.081$\\$[-0.082, 0.044]$} & $6\;[4\text{--}6]$ \\
+HEC10 Sc+Y & $-0.082$ & \makecell{$-0.081$\\$[-0.082, -0.060]$} & \makecell{$-0.081$\\$[-0.082, 0.008]$} & \makecell{$-0.078$\\$[-0.082, 0.036]$} & $5\;[4\text{--}6]$ \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

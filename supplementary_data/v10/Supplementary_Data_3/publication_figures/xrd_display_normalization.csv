@@ -1,0 +1,7 @@
+sample,source_file,normalizer_raw_counts,normalization_window_min_2theta,normalization_window_max_2theta,full_scan_max_normalized
+HEC9_Re,HEC8+Re.xy,59391.0,34,36,1.0
+HEC9_Sc,HEC8+Sc.xy,65663.0,34,36,1.0
+HEC10_ReSc,HEC8+Sc+Re.xy,59249.0,34,36,1.0
+HEC10_ReY,HEC8+Y+Re.xy,18640.0,34,36,1.0
+HEC9_Y,HEC8+Y.xy,53566.0,34,36,1.0
+HEC10_ScY,HEC8+Sc+Y.xy,37904.0,34,36,1.7529812157028282

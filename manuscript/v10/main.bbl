@@ -1,0 +1,563 @@
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi:\discretionary{}{}{}#1}\else
+  \providecommand{\doi}{doi:\discretionary{}{}{}\begingroup
+  \urlstyle{rm}\Url}\fi
+
+\bibitem{Rost2015EntropyStabilizedOxides}
+C.~M. Rost, E.~Sachet, T.~Borman, A.~Moballegh, E.~C. Dickey, D.~Hou, J.~L.
+  Jones, S.~Curtarolo, J.-P. Maria, Entropy-stabilized oxides. \emph{Nature
+  Communications} \textbf{6}, 8485 (2015), \doi{10.1038/ncomms9485},
+  \url{https://doi.org/10.1038/ncomms9485}.
+
+\bibitem{Sarker2018HEC}
+P.~Sarker, T.~Harrington, C.~Toher, C.~Oses, M.~Samiee, J.-P. Maria, D.~W.
+  Brenner, K.~S. Vecchio, S.~Curtarolo, High-entropy high-hardness metal
+  carbides discovered by entropy descriptors. \emph{Nature Communications}
+  \textbf{9}~(1), 4980 (2018), \doi{10.1038/s41467-018-07160-7},
+  \url{https://doi.org/10.1038/s41467-018-07160-7}.
+
+\bibitem{Wang2020EnhancedCorrected}
+Y.~Wang, T.~Csan{\'a}di, H.~Zhang, J.~Dusza, M.~J. Reece, R.-Z. Zhang, Enhanced
+  Hardness in High-Entropy Carbides through Atomic Randomness. \emph{Advanced
+  Theory and Simulations} \textbf{3}~(9), 2000111 (2020),
+  \doi{10.1002/adts.202000111}, \url{https://doi.org/10.1002/adts.202000111}.
+
+\bibitem{CHEN2023}
+L.~Chen, W.~Zhang, W.~Lu, B.~Wei, S.~Huo, Y.~Wang, Y.~Zhou, {Low thermal
+  conductivity of dense {(TiZrHfVNbTa)Cx} high-entropy carbides by tailoring
+  carbon stoichiometry}. \emph{Journal of Advanced Ceramics} \textbf{12}~(1),
+  49--58 (2023), \doi{10.26599/JAC.2023.9220665},
+  \url{https://www.sciopen.com/article/10.26599/JAC.2023.9220665}.
+
+\bibitem{ROST2020231}
+C.~M. Rost, T.~Borman, M.~D. Hossain, M.~Lim, K.~F. Quiambao-Tomko, J.~A.
+  Tomko, D.~W. Brenner, J.-P. Maria, P.~E. Hopkins, Electron and phonon thermal
+  conductivity in high entropy carbides with variable carbon content.
+  \emph{Acta Materialia} \textbf{196}, 231--239 (2020),
+  \doi{10.1016/j.actamat.2020.06.005},
+  \url{https://www.sciencedirect.com/science/article/pii/S1359645420304298}.
+
+\bibitem{Dennett02092022}
+C.~A. Dennett, Z.~Hua, E.~Lang, F.~Wang, B.~Cui, Thermal conductivity reduction
+  in {(Zr0.25Ta0.25Nb0.25Ti0.25)C} high entropy carbide from extrinsic lattice
+  defects. \emph{Materials Research Letters} \textbf{10}~(9), 611--617 (2022),
+  \doi{10.1080/21663831.2022.2078678},
+  \url{https://doi.org/10.1080/21663831.2022.2078678}.
+
+\bibitem{TANG2022111474}
+X.~Tang, G.~B. Thompson, K.~Ma, C.~R. Weinberger, The role of entropy and
+  enthalpy in high entropy carbides. \emph{Computational Materials Science}
+  \textbf{210}, 111474 (2022), \doi{10.1016/j.commatsci.2022.111474},
+  \url{https://www.sciencedirect.com/science/article/pii/S0927025622002373}.
+
+\bibitem{https://doi.org/10.1002/adma.202102904}
+M.~D. Hossain, T.~Borman, C.~Oses, M.~Esters, C.~Toher, L.~Feng, A.~Kumar,
+  W.~G. Fahrenholtz, S.~Curtarolo, D.~Brenner, J.~M. LeBeau, J.-P. Maria,
+  Entropy Landscaping of High-Entropy Carbides. \emph{Advanced Materials}
+  \textbf{33}~(42), 2102904 (2021), \doi{10.1002/adma.202102904},
+  \url{https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adma.202102904}.
+
+\bibitem{LIU20217488}
+D.~Liu, Y.~Hou, A.~Zhang, J.~Han, J.~Zhang, J.~Meng, H.~Su, Experimental
+  studies on critical compositions for fabricating single-phase high entropy
+  carbides based on the calculated phase diagram of {(VNbTaMoW)0.5Cx} (0 < x <
+  0.6). \emph{Journal of the European Ceramic Society} \textbf{41}~(15),
+  7488--7497 (2021), \doi{10.1016/j.jeurceramsoc.2021.08.037},
+  \url{https://www.sciencedirect.com/science/article/pii/S095522192100604X}.
+
+\bibitem{LUO2022336}
+S.-C. Luo, W.-M. Guo, Z.-L. Fang, K.~Plucknett, H.-T. Lin, Effect of carbon
+  content on the microstructure and mechanical properties of high-entropy
+  {(Ti0.2Zr0.2Nb0.2Ta0.2Mo0.2)Cx} ceramics. \emph{Journal of the European
+  Ceramic Society} \textbf{42}~(2), 336--343 (2022),
+  \doi{10.1016/j.jeurceramsoc.2021.10.019},
+  \url{https://www.sciencedirect.com/science/article/pii/S095522192100738X}.
+
+\bibitem{Brun1975WCTiC}
+M.~K. Brun, R.~R. Neurgaonkar, V.~S. Stubican, Precipitation Studies in the
+  System {WC}--{TiC}. \emph{Journal of the American Ceramic Society}
+  \textbf{58}~(9-10), 392--395 (1975),
+  \doi{10.1111/j.1151-2916.1975.tb19005.x}.
+
+\bibitem{Divilov2024Disordered}
+S.~Divilov, H.~Eckert, D.~Hicks, C.~Oses, C.~Toher, R.~Friedrich, M.~Esters,
+  M.~J. Mehl, A.~C. Zettel, Y.~Lederer, E.~Zurek, J.~P. Maria, D.~W. Brenner,
+  X.~Campilongo, S.~Filipović, W.~G. Fahrenholtz, C.~J. Ryan, C.~M. DeSalle,
+  R.~J. Crealese, D.~E. Wolfe, A.~Calzolari, S.~Curtarolo, Disordered
+  enthalpy-entropy descriptor for high-entropy ceramics discovery.
+  \emph{Nature} \textbf{625}~(7993), 66--73 (2024),
+  \doi{10.1038/s41586-023-06786-y},
+  \url{https://doi.org/10.1038/s41586-023-06786-y}.
+
+\bibitem{Kaufmann2020HEC}
+K.~Kaufmann, D.~Maryanovsky, W.~M. Mellor, C.~Zhu, A.~S. Rosengarten, T.~J.
+  Harrington, C.~Oses, C.~Toher, S.~Curtarolo, K.~S. Vecchio, Discovery of
+  high-entropy ceramics via machine learning. \emph{npj Computational
+  Materials} \textbf{6}~(1), 42 (2020), \doi{10.1038/s41524-020-0317-6},
+  \url{https://doi.org/10.1038/s41524-020-0317-6}.
+
+\bibitem{Zhang2022MLHEC}
+J.~Zhang, B.~Xu, Y.~Xiong, S.~Ma, Z.~Wang, Z.~Wu, S.~Zhao, Design high-entropy
+  carbide ceramics from machine learning. \emph{npj Computational Materials}
+  \textbf{8}~(1), 5 (2022), \doi{10.1038/s41524-021-00678-3},
+  \url{https://doi.org/10.1038/s41524-021-00678-3}.
+
+\bibitem{Meng2023Formation}
+H.~Meng, R.~Yu, Z.~Tang, Z.~Wen, Y.~Chu, Formation ability descriptors for
+  high-entropy carbides established through high-throughput methods and machine
+  learning. \emph{Cell Reports Physical Science} \textbf{4}~(8), 101512 (2023),
+  \doi{10.1016/j.xcrp.2023.101512},
+  \url{https://doi.org/10.1016/j.xcrp.2023.101512}.
+
+\bibitem{Wang2022CrAddition_HEC_JECS}
+Y.~Wang, T.~Csan{\'a}di, Z.~Fogarassy, B.~Zhang, R.~Sedl{\'a}k, X.~Wang,
+  C.~Zhang, J.~Dusza, M.~J. Reece, The role of {Cr} addition on the processing
+  and mechanical properties of high entropy carbides. \emph{Journal of the
+  European Ceramic Society} \textbf{42}~(13), 5273--5279 (2022),
+  \doi{10.1016/j.jeurceramsoc.2022.06.026},
+  \url{https://doi.org/10.1016/j.jeurceramsoc.2022.06.026}.
+
+\bibitem{Su2023_JMST_CrSegregation}
+W.~Su, L.~Chen, W.~Zhang, S.~Huo, Y.~Wang, Y.~Zhou, Insights into grain
+  boundary segregation and solubility limit of {Cr} in {(TiZrNbTaCr)C}.
+  \emph{Journal of Materials Science \& Technology} \textbf{139}, 1--9 (2023),
+  \doi{10.1016/j.jmst.2022.08.026},
+  \url{https://doi.org/10.1016/j.jmst.2022.08.026}.
+
+\bibitem{Kong2025_JCCS_ElementDistribution}
+Q.~Kong, K.~Wang, L.~Chen, W.~Su, S.~Huo, Y.~Wang, Microstructural evolution
+  and elemental distribution of {(TiZrNbTaMe)C} ({Me} = {V}, {Cr}, {Mo}, {W})
+  high-entropy ceramics. \emph{Journal of the Chinese Ceramic Society}
+  \textbf{53}~(2), 241--248 (2025), in Chinese,
+  \doi{10.14062/j.issn.0454-5648.20240577},
+  \url{https://doi.org/10.14062/j.issn.0454-5648.20240577}.
+
+\bibitem{TrucanoChen1975Graphite}
+P.~Trucano, R.~Chen, Structure of graphite by neutron diffraction.
+  \emph{Nature} \textbf{258}, 136--137 (1975), \doi{10.1038/258136a0}.
+
+\bibitem{Gal2016Dropout}
+Y.~Gal, Z.~Ghahramani, Dropout as a {Bayesian} Approximation: Representing
+  Model Uncertainty in Deep Learning, in \emph{Proceedings of the 33rd
+  International Conference on Machine Learning} (PMLR), vol.~48 of
+  \emph{Proceedings of Machine Learning Research} (2016), pp. 1050--1059,
+  \url{https://proceedings.mlr.press/v48/gal16.html}.
+
+\bibitem{Hill1973Diversity}
+M.~O. Hill, Diversity and Evenness: A Unifying Notation and Its Consequences.
+  \emph{Ecology} \textbf{54}~(2), 427--432 (1973), \doi{10.2307/1934352},
+  \url{https://doi.org/10.2307/1934352}.
+
+\bibitem{Wen2024_CRPS_UHTS}
+Z.~Wen, Z.~Tang, H.~Meng, L.~Zhuang, H.~Yu, Y.~Chu, Ultrafast synthesis of
+  high-entropy carbides up to 3,273~{K} for superior oxidation resistance.
+  \emph{Cell Reports Physical Science} \textbf{5}~(2), 101821 (2024),
+  \doi{10.1016/j.xcrp.2024.101821},
+  \url{https://doi.org/10.1016/j.xcrp.2024.101821}.
+
+\bibitem{Feng2025_RareMetals_HECNanoparticles}
+L.~Feng, Y.-Y. Meng, Y.-Z. Chen, Z.-K. Zhu, Y.-M. Zou, W.-B. Zhang, C.-Y.
+  Xiang, E.-K. Liu, D.-J. Chen, Y.~Tang, D.~Voiry, Q.-S. Gao,
+  Configurational-entropy driven formation of single-phase high entropy carbide
+  nanoparticles for efficient hydrogen evolution. \emph{Rare Metals}
+  \textbf{44}~(10), 7360--7372 (2025), \doi{10.1007/s12598-025-03468-8},
+  \url{https://doi.org/10.1007/s12598-025-03468-8}.
+
+\bibitem{Mellor2021_JECS_HigherOrderHEC}
+W.~M. Mellor, K.~Kaufmann, O.~F. Dippo, S.~D. Figueroa, G.~D. Schrader, K.~S.
+  Vecchio, Development of ultrahigh-entropy ceramics with tailored oxidation
+  behavior. \emph{Journal of the European Ceramic Society} \textbf{41}~(12),
+  5791--5800 (2021), \doi{10.1016/j.jeurceramsoc.2021.05.010},
+  \url{https://doi.org/10.1016/j.jeurceramsoc.2021.05.010}.
+
+\bibitem{Sun2020RareEarthHEC_JACerS}
+Y.~Sun, F.~Chen, W.~Qiu, L.~Ye, W.~Han, W.~Zhao, H.~Zhou, T.~Zhao, Synthesis of
+  rare earth containing single-phase multicomponent metal carbides via liquid
+  polymer precursor route. \emph{Journal of the American Ceramic Society}
+  \textbf{103}~(11), 6081--6087 (2020), \doi{10.1111/jace.17332},
+  \url{https://doi.org/10.1111/jace.17332}.
+
+\bibitem{McLachlan2000FiniteMixtures}
+G.~McLachlan, D.~Peel, \emph{Finite Mixture Models} (John Wiley \& Sons, New
+  York) (2000), \doi{10.1002/0471721182},
+  \url{https://doi.org/10.1002/0471721182}.
+
+\bibitem{Schwarz1978BIC}
+G.~Schwarz, Estimating the Dimension of a Model. \emph{The Annals of
+  Statistics} \textbf{6}~(2), 461--464 (1978), \doi{10.1214/aos/1176344136}.
+
+\bibitem{Batatia2025MACEFoundation}
+I.~Batatia, P.~Benner, Y.~Chiang, A.~M. Elena, D.~P. Kov{\'a}cs, J.~Riebesell,
+  X.~R. Advincula, M.~Asta, M.~Avaylon, W.~J. Baldwin, F.~Berger, N.~Bernstein,
+  A.~Bhowmik, F.~Bigi, S.~M. Blau, V.~C{\u a}rare, M.~Ceriotti, S.~Chong, J.~P.
+  Darby, S.~De, F.~Della~Pia, V.~L. Deringer, R.~Elijo{\v s}ius,
+  Z.~El-Machachi, E.~Fako, F.~Falcioni, A.~C. Ferrari, J.~L.~A. Gardner, M.~J.
+  Gawkowski, A.~Genreith-Schriever, J.~George, R.~E.~A. Goodall, J.~Grandel,
+  C.~P. Grey, P.~Grigorev, S.~Han, W.~Handley, H.~H. Heenen, K.~Hermansson,
+  C.~H. Ho, S.~Hofmann, C.~Holm, J.~Jaafar, K.~S. Jakob, H.~Jung, V.~Kapil,
+  A.~D. Kaplan, N.~Karimitari, J.~R. Kermode, P.~Kourtis, N.~Kroupa,
+  J.~Kullgren, M.~C. Kuner, D.~Kuryla, G.~Liepuoniute, C.~Lin, J.~T. Margraf,
+  I.-B. Magd{\u a}u, A.~Michaelides, J.~H. Moore, A.~A. Naik, S.~P. Niblett,
+  S.~W. Norwood, N.~O'Neill, C.~Ortner, K.~A. Persson, K.~Reuter, A.~S. Rosen,
+  L.~A.~M. Rosset, L.~L. Schaaf, C.~Schran, B.~X. Shi, E.~Sivonxay, T.~K.
+  Stenczel, C.~Sutton, V.~Svahn, T.~D. Swinburne, J.~Tilly, C.~van~der Oord,
+  S.~Vargas, E.~Varga-Umbrich, T.~Vegge, M.~Vondr{\'a}k, Y.~Wang, W.~C. Witt,
+  T.~Wolf, F.~Zills, G.~Cs{\'a}nyi, A foundation model for atomistic materials
+  chemistry. \emph{The Journal of Chemical Physics} \textbf{163}~(18), 184110
+  (2025), \doi{10.1063/5.0297006}.
+
+\bibitem{Deng2023CHGNet}
+B.~Deng, P.~Zhong, K.~Jun, J.~Riebesell, K.~Han, C.~J. Bartel, G.~Ceder,
+  {CHGNet} as a pretrained universal neural network potential for
+  charge-informed atomistic modelling. \emph{Nature Machine Intelligence}
+  \textbf{5}, 1031--1041 (2023), \doi{10.1038/s42256-023-00716-3}.
+
+\bibitem{Chen2026_JACerS_CarbonContent}
+Z.~Chen, W.~Zhang, F.~Fu, M.~Li, J.~Zhang, L.~Ren, F.~Zhang, W.~Wang, Z.~Fu,
+  Influence of carbon content on the microstructural evolution and mechanical
+  properties of {(TiZrHfNbTaCr)C\textsubscript{x}} carbides. \emph{Journal of
+  the American Ceramic Society} \textbf{109}~(4), e70735 (2026),
+  \doi{10.1111/jace.70735}, \url{https://doi.org/10.1111/jace.70735}.
+
+\bibitem{Castle2018}
+E.~Castle, T.~Csanádi, S.~Grasso, J.~Dusza, M.~Reece, Processing and
+  Properties of High-Entropy Ultra-High Temperature Carbides. \emph{Scientific
+  Reports} \textbf{8}~(1), 8609 (2018), \doi{10.1038/s41598-018-26827-1},
+  \url{https://doi.org/10.1038/s41598-018-26827-1}.
+
+\bibitem{Poletti2014HEACriteria}
+M.~G. Poletti, L.~Battezzati, Electronic and thermodynamic criteria for the
+  occurrence of high entropy alloys in metallic systems. \emph{Acta Materialia}
+  \textbf{75}, 297--306 (2014), \doi{10.1016/j.actamat.2014.04.033},
+  \url{https://doi.org/10.1016/j.actamat.2014.04.033}.
+
+\bibitem{LEONG2018259}
+Z.~Leong, Y.~Huang, R.~Goodall, I.~Todd, Electronegativity and enthalpy of
+  mixing biplots for High Entropy Alloy solid solution prediction.
+  \emph{Materials Chemistry and Physics} \textbf{210}, 259--268 (2018),
+  \doi{10.1016/j.matchemphys.2017.09.001},
+  \url{https://www.sciencedirect.com/science/article/pii/S0254058417306934}.
+
+\bibitem{Miracle2017HEAreview}
+D.~B. Miracle, O.~N. Senkov, A critical review of high entropy alloys and
+  related concepts. \emph{Acta Materialia} \textbf{122}, 448--511 (2017),
+  \doi{10.1016/j.actamat.2016.08.081},
+  \url{https://doi.org/10.1016/j.actamat.2016.08.081}.
+
+\bibitem{Guo2024AcceleratedDA}
+W.~Guo, L.~Wang, L.~Zhu, Y.~Ye, Z.~Zhang, B.~Yang, S.~Zhang, S.~Bai,
+  Accelerated discovery and formation mechanism of high-entropy carbide
+  ceramics using machine learning based on low-cost descriptors. \emph{Journal
+  of Alloys and Compounds} \textbf{1004}, 175929 (2024),
+  \doi{10.1016/j.jallcom.2024.175929},
+  \url{https://doi.org/10.1016/j.jallcom.2024.175929}.
+
+\bibitem{PhysRevMaterials.3.124410}
+J.~\ifmmode~\check{S}\else \v{S}\fi{}ebesta, K.~Carva, D.~Legut, Role of
+  magnetism in the stability of the high-entropy alloy {CoCrFeMnNi} and its
+  derivatives. \emph{Phys. Rev. Mater.} \textbf{3}~(12), 124410 (2019),
+  \doi{10.1103/PhysRevMaterials.3.124410},
+  \url{https://link.aps.org/doi/10.1103/PhysRevMaterials.3.124410}.
+
+\bibitem{Guo2011VEC}
+S.~Guo, C.~Ng, J.~Lu, C.~T. Liu, Effect of valence electron concentration on
+  stability of fcc or bcc phase in high entropy alloys. \emph{Journal of
+  Applied Physics} \textbf{109}~(10), 103505 (2011), \doi{10.1063/1.3587228},
+  \url{https://doi.org/10.1063/1.3587228}.
+
+\bibitem{Balasubramanian2018VEC}
+K.~Balasubramanian, S.~V. Khare, D.~Gall, Valence electron concentration as an
+  indicator for mechanical properties in rocksalt structure nitrides, carbides
+  and carbonitrides. \emph{Acta Materialia} \textbf{152}, 175--185 (2018),
+  \doi{10.1016/j.actamat.2018.04.033},
+  \url{https://doi.org/10.1016/j.actamat.2018.04.033}.
+
+\bibitem{Jain2013MP}
+A.~Jain, S.~P. Ong, G.~Hautier, W.~Chen, W.~D. Richards, S.~Dacek, S.~Cholia,
+  D.~Gunter, D.~Skinner, G.~Ceder, K.~A. Persson, Commentary: The Materials
+  Project: A materials genome approach to accelerating materials innovation.
+  \emph{APL Materials} \textbf{1}~(1), 011002 (2013), \doi{10.1063/1.4812323},
+  \url{https://doi.org/10.1063/1.4812323}.
+
+\bibitem{Ong2013pymatgen}
+S.~P. Ong, W.~D. Richards, A.~Jain, G.~Hautier, M.~Kocher, S.~Cholia,
+  D.~Gunter, V.~L. Chevrier, K.~A. Persson, G.~Ceder, Python Materials Genomics
+  (pymatgen): A robust, open-source python library for materials analysis.
+  \emph{Computational Materials Science} \textbf{68}, 314--319 (2013),
+  \doi{10.1016/j.commatsci.2012.10.028}.
+
+\bibitem{Ward2018matminer}
+L.~Ward, A.~Dunn, A.~Faghaninia, N.~E.~R. Zimmermann, S.~Bajaj, Q.~Wang,
+  J.~Montoya, J.~Chen, K.~Bystrom, M.~Dylla, K.~Chard, M.~Asta, K.~A. Persson,
+  G.~J. Snyder, I.~Foster, A.~Jain, Matminer: An open source toolkit for
+  materials data mining. \emph{Computational Materials Science} \textbf{152},
+  60--69 (2018), \doi{10.1016/j.commatsci.2018.05.018},
+  \url{https://www.sciencedirect.com/science/article/pii/S0927025618303252}.
+
+\bibitem{Harrington2019ActaMater}
+T.~J. Harrington, J.~Gild, P.~Sarker, C.~Toher, C.~M. Rost, O.~F. Dippo,
+  C.~McElfresh, K.~Kaufmann, E.~Marin, L.~Borowski, P.~E. Hopkins, J.~Luo,
+  S.~Curtarolo, D.~W. Brenner, K.~S. Vecchio, Phase stability and mechanical
+  properties of novel high entropy transition metal carbides. \emph{Acta
+  Materialia} \textbf{166}, 271--280 (2019),
+  \doi{10.1016/j.actamat.2018.12.054},
+  \url{https://www.sciencedirect.com/science/article/pii/S135964541831005X}.
+
+\bibitem{Du2023PolymerDerivedHEC}
+B.~Du, X.~Huang, A.~Wang, Y.~Liu, Y.~Cheng, Structure evolutions of the polymer
+  derived medium-/high-entropy metal carbides. \emph{Journal of Alloys and
+  Compounds} \textbf{939}, 168737 (2023), \doi{10.1016/j.jallcom.2023.168737},
+  \url{https://doi.org/10.1016/j.jallcom.2023.168737}.
+
+\bibitem{Deng2024HEC_Co_CeramInt}
+X.-C. Deng, G.-H. Zhang, Preparation of high-performance
+  {(ZrHfTaNbTiMo)C--10Co} ceramic by {SPS} using self-synthesized fine
+  high-entropy carbide powders. \emph{Ceramics International} \textbf{50}~(12),
+  21050--21058 (2024), \doi{10.1016/j.ceramint.2024.03.213},
+  \url{https://doi.org/10.1016/j.ceramint.2024.03.213}.
+
+\bibitem{Zhang2021TiZrHfNbTaMoC_JMST}
+W.~Zhang, L.~Chen, C.~Xu, W.~Lu, Y.~Wang, J.~Ouyang, Y.~Zhou, Densification,
+  microstructure and mechanical properties of multicomponent {(TiZrHfNbTaMo)C}
+  ceramic prepared by pressureless sintering. \emph{Journal of Materials
+  Science \& Technology} \textbf{72}, 23--28 (2021),
+  \doi{10.1016/j.jmst.2020.07.019},
+  \url{https://doi.org/10.1016/j.jmst.2020.07.019}.
+
+\bibitem{Liu2024_HfNbTaTiZrW_JECS}
+L.~Liu, L.~He, F.~Peng, F.~Dai, W.~Zhang, Z.~Wu, Optimization of sintering
+  process to fabricate high-density ultrafine-grained {(HfNbTaTiZrW)C} ceramic:
+  A comparative study. \emph{Journal of the European Ceramic Society}
+  \textbf{44}~(14), 116651 (2024), \doi{10.1016/j.jeurceramsoc.2024.05.073},
+  \url{https://doi.org/10.1016/j.jeurceramsoc.2024.05.073}.
+
+\bibitem{Chicardi2020_CeramInt_HEC5}
+E.~Chicardi, C.~García-Garrido, J.~Hernández-Saz, F.~J. Gotor, Synthesis of
+  all equiatomic five-transition metals high-entropy carbides of the IVB {(Ti,
+  Zr, Hf)} and VB {(V, Nb, Ta)} groups by a low temperature route.
+  \emph{Ceramics International} \textbf{46}~(13), 21421--21430 (2020),
+  \doi{10.1016/j.ceramint.2020.05.240},
+  \url{https://doi.org/10.1016/j.ceramint.2020.05.240}.
+
+\bibitem{Wang2023HEC_EMAbsorption_MaterResBull}
+W.~Wang, G.~Sun, X.~Sun, Z.~Zhang, J.~Zhang, Y.~Liang, J.~Bi, Electromagnetic
+  wave absorbing properties of high-entropy transition metal carbides powders.
+  \emph{Materials Research Bulletin} \textbf{163}, 112212 (2023),
+  \doi{10.1016/j.materresbull.2023.112212},
+  \url{https://doi.org/10.1016/j.materresbull.2023.112212}.
+
+\bibitem{Anwer2024HEC_NiCermet_ActaMater}
+Z.~Anwer, L.~Cabezas, E.~Jim{\'e}nez-Piqu{\'e}, L.~Llanes, J.~Vleugels,
+  S.~Huang, Facile synthesis of high entropy carbide-nickel based cermets by
+  in-situ carbo-thermal reduction of transition metal oxides. \emph{Acta
+  Materialia} \textbf{272}, 119924 (2024), \doi{10.1016/j.actamat.2024.119924},
+  \url{https://doi.org/10.1016/j.actamat.2024.119924}.
+
+\bibitem{Wei2019_HEC_JECS}
+X.-F. Wei, J.-X. Liu, F.~Li, Y.~Qin, Y.-C. Liang, G.-J. Zhang, High entropy
+  carbide ceramics from different starting materials. \emph{Journal of the
+  European Ceramic Society} \textbf{39}~(10), 2989--2994 (2019),
+  \doi{10.1016/j.jeurceramsoc.2019.04.006},
+  \url{https://doi.org/10.1016/j.jeurceramsoc.2019.04.006}.
+
+\bibitem{Li2021_NbTaZr_HEC_CeramInt}
+Z.~Li, Z.~Wang, Z.~Wu, B.~Xu, S.~Zhao, W.~Zhang, N.~Lin, Phase, microstructure
+  and related mechanical properties of a series of {(NbTaZr)C}-based
+  high-entropy ceramics. \emph{Ceramics International} \textbf{47}~(10),
+  14341--14347 (2021), \doi{10.1016/j.ceramint.2021.02.013},
+  \url{https://doi.org/10.1016/j.ceramint.2021.02.013}.
+
+\bibitem{Li2023CarbonDeficientHEC_MatDes}
+J.~Li, Q.~Zhang, S.~Chen, H.~Fan, J.~Song, Y.~Su, L.~Hu, Y.~Zhou, Y.~Zhang,
+  Carbon-deficient high-entropy
+  {(Zr$_{0.17}$Nb$_{0.2}$Ta$_{0.2}$Mo$_{0.2}$W$_{0.2}$)C$_{0.89}$}: A potential
+  high temperature and vacuum wear-resistant material. \emph{Materials \&
+  Design} \textbf{226}, 111680 (2023), \doi{10.1016/j.matdes.2023.111680},
+  \url{https://doi.org/10.1016/j.matdes.2023.111680}.
+
+\bibitem{Chicardi2019_LowTempHEC_CeramInt}
+E.~Chicardi, C.~Garc{\'i}a-Garrido, F.~J. Gotor, Low temperature synthesis of
+  an equiatomic {(TiZrHfVNb)C$_{5}$} high entropy carbide by a
+  mechanically-induced carbon diffusion route. \emph{Ceramics International}
+  \textbf{45}~(17, Part A), 21858--21863 (2019),
+  \doi{10.1016/j.ceramint.2019.07.195},
+  \url{https://doi.org/10.1016/j.ceramint.2019.07.195}.
+
+\bibitem{Sun2026TaNbTiVC_Coatings_TribolInt}
+W.-w. Sun, Y.~Yang, H.-j. Zhao, Y.-w. Wang, W.~Li, Y.-x. Shao, G.-j. Diao,
+  W.~Tian, T.~Wang, Z.~Li, S.-y. Gao, A.-m. Li, H.-h. Zhang, D.-y. Li,
+  Strengthening, toughening and wear mechanisms of {(TaNbTiV)C} and
+  {(TaNbTiVMe)C} {(Me = Mo or Zr)} coatings. \emph{Tribology International}
+  \textbf{214}, 111255 (2026), \doi{10.1016/j.triboint.2025.111255},
+  \url{https://doi.org/10.1016/j.triboint.2025.111255}.
+
+\bibitem{Osinger2025CrNbTaTiWC_Irradiation_HEAM}
+B.~Osinger, M.~A. Tunes, P.~Willenshofer, G.~Greaves, P.~Str{\"o}m,
+  P.~Malinovskis, V.~M. Vishnyakov, E.~Lewin, S.~Fritze, Probing the
+  High-Entropy Concept Through the Irradiation Response of Near-Equimolar
+  {(CrNbTaTiW)C} Ceramic Coatings. \emph{High Entropy Alloys \& Materials}
+  \textbf{3}~(1), 115--124 (2025), \doi{10.1007/s44210-024-00050-2},
+  \url{https://doi.org/10.1007/s44210-024-00050-2}.
+
+\bibitem{Tunes2023CrNbTaTiWC_ActaMater}
+M.~A. Tunes, S.~Fritze, B.~Osinger, P.~Willenshofer, A.~M. Alvarado,
+  E.~Martinez, A.~S. Menon, P.~Str{\"o}m, G.~Greaves, E.~Lewin, U.~Jansson,
+  S.~Pogatscher, T.~A. Saleh, V.~M. Vishnyakov, O.~El-Atwani, From high-entropy
+  alloys to high-entropy ceramics: The radiation-resistant highly concentrated
+  refractory carbide {(CrNbTaTiW)C}. \emph{Acta Materialia} \textbf{250},
+  118856 (2023), \doi{10.1016/j.actamat.2023.118856},
+  \url{https://doi.org/10.1016/j.actamat.2023.118856}.
+
+\bibitem{Xia2022_NbMoTaW_HEC_IJRMHM}
+M.~Xia, N.~Lu, Y.~Chen, B.~Shen, X.~Liang, Microstructures and mechanical
+  properties of {(Nb$_{0.25}$Mo$_{0.25}$Ta$_{0.25}$W$_{0.25}$)C} and
+  {(Nb$_{0.2}$Mo$_{0.2}$Ta$_{0.2}$W$_{0.2}$Hf$_{0.2}$)C} high-entropy carbide
+  ceramics produced by arc melting. \emph{International Journal of Refractory
+  Metals and Hard Materials} \textbf{107}, 105859 (2022),
+  \doi{10.1016/j.ijrmhm.2022.105859},
+  \url{https://doi.org/10.1016/j.ijrmhm.2022.105859}.
+
+\bibitem{Qin2022_JAdvCeram_HEC9}
+Y.~Qin, J.-X. Liu, Y.~Liang, G.-J. Zhang, Equiatomic 9-cation high-entropy
+  carbide ceramics of the {IVB}, {VB}, and {VIB} groups and thermodynamic
+  analysis of the sintering process. \emph{Journal of Advanced Ceramics}
+  \textbf{11}~(7), 1082--1092 (2022), \doi{10.1007/s40145-022-0594-2},
+  \url{https://doi.org/10.1007/s40145-022-0594-2}.
+
+\bibitem{DBLP:journals/corr/abs-2105-14491}
+S.~Brody, U.~Alon, E.~Yahav, How Attentive are Graph Attention Networks?, in
+  \emph{International Conference on Learning Representations} (2022),
+  \url{https://openreview.net/forum?id=F72ximsx7C1}.
+
+\bibitem{Cai2021GraphNorm}
+T.~Cai, S.~Luo, K.~Xu, D.~He, T.-Y. Liu, L.~Wang, {GraphNorm}: A Principled
+  Approach to Accelerating Graph Neural Network Training, in \emph{Proceedings
+  of the 38th International Conference on Machine Learning} (PMLR), vol. 139 of
+  \emph{Proceedings of Machine Learning Research} (2021), pp. 1204--1215,
+  \url{https://proceedings.mlr.press/v139/cai21e.html}.
+
+\bibitem{Vasp}
+G.~Kresse, J.~Furthm\"uller, Efficient iterative schemes for ab initio
+  total-energy calculations using a plane-wave basis set. \emph{Phys. Rev. B}
+  \textbf{54}~(16), 11169--11186 (1996), \doi{10.1103/PhysRevB.54.11169},
+  \url{https://link.aps.org/doi/10.1103/PhysRevB.54.11169}.
+
+\bibitem{KRESSE199615}
+G.~Kresse, J.~Furthmüller, Efficiency of ab-initio total energy calculations
+  for metals and semiconductors using a plane-wave basis set.
+  \emph{Computational Materials Science} \textbf{6}~(1), 15--50 (1996),
+  \doi{10.1016/0927-0256(96)00008-0},
+  \url{https://www.sciencedirect.com/science/article/pii/0927025696000080}.
+
+\bibitem{Yang2016_ChemMater_Pocc}
+K.~Yang, C.~Oses, S.~Curtarolo, Modeling Off-Stoichiometry Materials with a
+  High-Throughput {Ab-Initio} Approach. \emph{Chemistry of Materials}
+  \textbf{28}~(18), 6484--6492 (2016), \doi{10.1021/acs.chemmater.6b01449},
+  \url{https://doi.org/10.1021/acs.chemmater.6b01449}.
+
+\bibitem{Curtarolo2012_AFLOW}
+S.~Curtarolo, W.~Setyawan, G.~L.~W. Hart, M.~Jahnatek, R.~V. Chepulskii, R.~H.
+  Taylor, S.~Wang, J.~Xue, K.~Yang, O.~Levy, M.~J. Mehl, H.~T. Stokes, D.~O.
+  Demchenko, D.~Morgan, AFLOW: An automatic framework for high-throughput
+  materials discovery. \emph{Computational Materials Science} \textbf{58},
+  218--226 (2012), \doi{10.1016/j.commatsci.2012.02.005},
+  \url{https://www.sciencedirect.com/science/article/pii/S0927025612000717}.
+
+\bibitem{Mehl2017_Prototypes}
+M.~J. Mehl, D.~Hicks, C.~Toher, O.~Levy, R.~M. Hanson, G.~Hart, S.~Curtarolo,
+  The AFLOW Library of Crystallographic Prototypes: Part 1. \emph{Computational
+  Materials Science} \textbf{136}, S1--S828 (2017),
+  \doi{10.1016/j.commatsci.2017.01.017},
+  \url{https://www.sciencedirect.com/science/article/pii/S0927025617300241}.
+
+\bibitem{Blochl1994_PAW}
+P.~E. Bl{\"o}chl, Projector augmented-wave method. \emph{Phys. Rev. B}
+  \textbf{50}~(24), 17953--17979 (1994), \doi{10.1103/PhysRevB.50.17953},
+  \url{https://link.aps.org/doi/10.1103/PhysRevB.50.17953}.
+
+\bibitem{Kresse1999_PAW}
+G.~Kresse, D.~Joubert, From ultrasoft pseudopotentials to the projector
+  augmented-wave method. \emph{Phys. Rev. B} \textbf{59}~(3), 1758--1775
+  (1999), \doi{10.1103/PhysRevB.59.1758},
+  \url{https://link.aps.org/doi/10.1103/PhysRevB.59.1758}.
+
+\bibitem{PBE}
+J.~P. Perdew, K.~Burke, M.~Ernzerhof, Generalized Gradient Approximation Made
+  Simple. \emph{Phys. Rev. Lett.} \textbf{77}~(18), 3865--3868 (1996),
+  \doi{10.1103/PhysRevLett.77.3865},
+  \url{https://link.aps.org/doi/10.1103/PhysRevLett.77.3865}.
+
+\bibitem{WangThesis2022}
+Y.~Wang, \emph{High Entropy Transition Metal Carbides}, Ph.D. thesis, Queen
+  Mary University of London (2022),
+  \url{https://qmro.qmul.ac.uk/handle/123456789/82219}, table 7.1 and Chapter 8
+  corroborate the corresponding published experiments; not counted as
+  additional observations.
+
+\bibitem{Dusza2018HEC_Microstructure}
+J.~Dusza, P.~{\v{S}}vec, V.~Girman, R.~Sedl{\'a}k, E.~G. Castle,
+  T.~Csan{\'a}di, A.~Koval{\v{c}}{\'i}kov{\'a}, M.~J. Reece, Microstructure of
+  (Hf-Ta-Zr-Nb)C high-entropy carbide at micro and nano/atomic level.
+  \emph{Journal of the European Ceramic Society} \textbf{38}~(12), 4303--4307
+  (2018), \doi{10.1016/j.jeurceramsoc.2018.05.006},
+  \url{https://doi.org/10.1016/j.jeurceramsoc.2018.05.006}.
+
+\bibitem{Leng2021PhaseSeparation}
+Y.~Leng, Z.~Zhang, H.~Chen, S.~Du, J.~Liu, S.~Nie, Y.~Dong, P.~Zhang, S.~Dai,
+  Overcoming the phase separation within high-entropy metal carbide by
+  poly(ionic liquid)s. \emph{Chemical Communications} \textbf{57}~(30),
+  3676--3679 (2021), \doi{10.1039/D1CC00497B},
+  \url{https://doi.org/10.1039/D1CC00497B}.
+
+\bibitem{He2023OctalHEC}
+L.~He, L.~Liu, F.~Peng, W.~Zhang, N.~Lin, S.~Zhao, Y.~Ma, Z.~Wu, Host lattice
+  and solid solution formation in an octal-cation (NbTaZrTiHfVWMo)C high
+  entropy carbide ceramic. \emph{Journal of the European Ceramic Society}
+  \textbf{43}~(14), 5792--5801 (2023),
+  \doi{10.1016/j.jeurceramsoc.2023.06.061},
+  \url{https://doi.org/10.1016/j.jeurceramsoc.2023.06.061}.
+
+\bibitem{Zhang2024HECPhaseTransition}
+W.~Zhang, L.~Chen, Z.~Shi, W.~Lu, S.~Huo, Y.~Wang, Y.~Zhou, From single
+  high-entropy phase to multi-phase transition: Microstructural evolution of
+  multi-component carbide (ZrHfVNbMoW)C realized by adjusting Hf content and
+  temperature. \emph{Journal of the European Ceramic Society} \textbf{44}~(3),
+  1385--1395 (2024), \doi{10.1016/j.jeurceramsoc.2023.10.036},
+  \url{https://doi.org/10.1016/j.jeurceramsoc.2023.10.036}.
+
+\bibitem{Zhang2024HECCarbonDecomposition}
+W.~Zhang, K.~Li, L.~Chen, Z.~Shi, S.~Huo, B.~Wei, S.-J.~L. Kang, Y.~Wang,
+  Y.~Zhou, The phase decomposition in non-equimolar (ZrHfVNbMoW)C$_x$ complex
+  concentrated carbides via carbon content regulation. \emph{Journal of the
+  European Ceramic Society} \textbf{44}~(3), 1396--1403 (2024),
+  \doi{10.1016/j.jeurceramsoc.2023.10.050},
+  \url{https://doi.org/10.1016/j.jeurceramsoc.2023.10.050}.
+
+\bibitem{Stasiak2024CrHfMoTaWFilm}
+T.~Stasiak, S.~Debn{\'a}rov{\'a}, S.~Lin, N.~Koutn{\'a}, Z.~Czig{\'a}ny,
+  K.~Bal{\'a}zsi, V.~Bur{\v{s}}{\'i}kov{\'a}, P.~Va{\v{s}}ina, P.~Sou{\v{c}}ek,
+  Synthesis and characterization of ceramic high entropy carbide thin films
+  from the Cr-Hf-Mo-Ta-W refractory metal system. \emph{Surface and Coatings
+  Technology} \textbf{485}, 130839 (2024),
+  \doi{10.1016/j.surfcoat.2024.130839},
+  \url{https://doi.org/10.1016/j.surfcoat.2024.130839}.
+
+\bibitem{Hai2024NonstoichHEC}
+W.~Hai, S.~Zhang, M.~Gong, M.~Feng, M.~Liu, Y.~Chen, Synthesis, microstructure,
+  properties of nonstoichiometry high entropy carbide (MoNbTaTiW)C$_{4.5}$.
+  \emph{International Journal of Applied Ceramic Technology} \textbf{21}~(5),
+  3152--3161 (2024), \doi{10.1111/ijac.14756},
+  \url{https://doi.org/10.1111/ijac.14756}.
+
+\bibitem{Yudin2023CalciumHydrideHEC}
+S.~Yudin, S.~Volodko, D.~Moskovskikh, I.~Alimov, A.~Guryanov, S.~Zhevnenko,
+  H.~Guo, A.~Korotitsky, K.~Sidnov, S.~Roslyakov, C.~Zhang, Fabrication of
+  high-entropy carbide ceramics (Ti,Zr,Hf,Nb,Ta)C through low-temperature
+  calcium-hydride reduction of oxides. \emph{Journal of the European Ceramic
+  Society} \textbf{43}~(12), 5108--5116 (2023),
+  \doi{10.1016/j.jeurceramsoc.2023.04.056},
+  \url{https://doi.org/10.1016/j.jeurceramsoc.2023.04.056}.
+
+\end{thebibliography}

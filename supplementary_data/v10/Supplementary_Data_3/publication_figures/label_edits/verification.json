@@ -1,0 +1,18 @@
+{
+  "figure3_changed_pixels_outside_label_box": 0,
+  "xrd_normalization_csv_identical": true,
+  "figS_full_experimental_grid_part1.pdf": {
+    "size_points": [
+      511.20001220703125,
+      479.6665954589844
+    ],
+    "minimum_vector_font_at_6_5inch": 6.408450551196878
+  },
+  "figS_full_experimental_grid_part2.pdf": {
+    "size_points": [
+      511.20001220703125,
+      479.6665954589844
+    ],
+    "minimum_vector_font_at_6_5inch": 6.408450551196878
+  }
+}

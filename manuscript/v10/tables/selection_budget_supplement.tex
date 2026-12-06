@@ -1,0 +1,53 @@
+\clearpage
+\subsection*{S26. Joint-index selection budgets for the six new samples}
+\makeatletter
+\begingroup\def\@currentlabel{S26}\label{sec:selection_budget}\endgroup
+\makeatother
+
+This calculation for the six samples summarizes measured minimum matrix-cation ratios for subsets selected by the fixed joint-selection index. It is not a discovery-yield estimate for the full 3,301-candidate universe. The outcome is local minimum matrix abundance relative to nominal, not whole-sample elemental recovery or a phase-purity criterion.
+
+\paragraph{Fixed inputs and complete budget enumeration.}
+In the original sample order (HEC9 Re, Sc, Y; HEC10 Re+Sc, Sc+Y, Re+Y), the joint index gives descending average ranks $(1,2,5.5,3,5.5,4)$. The floor tie between HEC9 Y and HEC10 Sc+Y is retained. Every pooled budget $k=1,\ldots,6$ is reported. If a boundary tie contains $t$ samples and $a$ samples rank strictly above it, each member of that tied group receives inclusion weight $(k-a)/t$; all other weights are zero or one. Thus weights sum to $k$, and the reported mean is $k^{-1}\sum_i w_i r_{\min,i}$. No model, threshold, score or measurement is changed, and no inferential interval is calculated.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Measured minimum-retention summaries over all joint-index shortlist budgets.} The same six fixed observations and original numerical outcome convention are used throughout. Means apply fractional inclusion at boundary ties. NB* identifies arithmetic involving near-background entries, which are not established quantitative concentrations. These summaries of the six new samples do not estimate synthesis success.}
+\label{tab:selection_budget}
+\begin{tabular}{crl}
+\toprule
+$k$ & Mean $r_{\min}$ & Near-background scope \\
+\midrule
+1 & 0.6210 & None \\
+2 & 0.5805 & None \\
+3 & 0.4537 & None \\
+4 & 0.3503 & HEC10 Re+Y \\
+5 & 0.2812 & Fractional inclusion of tied NB* entries \\
+6 & 0.2352 & All three NB* entries \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+
+At $k=2$, the index selects HEC9 Re and HEC9 Sc, giving mean $r_{\min}=0.5805$. At $k=5$, each member of the lowest-priority tie receives weight $1/2$. Arithmetic involving these near-background entries is not interpreted as precise quantification of Y. Tied-outcome-rank sensitivity changes ranks only and is not used to calculate arithmetic means.
+
+\paragraph{Equal budgets within each cation order.}
+Within-order query rankings are HEC9 Re $>$ Sc $>$ Y and HEC10 Re+Sc $>$ Re+Y $>$ Sc+Y. Selecting $m=1,2,3$ samples from each order gives the cohort summaries in Table~\ref{tab:selection_budget_within_order}. A pooled budget and equal per-order budgets answer different allocation questions.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{\textbf{Joint-index selections at equal per-order budgets.} The index selects $m$ of the three HEC9 and $m$ of the three HEC10 observations. Original numerical NB* entries enter at $m\geq2$; no quantitative concentrations are inferred from their near-background designation.}
+\label{tab:selection_budget_within_order}
+\begin{tabular}{ccrl}
+\toprule
+$m$ per order & Total selected & Mean $r_{\min}$ & NB* scope \\
+\midrule
+1 & 2 & 0.4105 & None \\
+2 & 4 & 0.3503 & HEC10 Re+Y \\
+3 & 6 & 0.2352 & All three NB* samples \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+
+\paragraph{Reproducibility and limitations.}
+Supplementary Data~1 provides the input data, checksums, reproduction scripts and full-precision results for the selection-budget analysis. The six samples share one experimental source group; repeated selection budgets are not independent observations. The omission and pool-sensitivity qualifications remain in Section~\ref{sec:retention_robustness}.

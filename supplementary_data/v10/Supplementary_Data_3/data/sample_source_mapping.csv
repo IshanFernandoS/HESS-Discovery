@@ -1,0 +1,7 @@
+sample,nominal_cation_count,raw_XRD_file,characterization_record,record_pages
+HEC9_Re,9,HEC8+Re.xy,Erik_Experimental_Report_2025.pdf,19-23
+HEC9_Sc,9,HEC8+Sc.xy,Erik_Experimental_Report_2025.pdf,28-33
+HEC9_Y,9,HEC8+Y.xy,Erik_Experimental_Report_2025.pdf,24-27
+HEC10_ReSc,10,HEC8+Sc+Re.xy,Erik_HEC10_Characterization_2026.pdf,2
+HEC10_ScY,10,HEC8+Sc+Y.xy,Erik_HEC10_Characterization_2026.pdf,3
+HEC10_ReY,10,HEC8+Y+Re.xy,Erik_HEC10_Characterization_2026.pdf,4

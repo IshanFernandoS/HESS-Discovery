@@ -1,0 +1,57 @@
+{
+  "changes": [
+    {
+      "input": "figS_selection_sa20261014.pdf",
+      "input_sha256": "3cea1d31fee496bf9bd735e574948e3e7218d0f5aa01d483eed584e561512aef",
+      "output": "figS_selection_counts_clean.pdf",
+      "sha256": "9ec3f24f7dba7944718d5a087762e54c34a2f17822578523ccdd3533d1861a6a",
+      "source_clip_points": [
+        0.0,
+        25.0,
+        230.0,
+        185.0
+      ],
+      "operation": "Remove content outside the existing manuscript viewport; preserve visible scientific graphics."
+    },
+    {
+      "input": "figS_selection_sa20261014.pdf",
+      "input_sha256": "3cea1d31fee496bf9bd735e574948e3e7218d0f5aa01d483eed584e561512aef",
+      "output": "figS_selection_sensitivity_clean.pdf",
+      "sha256": "10d2d8ac33222d1a251def9c0ad84133ae3154e0cc5387183bcb1f2e1d583932",
+      "source_clip_points": [
+        0.0,
+        232.0,
+        468.0,
+        408.0
+      ],
+      "operation": "Remove content outside the existing manuscript viewport; preserve visible scientific graphics."
+    },
+    {
+      "input": "figure3_current.pdf",
+      "input_sha256": "fe8d799d994d33a98cab822f2470b35c24d9b97cd7a413e44eec72cc28185a84",
+      "output": "figure3_current.pdf",
+      "sha256": "13c6c58a1a3ff01ce956c5013db5e7c5e3df4158a140a6688502352e1a1def23",
+      "label_rectangle_points": [
+        0,
+        588.5,
+        92,
+        608.3
+      ],
+      "operation": "Replace display label Wang20 Cr-free with Wang20 no Cr; no plotted values changed."
+    },
+    {
+      "input": "figS_retention_spreads20261017.pdf",
+      "input_sha256": "5fc3c4ba5b9be589a6f33dd68a7a8db7f8fe910168a99961dfaa3b36e266bfe0",
+      "output": "figS_retention_spreads20261017.pdf",
+      "sha256": "b1afc0b744d2a0145b87e224bc09c2904f0d2b939e7e4b6f25ac5a5f011ed383",
+      "operation": "Standardize the axis title to Joint-selection index, I; preserve all numerical and graphical content."
+    },
+    {
+      "input": "figS_evenness_sa20261014.pdf",
+      "input_sha256": "35c240a70f95db199693567aac811c2299c3488cba5add91ca1a3b51d20a70a7",
+      "output": "figS_evenness_sa20261014.pdf",
+      "sha256": "5508d1a593a96e578ae7502048884c6211e3a2a5125240071edf2898f49800b9",
+      "operation": "Standardize the axis title to Joint-selection index, I; preserve all numerical and graphical content."
+    }
+  ]
+}
