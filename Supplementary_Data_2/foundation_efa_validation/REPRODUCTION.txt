@@ -1,0 +1,77 @@
+STRUCTURE-RESOLVED SURROGATE CALCULATIONS
+
+Extract Supplementary_Data_2.zip at the repository root. Run these
+commands from Supplementary_Data_2.
+
+
+1. CHECK THE STORED RESULTS
+
+  python verify_surrogate_data.py
+
+Recomputes, from the configuration energies:
+  - MACE-MP and CHGNet EFA for the 50 HEC7-HEC11 compositions and the
+    within-order Spearman correlations with the GNN;
+  - every representative-ensemble EFA in the HEC6 benchmark;
+  - the degeneracy-weighted EFA of the HEC6 AFLOW-POCC comparison;
+and checks that every structure listed in the three manifests is in
+configurations.tar.gz.
+
+
+2. REDRAW FIG. S15
+
+  python foundation_efa_validation/representative_ensembles/scripts/plot_external_rank_validation.py
+
+Panel A: Spearman agreement with POCC-DFT EFA for the 22 HEC6 compositions.
+Panel B: agreement of the GNN with MACE-MP, CHGNet and their mean-rank
+consensus for each HEC7-HEC11 set. Panel C (not shown in the paper): midrank
+percentiles, 1 - (rank - 0.5)/N, for HEC9 Sc/Y and HEC10 Re+Sc/Re+Y.
+Output: foundation_efa_validation/representative_ensembles/figures/.
+
+
+3. EXTRACT THE STRUCTURES
+
+  python unpack_configurations.py
+
+
+METHODS
+
+Structures: ordered B1 rocksalt supercells with carbon on the anion sublattice
+and the metals sharing the cation sublattice equimolarly (seed 42). HEC7-HEC11:
+200 configurations per composition at a = 4.5 A. HEC6 benchmark: nested
+ensembles of 50, 100, 200 and 400 configurations at a = 4.5 A and 200 at
+4.4 and 4.6 A. HEC6 AFLOW-POCC comparison: element symbols transferred onto the
+541 configurations of the standardized AFLOW six-cation rocksalt topology, with
+degeneracies read from the AFLOW POSCAR headers. This ensemble was generated
+for this comparison; it is not the original POCC-DFT configuration set.
+
+Energies: static single-point calculations on CPU, no relaxation.
+MACE-MP medium (2023-12-03, mace-torch 0.3.16, float32); CHGNet 0.3.0 as
+bundled with chgnet 0.4.2.
+
+EFA: representative ensembles use the inverse sample standard deviation of the
+energy per atom (ddof = 1), unweighted. The AFLOW-POCC comparison uses the
+degeneracy-weighted formula. The two definitions are kept separate.
+
+
+FILES
+
+representative_ensembles/data/
+  configuration_energies.csv   10,000 HEC7-HEC11 energies for both models.
+  structure_manifest.csv       Composition, sampling and cell data for each structure.
+  external_efa.csv             Per-composition GNN, MACE-MP and CHGNet EFA and ranks.
+representative_ensembles/tables/
+  order_specific_metrics.csv   Per-order Spearman correlations with the GNN.
+  matched_pair_results.csv     HEC9 Sc/Y and HEC10 Re+Sc/Re+Y.
+  rocksalt_geometry_validation.csv   Coordination and distance checks of the structures.
+representative_ensembles/hec6_representative_benchmark/
+  data/    energies, per-ensemble EFA, structure manifest, POCC-DFT references
+  tables/  metrics by ensemble size, lattice sensitivity, convergence, geometry checks,
+           comparison with the AFLOW-POCC ensemble
+data/
+  mace_hec6_new_pocc.csv, chgnet_hec6_new_pocc.csv   AFLOW-POCC energies (11,902 per model)
+  hec6_mace_efa_vs_dft.csv, hec6_chgnet_efa_vs_dft.csv
+  hec6_new_pocc_configuration_manifest.csv
+
+calculation_scripts/ contains the generation, inference and aggregation scripts.
+They need ase, mace-torch and chgnet (requirements-calculation.txt) and the model releases
+in model_resources.json.
