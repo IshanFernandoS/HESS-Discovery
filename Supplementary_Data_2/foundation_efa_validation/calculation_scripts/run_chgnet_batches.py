@@ -9,6 +9,7 @@ from ase.io import read
 from pymatgen.io.ase import AseAtomsAdaptor
 ROOT=Path(__file__).resolve().parents[2]; OUT=ROOT/'foundation_efa_validation'/'representative_ensembles'; DATA=OUT/'data'; LOG=OUT/'logs'/'calculation.log'
 def main():
+    LOG.parent.mkdir(parents=True, exist_ok=True)
     d=pd.read_csv(DATA/'configuration_energies.csv');
     if 'CHGNet_energy_per_atom' not in d: d['CHGNet_energy_per_atom']=np.nan
     d['CHGNet_total_energy']=d.get('CHGNet_total_energy',np.nan); d['CHGNet_error']=d.get('CHGNet_error','')

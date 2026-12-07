@@ -1,8 +1,7 @@
 cff-version: 1.2.0
 type: software
 title: HESS-Discovery
-version: "1.0.0"
-message: "Please cite this software version and the accompanying manuscript when using the code."
+message: "Please cite this software and the accompanying study."
 authors:
   - family-names: Fernando
     given-names: Ishan

@@ -9,8 +9,9 @@ from ase.io import read
 ROOT=Path(__file__).resolve().parents[2]; B=ROOT/'foundation_efa_validation'/'representative_ensembles'/'hec6_representative_benchmark'; DATA=B/'data'; LOG=B/'logs'/'hec6_representative_benchmark.log'; MAN=DATA/'hec6_representative_structure_manifest.csv'; CSV=DATA/'hec6_representative_configuration_energies.csv'; PAR=DATA/'hec6_representative_configuration_energies.parquet'
 def log(s): print(s,flush=True); LOG.open('a',encoding='utf-8').write(s+'\n')
 def main():
+ LOG.parent.mkdir(parents=True, exist_ok=True)
  if not (B/'ROCKSALT_GEOMETRY_TEST_PASSED.txt').exists(): raise RuntimeError('geometry gate missing')
- d=pd.read_csv(PAR) if PAR.exists() else (pd.read_csv(CSV) if CSV.exists() else pd.read_csv(MAN))
+ d=pd.read_parquet(PAR) if PAR.exists() else (pd.read_csv(CSV) if CSV.exists() else pd.read_csv(MAN))
  for m in ['MACE','CHGNet']:
   col=m+'_energy_per_atom'; tcol=m+'_total_energy'; err=m+'_error';
   if col not in d:d[col]=np.nan

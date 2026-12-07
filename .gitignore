@@ -9,7 +9,6 @@ __pycache__/
 *.pyc
 .DS_Store
 
-!/Supplementary_Data_3/publication_figures/scy_sps_display.png
 /.venv/
 /.venv-energy/
 /Supplementary_Data_*.zip

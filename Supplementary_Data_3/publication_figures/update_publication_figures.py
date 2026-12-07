@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Assemble Figs. 2, S18, S19 and S27 from the raw XRD scans and the SEM, EDS and SPS panels.
 
-Reads the Data 3 montage, EDS panel and scans; the Sc+Y SPS display is the image
-embedded in Fig. S18 (HEC10 samples, panel A) of the accompanying manuscript.
+Reads the Data 3 montage, EDS panel and scans. Page two of Fig. S18 also uses
+the Sc+Y SPS display embedded in the supplementary materials PDF.
 For the XRD traces alone, use plot_xrd.py.
 """
 from pathlib import Path
-import argparse, csv, hashlib, json
+import argparse, csv, hashlib, io, json
 import numpy as np
 from PIL import Image
 import matplotlib
@@ -19,6 +19,7 @@ ap.add_argument('--inputs',type=Path,default=Path(__file__).parent/'inputs')
 ap.add_argument('--data',type=Path,default=Path(__file__).parent.parent)
 ap.add_argument('--output',type=Path,default=Path(__file__).parent/'reproduced'/'outputs')
 ap.add_argument('--previews',type=Path,default=Path(__file__).parent/'reproduced'/'previews')
+ap.add_argument('--supplementary-pdf', type=Path, help='supplementary materials PDF containing the complete Fig. S18 Sc+Y SPS display')
 a=ap.parse_args();a.output.mkdir(parents=True,exist_ok=True);a.previews.mkdir(parents=True,exist_ok=True)
 plt.rcParams.update({'font.family':'serif','font.serif':['Liberation Serif','STIXGeneral','DejaVu Serif'],'mathtext.fontset':'stix','pdf.fonttype':42,
  'ps.fonttype':42,'axes.linewidth':.8,'xtick.direction':'in','ytick.direction':'in',
@@ -45,7 +46,7 @@ manifest={'description':__doc__,'raw_counts_unchanged':True,'raw_angles_unchange
   'preserved_EDS_source_pixel_rectangle':[5140,340,8180,8460]},
  'figure_S18':{'layout':'Two pages, three samples per page; capital panel labels.',
   'preserved_SPS_and_SEM_source_pixel_rectangle':[0,0,1417,3686],
-  'ScY_SPS_source':'scy_sps_display.png, manuscript Fig. S18, HEC10 Sc+Y SPS panel',
+  'ScY_SPS_source':'Supplementary materials, Fig. S18, HEC10 Sc+Y SPS panel',
   'ScY_SPS_display':'RGB plot-area pixels from the manuscript figure, with the manuscript axis limits.'},
  'inputs':{},'outputs':{}}
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
@@ -72,10 +73,21 @@ def sem_at(fig,sid,rect,W,H,fontsize=14):
   ax.plot([x0,x1],[y,y],color='white',lw=1.8,solid_capstyle='butt')
   ax.text((x0+x1)/2,y+34,label,ha='center',va='center',color='white',fontsize=fontsize)
  return ax
-def scy_sps_curve():
- p=Path(__file__).with_name('scy_sps_display.png')
- manifest['inputs'][p.name]=sha(p)
- return Image.open(p).convert('RGB')
+def scy_sps_curve(pdf):
+    import pymupdf
+
+    expected = '7cc2a74215d3fb3a456ea989f3a3647eadb36cb983faf1abb8e5a6d21e5ef384'
+    with pymupdf.open(pdf) as document:
+        for page in document:
+            for item in page.get_images():
+                if item[2:4] != (1361, 975):
+                    continue
+                raw = document.extract_image(item[0])['image']
+                im = Image.open(io.BytesIO(raw)).convert('RGB')
+                if hashlib.sha256(im.tobytes()).hexdigest() == expected:
+                    manifest['inputs']['Sc+Y SPS display (RGB)'] = expected
+                    return im
+    raise ValueError('The supplied PDF does not contain the reference Fig. S18 Sc+Y display.')
 
 def save(fig,name):
  p=a.output/(name+'.pdf');fig.savefig(p,metadata={'Title':name,'Creator':None,'Producer':None,'CreationDate':None,'ModDate':None})
@@ -124,8 +136,10 @@ save(fig,'figure2_current')
 # The original SPS and SEM image areas are preserved, except for the Sc+Y SPS
 # display, which uses the complete trace as printed in Fig. S18.
 im=grid_im;W=im.width;H=1871
-scy_curve=scy_sps_curve()
-for part in range(2):
+scy_curve=scy_sps_curve(a.supplementary_pdf) if a.supplementary_pdf else None
+if scy_curve is None:
+ print('Fig. S18 page 2 requires --supplementary-pdf. Generating the other figures.')
+for part in range(2 if scy_curve is not None else 1):
  fig=plt.figure(figsize=(7.1,7.1*H/W))
  offset=part*1815
  strip=im.crop((0,offset,1417,offset+H))

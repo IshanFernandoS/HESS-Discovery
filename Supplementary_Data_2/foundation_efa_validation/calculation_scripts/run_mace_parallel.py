@@ -34,6 +34,7 @@ def worker(wid, items, part):
     pd.DataFrame(out).to_csv(part,index=False); print(f'worker={wid} complete rows={len(out)} elapsed_s={time.time()-t:.1f}',flush=True)
 
 def main():
+    LOG.parent.mkdir(parents=True, exist_ok=True)
     base=pd.read_csv(DATA/'configuration_energies.csv') if (DATA/'configuration_energies.csv').exists() else pd.read_csv(DATA/'structure_manifest.csv')
     if 'MACE_energy_per_atom' not in base: base['MACE_energy_per_atom']=np.nan
     missing=[(int(i),p) for i,p in zip(base.index[base.MACE_energy_per_atom.isna()],base.loc[base.MACE_energy_per_atom.isna(),'structure_path'])]

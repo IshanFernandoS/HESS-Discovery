@@ -1,6 +1,6 @@
 STRUCTURE-RESOLVED SURROGATE CALCULATIONS
 
-Extract Supplementary_Data_2.zip at the repository root. Run these
+Install the data using verify_archive.py as described in the root README. Run these
 commands from Supplementary_Data_2.
 
 
@@ -23,9 +23,12 @@ configurations.tar.gz.
 
 Panel A: Spearman agreement with POCC-DFT EFA for the 22 HEC6 compositions.
 Panel B: agreement of the GNN with MACE-MP, CHGNet and their mean-rank
-consensus for each HEC7-HEC11 set. Panel C (not shown in the paper): midrank
+consensus for each HEC7-HEC11 set. Panel C (source-data comparison): midrank
 percentiles, 1 - (rank - 0.5)/N, for HEC9 Sc/Y and HEC10 Re+Sc/Re+Y.
 Output: foundation_efa_validation/representative_ensembles/figures/.
+The HEC6 POCC surrogate comparison uses its deposited GNN reference in
+foundation_efa_validation/tables/hec6_reference_gnn.csv. The selected
+graph-local checkpoint is verified separately in Supplementary Data 1.
 
 
 3. EXTRACT THE STRUCTURES

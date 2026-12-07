@@ -1,100 +1,96 @@
-# HESS-Discovery
+# Basin-guided joint selection of higher-order carbides: host formation and matrix-cation incorporation
 
-Software accompanying *Basin-guided joint selection of higher-order carbides: host formation and matrix-cation incorporation* by Ishan Fernando, Erik Poloni, Young-ok Cha, Michael Reece, Sajad Haq, Charles Footer and Yang Hao.
+HESS-Discovery contains the code for screening 3,301 equimolar HEC5–HEC11 compositions drawn from Cr, Hf, Mo, Nb, Re, Sc, Ta, Ti, V, W, Y and Zr. The experimental comparison concerns cation incorporation in the carbide matrix of six characterized HEC9/HEC10 samples with a shared eight-metal base. The HEC11 synthesis attempt was processing-censored.
 
-This code ranks equimolar carbide compositions and compares their scores with experimental matrix-region cation incorporation. The screen covers all 3,301 combinations of five to eleven metals drawn from Cr, Hf, Mo, Nb, Re, Sc, Ta, Ti, V, W, Y and Zr.
+## Screening method
 
-## Method
+Filter 1 uses eight descriptors: mean reference-carbide formation enthalpy, formation gap, electronegativity mismatch, carbon affinity, minimum reference-carbide melting point, mean valence-electron count, carbide-formation dispersion and the metal–metal interaction index (MSI). A 28-component, full-covariance Gaussian mixture assigns soft memberships. Phase support uses 35 single-phase and 10 multiphase labels with symmetric unit pseudocounts. Each descriptor maps support through up to 20 quantile bins with three-bin smoothing. The basin score averages the eight terms.
 
-**Filter 1.** Eight descriptors encode mean carbide formation enthalpy, formation gap, electronegativity mismatch, carbon affinity, minimum carbide melting point, mean valence-electron count, carbide-formation dispersion and metal–metal interactions. A 28-component, full-covariance Gaussian mixture provides soft memberships. Component phase support uses 35 single-phase and 10 multiphase labels with symmetric unit pseudocounts. Each descriptor maps support through up to 20 quantile bins with three-bin smoothing. The basin score is the mean of the eight support terms.
+The GNN predicts entropy-forming ability (EFA) from composition graphs. Of 35 features per element, 34 enter one active GATv2 convolution and the last defines the edge attribute. The convolution averages 32 heads across four output channels. Graph-local GraphNorm, activation dropout and attention pooling precede scalar readout. The 490 HEC5 training compositions are distinct from the 55 HEC5 and 22 HEC6 compositions used for checkpoint selection.
 
-**Filter 2.** From 35 features per element, 34 are passed to a single active GATv2 message-passing block and the last defines the edge attribute. Its 32 averaged attention heads produce four channels, followed by graph-local GraphNorm, activation dropout, attention pooling and scalar EFA prediction. Attention and activation dropout are both 0.2 during training. The HEC5 split contains 490 training and 55 model-selection compositions. Checkpoint selection also used 22 HEC6 references. The released graph-local checkpoint corresponds to epoch 170 at learning rate 0.0002.
-
-**Joint selection.** Within each cation order, candidates are ranked by basin support and then by predicted EFA within the retained set. Ties use average ranks after rounding to eight decimals. A candidate's selection frequency `f` on a 40 × 40 grid of retained fractions (0.05–0.50 for each filter) gives `I = (f − 0.075625) / (1 − 0.075625)`. At α = 0.30 and η = 0.50, Filter 1 retains 993 candidates and both stages retain 498. Of these, 201 also appear on the size-matched EFA shortlist.
-
-**Experimental scope.** Six characterized HEC9/HEC10 samples share an eight-metal base. The attempted HEC11 composition was processing-censored. Retention refers to local matrix composition. The combined comparison comprises 12 reports on 11 chemistries, including source-specific Cr measurements. Rank comparisons and score-to-outcome calibration were developed after characterization using fixed screening scores. These three datasets cover the primary matched series and specified literature cohorts.
+Within each cation order, Filter 1 ranks candidates by basin support and Filter 2 ranks survivors by predicted EFA. Scores are rounded to eight decimal places before midranking. For selection frequency `f` across a 40 × 40 grid spanning 0.05–0.50 in each retained fraction, the joint-selection index is `I = (f − 0.075625) / (1 − 0.075625)`. At retained fractions 0.30 and 0.50, 993 candidates pass Filter 1 and 498 pass both filters. The retention comparisons use fixed screening scores. Baseline comparisons and score-to-outcome calibration were developed after characterization.
 
 ## Data and installation
 
-Download the three ZIP files from the [v1.0.0 release](https://github.com/IshanFernandoS/HESS-Discovery/releases/tag/v1.0.0). The folder inside each ZIP matches its code directory. Place the ZIPs in the root of a checkout of the same tag. The internal manifests cover **154 files** in total (106 in Data 1, 35 in Data 2 and 13 in Data 3), excluding the three manifests themselves.
+Obtain the three supplementary archives accompanying the research and place them together in a directory outside the checkout. Each code directory mirrors the data directory of the same name.
 
-| Archive | Contents | SHA-256 |
-| --- | --- | --- |
-| `Supplementary_Data_1.zip` | Frozen scores, fitted models, inputs, retention records and sensitivity analyses | `93de5ac5db1fea8ff39775182e7b68b5f2ba9da35f91d79c3d34018e8d9e9754` |
-| `Supplementary_Data_2.zip` | Structure ensembles, stored MACE-MP/CHGNet energies, reference EFA and rank comparisons | `f5dec3f403aaa68e12a55206dbe7d048ef0e5595617325c51d371cb9f3e40a69` |
-| `Supplementary_Data_3.zip` | Experimental characterization summaries, matrix EDS compositions, publication figure inputs and six raw XRD scans | `f139acf50b79ebb27af29c02b3af3f64b54cd1b9918cb110b70d37dbdd97705c` |
+| Archive | Contents |
+| --- | --- |
+| `Supplementary_Data_1.zip` | Candidate scores, descriptor inputs, fitted models, retention records and sensitivity analyses |
+| `Supplementary_Data_2.zip` | MACE-MP and CHGNet configuration energies, structures, settings and reference comparisons |
+| `Supplementary_Data_3.zip` | Experimental characterization summaries, matrix EDS compositions, figure inputs and six raw XRD scans |
 
-From the repository root, use a Python 3.10 virtual environment. Activate it with `source .venv/bin/activate` on Linux/macOS or `.\.venv\Scripts\Activate.ps1` in PowerShell after creating it. All three verification workflows can share this environment.
+Use Python 3.10. From the repository root, create and activate a virtual environment (`source .venv/bin/activate` on Linux/macOS or `.\.venv\Scripts\Activate.ps1` in PowerShell).
 
 ```sh
 python -m venv .venv
-# Activate .venv, then run:
+# Activate the environment, then run:
 python -m pip install -r Supplementary_Data_1/requirements.txt -r Supplementary_Data_2/requirements.txt -r Supplementary_Data_3/requirements.txt
-python verify_archive.py --zip
-python -m zipfile -e Supplementary_Data_1.zip .
-python -m zipfile -e Supplementary_Data_2.zip .
-python -m zipfile -e Supplementary_Data_3.zip .
+python verify_archive.py --install "/path/to/archive-directory"
 python verify_archive.py
 ```
 
-Run each command below from the folder named in its heading. Use a new working copy for optional structure or energy generation. The standard workflow uses the deposited weights and energies.
+The installer locates each internal `SHA256SUMS.txt`, verifies every listed file and installs the contents beside the code. Data 1 and 3 have two nested directories with the same name. Data 2 has one. If extracting manually, copy the **contents of the directory containing the manifest** into the matching repository directory. For example, the resulting paths include `Supplementary_Data_1/release_artifacts`, `Supplementary_Data_2/foundation_efa_validation` and `Supplementary_Data_3/raw_xrd`. Run `python verify_archive.py` again to check the extracted files.
 
 ## Supplementary Data 1: screening and retention
 
-| Command | Output or check |
+Run these commands from `Supplementary_Data_1/`. The default workflow uses the fitted models and the frozen candidate universe.
+
+| Command | Result |
 | --- | --- |
-| `python verify_data.py` | Data 1 checksums, candidate counts, Fig. 3 and Fig. 4 statistics, Table S12 Sc ratio |
-| `python verify_models.py` | GNN predictions and eight-input Filter-1 support for all candidates |
-| `python screening/verify_joint_selection.py` | Joint indices, EFA-only controls, threshold budgets and retention correlations |
-| `python analyses/descriptor_support/rebuild_filter1_support.py` | Per-descriptor support terms from the stored responsibilities |
-| `python reproduce_source_figures.py` | Source-data plots for Figs. 1–4 and S13; manuscript layout was assembled separately |
+| `python verify_data.py` | Candidate universe, reference counts, retention and evenness correlations, and figure statistics |
+| `python verify_models.py` | CPU inference with the selected checkpoint and Filter-1 support for all 3,301 candidates |
+| `python screening/verify_joint_selection.py` | Joint index, EFA-only threshold frequencies and matched-budget controls |
+| `python screening/calculate_descriptors.py` | Candidate enumeration, raw descriptor reconstruction and MSI differences |
+| `python analyses/descriptor_support/rebuild_filter1_support.py` | Descriptor normalization and individual phase-support terms |
+| `python analyses/descriptor_support/verify_pseudocounts.py` | Pseudocount sensitivity of basin scores, ranks and retained sets |
+| `python reproduce_source_figures.py` | Source plots for Figs. 1–4 and S13 in `reproduced_figures/` |
 | `python analyses/filter_ablation/plot_filter_ablation.py` | Fig. S16 |
 | `python analyses/pooled_pool_sensitivity/reproduce_pooled_sensitivity.py` | Pooled candidate-pool sensitivity, Table 3 |
-| `python analyses/candidate_pool_deletion/scripts/rank_sensitivity.py` | Six-specimen rank, omission and near-background Y sensitivity |
-| `python analyses/candidate_pool_deletion/scripts/pool_sensitivity.py` | Fig. S13 candidate-pool perturbations |
-| `python analyses/candidate_pool_deletion/scripts/composition_rank_sensitivity.py` | Table 2 and Table S42, composition ranks at 10–80% deletion |
-| `python analyses/candidate_pool_deletion/scripts/plot_figures.py` | Section S25 figures |
-| `python analyses/selection_budget/scripts/verify_ranks_and_budgets.py` | Section S26 ranks and selection budgets |
-| `python analyses/selection_budget/scripts/plot_selection_budgets.py` | Section S26 figure |
-| `python analyses/gnn_dropout/recompute_matched_pairs.py` | Fig. 4A matched-pair differences from 5,000 deposited dropout passes per pair |
-| `python analyses/verify_table_s27.py` | Table S27 group-held-out calibration errors for retention and evenness |
+| `python analyses/candidate_pool_deletion/scripts/rank_sensitivity.py` | Specimen omission and near-background Y rank sensitivity |
+| `python analyses/candidate_pool_deletion/scripts/pool_sensitivity.py` | Candidate-pool perturbations |
+| `python analyses/candidate_pool_deletion/scripts/composition_rank_sensitivity.py` | Rank preservation under 10–80% deletion |
+| `python analyses/candidate_pool_deletion/scripts/plot_figures.py` | Candidate-pool sensitivity figures |
+| `python analyses/selection_budget/scripts/verify_ranks_and_budgets.py` | Retention under pooled and within-order selection budgets |
+| `python analyses/selection_budget/scripts/plot_selection_budgets.py` | Selection-budget figure |
+| `python analyses/gnn_dropout/recompute_matched_pairs.py` | Fig. 4A from 5,000 deposited dropout passes per matched pair |
+| `python analyses/verify_table_s27.py` | Group-held-out calibration errors for retention and evenness |
 
-### Figure 4 and Fig. S13 source data
+Fig. 4B uses the Table S12 matrix ratios. Fig. 4C reads `data/figure4/Figure4C_composition_paths.csv` and highlights the highest index among the displayed compositions at each order. Fig. S13 uses the sample-omission and candidate-pool draws. Main-figure source plots can be assembled into the article layout separately.
 
-Run `python reproduce_source_figures.py` from `Supplementary_Data_1/`. Each panel is written to `reproduced_figures/` as PDF, SVG and PNG.
+**Descriptor provenance.** Seven raw descriptors reproduce from the reference-carbide workbook to its reported precision. For MSI, the original tuple-key lookup and pair-energy list reproduce 3,230 of 3,301 deposited values. The reconstruction writes the 71 differences to `screening/reproduced/msi_differences.csv`. The reported rankings use the deposited MSI values in `release_artifacts/basin_inputs.csv`.
 
-| Panel | Deposited input under Data 1 | Output stem |
-| --- | --- | --- |
-| Fig. 4A, matched-pair dropout | `data/figure4/query_indices_by_pass.csv` and `paired_delta_summary.csv` in the same folder | `figure4A_all_dropout_passes` |
-| Fig. 4B, Sc incorporation | `data/experimental/TableS12_matrix_composition.csv` (cation ratios and between-region SDs) | `figure4B_matrix_ratios` |
-| Fig. 4C, composition-expansion paths | `data/figure4/Figure4C_composition_paths.csv` (indices, evidence symbols, parent nodes and highlighted path) | `figure4C_composition_paths` |
-| Fig. S13, sample omission and candidate-pool perturbations | `data/figure4/panelB_summary_derived.csv` (plotted counts), `data/figure4/panelB_draw_level_derived.csv` (200 draws per row) | `figureS13_candidate_pool_fractions` |
+**Optional model fitting.** To run the original BIC search, use `python screening/fit_basin.py reproduced_fit` with a new output directory. For the HEC5 starting-model training routine, use `python train_starting_gnn.py`. For the selected graph-local fine-tuning protocol, use `python finetune_gnn.py`; it starts from the deposited original checkpoint and selects on HEC6 MAE subject to the HEC5 holdout guard. Use `python finetune_gnn.py --check-only` to check inputs and baseline predictions without training.
 
-The Fig. 4A source plot includes all 5,000 passes per pair. The manuscript crops the displayed histograms at ΔI = −0.27. In Fig. 4C the dark path connects the highest index **among the displayed compositions** at each successive order. The two Fig. S13 input files retain their original `panelB_` prefix in the deposit.
+## Supplementary Data 2: structure-resolved calculations
 
-## Supplementary Data 2: surrogate energies and structures
+Run from `Supplementary_Data_2/`.
 
-| Command | Output or check |
+| Command | Result |
 | --- | --- |
-| `python verify_surrogate_data.py` | Per-composition EFA and rank correlations from stored energies, HEC6 comparisons and structure manifests |
-| `python foundation_efa_validation/representative_ensembles/scripts/plot_external_rank_validation.py` | Fig. S15 and supporting source data |
-| `python unpack_configurations.py` | Extract all 39,502 deposited structure files |
+| `python verify_surrogate_data.py` | EFA and rank comparisons from stored configuration energies and structure manifests |
+| `python foundation_efa_validation/representative_ensembles/scripts/plot_external_rank_validation.py` | Fig. S15 and its source data |
+| `python unpack_configurations.py` | Extract the 39,502 structure files for independent calculations |
 
-The verification reads stored energies. For new energy calculations, use a separate working copy and install `requirements-calculation.txt`. The structures, model releases and calculation settings are documented in `foundation_efa_validation/REPRODUCTION.txt` and `foundation_efa_validation/model_resources.json`. AFLOW topology generation also requires an AFLOW executable.
+For new energy calculations, use a separate checkout and install `requirements-calculation.txt` from Data 2. Model identifiers are in the archive's `foundation_efa_validation/model_resources.json`. AFLOW topology generation requires an AFLOW executable. See the [calculation protocol](Supplementary_Data_2/foundation_efa_validation/REPRODUCTION.txt).
 
 ## Supplementary Data 3: experimental figures
 
-| Command | Output or check |
+Run from `Supplementary_Data_3/`.
+
+| Command | Result |
 | --- | --- |
-| `python plot_xrd.py` | Six measured XRD scans, as raw counts and normalized to the matrix (111) reflection |
-| `python publication_figures/update_publication_figures.py` | Figs. 2, S18, S19 and S27 from six XRD scans, deposited micrographs and the Sc+Y SPS display |
+| `python plot_xrd.py` | Six XRD scans in raw counts and normalized to the matrix (111) reflection |
+| `python publication_figures/update_publication_figures.py` | Fig. 2, the first page of Fig. S18, and Figs. S19 and S27 |
 
-Figure 2 uses the six raw XRD scans and the deposited SEM and matrix-composition figure inputs from Data 3. For Fig. S18, the repository supplies `publication_figures/scy_sps_display.png`, the plot-area image from the submitted HEC10 Sc+Y SPS panel. It reproduces the displayed trace. The other SPS panels come from the Data 3 montage.
+For **both pages of Fig. S18**, supply the accompanying supplementary materials PDF containing the complete HEC10 Sc+Y SPS panel:
 
-From `Supplementary_Data_3/`, run `python publication_figures/update_publication_figures.py`. The script writes `figure2_current.pdf` and the two pages of Fig. S18, `figS_full_experimental_grid_part1.pdf` and `figS_full_experimental_grid_part2.pdf`, to `publication_figures/reproduced/outputs/`.
+```sh
+python publication_figures/update_publication_figures.py --supplementary-pdf "/path/to/supplementary-materials.pdf"
+```
+
+The script reads the compressed image directly from the PDF and checks its decoded pixels against the reference. The Data 3 montage contains an abbreviated trace for this specimen. Outputs are written to `publication_figures/reproduced/outputs/`.
 
 ## Citation and licence
 
-Ishan Fernando, *HESS-Discovery*, version 1.0.0. See [CITATION.cff](CITATION.cff) for the software citation and the manuscript above for the scientific study.
-
-The [MIT licence](LICENSE) covers the author-written software. The experimental data and images, model weights and third-party software remain subject to their respective terms.
+See [CITATION.cff](CITATION.cff) for the software citation. The [MIT licence](LICENSE) covers author-written software. Experimental data, images, model weights and third-party software retain their respective terms.

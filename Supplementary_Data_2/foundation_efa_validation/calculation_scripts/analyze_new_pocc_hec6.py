@@ -28,9 +28,10 @@ def main():
  for model in ['mace','chgnet']:
   q=DATA/f'{model}_hec6_efa.csv'
   if q.exists(): merged=merged.merge(pd.read_csv(q),on='composition',how='left')
- gpaths=[ROOT/'validation_outputs/deephec_best_gnn_8_2_64_93_check/hec6_dft_predictions.csv',ROOT/'validation_outputs/stage2_model_139999_consistency_check/hec6_dft_predictions.csv']
- gp=next((x for x in gpaths if x.exists()),None)
- if gp:
-  g=pd.read_csv(gp).drop_duplicates('Composition'); g=g.rename(columns={'Composition':'composition','Predicted_EFA':'GNN_EFA'}); merged=merged.merge(g[['composition','GNN_EFA']],on='composition',how='left'); z=merged.dropna(subset=['GNN_EFA']); q=metric('composition-GNN',z.DFT_EFA,z.GNN_EFA); q['pairwise_order_accuracy']=pairacc(z.DFT_EFA,z.GNN_EFA); rows.append(q)
+ g=pd.read_csv(TAB/'hec6_reference_gnn.csv',usecols=['composition','GNN_EFA'])
+ merged=merged.merge(g,on='composition',how='left',validate='one_to_one')
+ if merged.GNN_EFA.isna().any(): raise ValueError('Incomplete HEC6 GNN reference')
+ q=metric('composition-GNN',merged.DFT_EFA,merged.GNN_EFA)
+ q['pairwise_order_accuracy']=pairacc(merged.DFT_EFA,merged.GNN_EFA); rows.append(q)
  merged.to_csv(DATA/'hec6_new_pocc_efa_comparison.csv',index=False); pd.DataFrame(rows).to_csv(TAB/'hec6_new_pocc_model_metrics.csv',index=False); (TAB/'hec6_new_pocc_metrics.json').write_text(json.dumps({'metrics':rows,'note':'New standardized AFLOW-POCC topology-transfer ensemble; not configuration-identical to the reference DFT configurations.'},indent=2),encoding='utf-8'); print(pd.DataFrame(rows).to_string(index=False))
 if __name__=='__main__': main()
