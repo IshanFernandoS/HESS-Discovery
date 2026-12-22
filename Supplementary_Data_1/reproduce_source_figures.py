@@ -1,3 +1,5 @@
+# Archived source-panel names are retained for input compatibility.
+# Current article identifiers are mapped in docs/manuscript_reproduction_map.csv.
 """Plot the deposited source data for Figs. 1-4 and S13 (individual panel exports).
 
 Usage: python reproduce_source_figures.py
@@ -77,7 +79,7 @@ def composition_paths():
                ncol=2, fontsize=7.5, frameon=False)
     cb = fig.colorbar(plt.cm.ScalarMappable(norm=norm, cmap='viridis'),
                       cax=fig.add_axes([.06, .14, .30, .035]), orientation='horizontal')
-    cb.set_ticks([lower, 0, .25, .5, .75, 1], labels=['−0.082', '0', '0.25', '0.50', '0.75', '1.00'])
+    cb.set_ticks([lower, 0, .25, .5, .75, 1], labels=['âˆ’0.082', '0', '0.25', '0.50', '0.75', '1.00'])
     cb.ax.tick_params(labelsize=7)
     cb.ax.get_xticklabels()[0].set_ha('right')
     cb.set_label('Joint-selection index, I')

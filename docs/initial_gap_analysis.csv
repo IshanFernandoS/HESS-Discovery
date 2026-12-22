@@ -1,5 +1,0 @@
-area,finding,status,action
-Latest manuscript,Local version28 has four figures; requested release has Figure5 and additional benchmarks,Requires authoritative source,Obtain PDF/LaTeX export before assigning final numbering
-Inference,Selected graph-local checkpoint and frozen inputs located,Run queued,Verify all3301 predictions
-Descriptor provenance,Earlier verification identifies71 MSI reconstruction differences,Unresolved source provenance,Preserve deposited values; do not repair by inference
-Prior release,Public commit9684641 preserved in local archive/pre-npj-20261222 tag,Preserved,No external publication without approval

@@ -1,0 +1,67 @@
+manuscript_location,reported_value,recomputed_value,absolute_difference,tolerance,verification_status
+Table S33: EFA percentile precision3_percent,52.12,52.12000000000028,2.8421709430404007e-13,0.005,passed
+Table S33: EFA percentile exact3_percent,4.44,4.43999999999998,2.042810365310288e-14,0.005,passed
+Table S33: EFA percentile all9_retention,0.4516,0.4515869057738093,1.309422619072409e-05,5e-05,passed
+Table S33: EFA percentile all9_evenness,0.9615,0.9615199966908744,1.999669087437983e-05,5e-05,passed
+Table S33: EFA percentile Yfree6_retention,0.4875,0.48745903266666746,4.096733333253111e-05,5e-05,passed
+Table S33: EFA percentile Yfree6_evenness,0.9673,0.967264164460172,3.5835539827999696e-05,5e-05,passed
+Table S33: Arithmetic mean precision3_percent,69.94,69.9388888888898,0.001111111110191132,0.005,passed
+Table S33: Arithmetic mean exact3_percent,23.23,23.22666666666711,0.003333333332889765,0.005,passed
+Table S33: Arithmetic mean all9_retention,0.4718,0.47178384585317423,1.6154146825764215e-05,5e-05,passed
+Table S33: Arithmetic mean all9_evenness,0.9637,0.9636893059690443,1.0694030955660239e-05,5e-05,passed
+Table S33: Arithmetic mean Yfree6_retention,0.5481,0.5480822193333243,1.77806666756819e-05,5e-05,passed
+Table S33: Arithmetic mean Yfree6_evenness,0.9751,0.9751180145128737,1.8014512873754107e-05,5e-05,passed
+Table S33: Fixed-ideal TOPSIS precision3_percent,69.81,69.80666666666767,0.003333333332335542,0.005,passed
+Table S33: Fixed-ideal TOPSIS exact3_percent,24.32,24.32000000000049,4.902744876744691e-13,0.005,passed
+Table S33: Fixed-ideal TOPSIS all9_retention,0.4814,0.48138553568452336,1.4464315476636624e-05,5e-05,passed
+Table S33: Fixed-ideal TOPSIS all9_evenness,0.9649,0.9648760240646501,2.397593534986253e-05,5e-05,passed
+Table S33: Fixed-ideal TOPSIS Yfree6_retention,0.5539,0.5538747619999931,2.523800000686638e-05,5e-05,passed
+Table S33: Fixed-ideal TOPSIS Yfree6_evenness,0.9756,0.9756397494699337,3.974946993368089e-05,5e-05,passed
+Table S33: Vector-normalized TOPSIS precision3_percent,68.88,68.88000000000098,9.805489753489383e-13,0.005,passed
+Table S33: Vector-normalized TOPSIS exact3_percent,22.28,22.28000000000043,4.298783551348606e-13,0.005,passed
+Table S33: Vector-normalized TOPSIS all9_retention,0.4778,0.477783582708333,1.6417291667014666e-05,5e-05,passed
+Table S33: Vector-normalized TOPSIS all9_evenness,0.9644,0.9643882622399487,1.1737760051366841e-05,5e-05,passed
+Table S33: Vector-normalized TOPSIS Yfree6_retention,0.5502,0.5502366026666599,3.660266665983514e-05,5e-05,passed
+Table S33: Vector-normalized TOPSIS Yfree6_evenness,0.9752,0.9751794610035602,2.05389964397229e-05,5e-05,passed
+Table S33: VIKOR precision3_percent,56.97,56.97333333333247,0.003333333332470545,0.005,passed
+Table S33: VIKOR exact3_percent,2.84,2.83999999999999,9.769962616701378e-15,0.005,passed
+Table S33: VIKOR all9_retention,0.4064,0.406398002142857,1.997857142999049e-06,5e-05,passed
+Table S33: VIKOR all9_evenness,0.9547,0.9547016151195262,1.6151195262326112e-06,5e-05,passed
+Table S33: VIKOR Yfree6_retention,0.4751,0.47507854399998883,2.1456000011188525e-05,5e-05,passed
+Table S33: VIKOR Yfree6_evenness,0.967,0.9655560375340657,0.0014439624659342565,5e-05,failed
+Table S33: Chebyshev precision3_percent,67.57,67.56666666666756,0.003333333332435018,0.005,passed
+Table S33: Chebyshev exact3_percent,22.48,22.48000000000043,4.298783551348606e-13,0.005,passed
+Table S33: Chebyshev all9_retention,0.4882,0.48823505119047694,3.505119047692018e-05,5e-05,passed
+Table S33: Chebyshev all9_evenness,0.9656,0.9655503587727707,4.9641227229280105e-05,5e-05,passed
+Table S33: Chebyshev Yfree6_retention,0.5568,0.5568070913333314,7.0913333314326366e-06,5e-05,passed
+Table S33: Chebyshev Yfree6_evenness,0.9755,0.9755406870598609,4.068705986082222e-05,5e-05,passed
+Table S33: Pareto percentile precision3_percent,64.07,64.07222222222262,0.002222222222627579,0.005,passed
+Table S33: Pareto percentile exact3_percent,18.25,18.25266666666694,0.002666666666939932,0.005,passed
+Table S33: Pareto percentile all9_retention,0.4294,0.4293854115386858,1.4588461314191115e-05,5e-05,passed
+Table S33: Pareto percentile all9_evenness,0.9579,0.9578882604343409,1.1739565659030227e-05,5e-05,passed
+Table S33: Pareto percentile Yfree6_retention,0.5421,0.5420936158888747,6.3841111253015725e-06,5e-05,passed
+Table S33: Pareto percentile Yfree6_evenness,0.9751,0.9750535057599586,4.649424004132818e-05,5e-05,passed
+Table S33: Pareto depth precision3_percent,41.73,41.73177777777748,0.001777777777483891,0.005,passed
+Table S33: Pareto depth exact3_percent,0.17,0.16933333333333,0.0006666666666700072,0.005,passed
+Table S33: Pareto depth all9_retention,0.3048,0.30482793060564783,2.7930605647819018e-05,5e-05,passed
+Table S33: Pareto depth all9_evenness,0.9403,0.9402508765363442,4.912346365582021e-05,5e-05,passed
+Table S33: Pareto depth Yfree6_retention,0.4722,0.47217462261108956,2.5377388910452492e-05,5e-05,passed
+Table S33: Pareto depth Yfree6_evenness,0.9657,0.9656987224778341,1.2775221659433456e-06,5e-05,passed
+Table S33: Reversed sequential precision3_percent,71.27,71.27000000000073,7.389644451905042e-13,0.005,passed
+Table S33: Reversed sequential exact3_percent,26.36,26.36000000000035,3.517186542012496e-13,0.005,passed
+Table S33: Reversed sequential all9_retention,0.4797,0.4796653118154758,3.468818452423417e-05,5e-05,passed
+Table S33: Reversed sequential all9_evenness,0.9646,0.9645691105318686,3.088946813145643e-05,5e-05,passed
+Table S33: Reversed sequential Yfree6_retention,0.5561,0.5561346166666594,3.461666665938168e-05,5e-05,passed
+Table S33: Reversed sequential Yfree6_evenness,0.9759,0.9759227652205714,2.2765220571430156e-05,5e-05,passed
+Table S33: Independent intersection precision3_percent,70.27,70.27333333333432,0.0033333333343250615,0.005,passed
+Table S33: Independent intersection exact3_percent,24.57,24.56666666666712,0.003333333332879107,0.005,passed
+Table S33: Independent intersection all9_retention,0.4836,0.4835878847619035,1.2115238096466197e-05,5e-05,passed
+Table S33: Independent intersection all9_evenness,0.9651,0.9651056706460464,5.670646046396222e-06,5e-05,passed
+Table S33: Independent intersection Yfree6_retention,0.5552,0.5552174127777709,1.741277777089767e-05,5e-05,passed
+Table S33: Independent intersection Yfree6_evenness,0.9757,0.9756715843217121,2.841567828792968e-05,5e-05,passed
+Table S33: Joint-selection index precision3_percent,72.62,72.62333333333396,0.0033333333339555793,0.005,passed
+Table S33: Joint-selection index exact3_percent,28.32,28.32000000000014,1.3855583347321954e-13,0.005,passed
+Table S33: Joint-selection index all9_retention,0.4966,0.49656452740773444,3.547259226555077e-05,5e-05,passed
+Table S33: Joint-selection index all9_evenness,0.9673,0.9672866483154661,1.3351684533979835e-05,5e-05,passed
+Table S33: Joint-selection index Yfree6_retention,0.5582,0.5581870556666594,1.2944333340647596e-05,5e-05,passed
+Table S33: Joint-selection index Yfree6_evenness,0.9764,0.9763789558480817,2.1044151918392373e-05,5e-05,passed

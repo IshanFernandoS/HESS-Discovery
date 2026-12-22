@@ -4,6 +4,7 @@
   "efa_absolute_tolerance": 0.0005,
   "maximum_efa_difference": 0.000331878662109375,
   "mean_absolute_efa_difference": 1.1817067726326668e-05,
+  "number_not_bitwise_identical": 2539,
   "predictions_exceeding_tolerance": 0,
   "all_3301_filter1_scores_verified": true,
   "active_inputs": [

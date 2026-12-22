@@ -1,0 +1,17 @@
+manuscript_location,reported_value,recomputed_value,absolute_difference,tolerance,verification_status
+Shortlist Precision@3,72.62,72.62333333333333,0.0033333333333303,0.005,passed
+Shortlist exact top-three recovery,28.32,28.32,0.0,0.005,passed
+complete_vector_9 all nontrivial budgets r_min,0.4966,0.4965645274077381,3.547259226188704e-05,5e-05,passed
+complete_vector_9 all nontrivial budgets N_eff_over_n,0.9673,0.9672866483154728,1.3351684527207476e-05,5e-05,passed
+Y_free_complete_6 all nontrivial budgets r_min,0.5582,0.5581870556666667,1.2944333333320124e-05,5e-05,passed
+Y_free_complete_6 all nontrivial budgets N_eff_over_n,0.9764,0.9763789558480944,2.104415190573583e-05,5e-05,passed
+Exact size-matched competitor pools,8617287.0,8617287.0,0.0,0.0,passed
+Pools at or below restricted-family rho (%),95.53,95.53272393039713,0.0027239303971242,0.005,passed
+Candidate universe,3301.0,3301.0,0.0,0.0,passed
+HEC5,792.0,792.0,0.0,0.0,passed
+HEC6,924.0,924.0,0.0,0.0,passed
+HEC7,792.0,792.0,0.0,0.0,passed
+HEC8,495.0,495.0,0.0,0.0,passed
+HEC9,220.0,220.0,0.0,0.0,passed
+HEC10,66.0,66.0,0.0,0.0,passed
+HEC11,12.0,12.0,0.0,0.0,passed

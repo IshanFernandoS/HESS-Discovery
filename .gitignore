@@ -12,3 +12,32 @@ __pycache__/
 /.venv/
 /.venv-energy/
 /Supplementary_Data_*.zip
+
+# Reproduction inputs are distributed separately from author-written scripts.
+/validation/**
+!/validation/**/
+!/validation/**/*.py
+!/validation/**/requirements.txt
+/results/
+
+# Packaging/report helpers from prior investigations are not release entry points.
+/validation/**/package_outputs.py
+/validation/**/check_archives.py
+/validation/**/verify_delivery.py
+/validation/**/verify_packaged.py
+/validation/**/run_reproduction.py
+/validation/**/run_all.py
+/validation/**/reproduce.py
+/validation/**/complete_budget_verdict.py
+/validation/**/build_claim_provenance.py
+/validation/**/extract_metadata.py
+/validation/**/reconstruct_own_specimens.py
+/validation/**/build_processing_records.py
+/validation/**/verify_manifest.py
+/validation/**/refresh_provenance.py
+
+# Only the processing contrasts used by the manuscript are publication entry points.
+/validation/NPJ_PROCESSING_SENSITIVITY/**
+!/validation/NPJ_PROCESSING_SENSITIVITY/**/
+!/validation/NPJ_PROCESSING_SENSITIVITY/04_within_chemistry_contrasts/*.py
+/validation/**/reproducibility/verify_final.py

@@ -108,6 +108,7 @@ def main():
     result=dict(checkpoint_sha256=checksum,all_3301_efa_predictions_verified=True,efa_absolute_tolerance=5e-4,
                 maximum_efa_difference=float(np.max(abs(pred-pool.Predicted_EFA))),
                 mean_absolute_efa_difference=float(np.mean(abs(pred-pool.Predicted_EFA))),
+                number_not_bitwise_identical=int(np.sum(pred!=pool.Predicted_EFA.to_numpy())),
                 predictions_exceeding_tolerance=int(np.sum(abs(pred-pool.Predicted_EFA)>5e-4)),
                 all_3301_filter1_scores_verified=True,active_inputs=active,reference_set_metrics=metrics)
     from scipy.stats import spearmanr
@@ -133,6 +134,7 @@ def main():
     result['indices_changed_above_1e_minus_12']=int(np.sum(abs(original.sequential_reconstructed-inferred.sequential_reconstructed)>1e-12))
     output=ROOT.parent/'results/release_verification';output.mkdir(parents=True,exist_ok=True)
     (output/'inference_metrics.json').write_text(json.dumps(result,indent=2),encoding='utf8')
+    pd.DataFrame({'Composition':pool.Composition,'stored_EFA':pool.Predicted_EFA,'recomputed_EFA':pred,'absolute_difference':abs(pred-pool.Predicted_EFA),'recomputed_within_order_priority':new_priorities,'stored_within_order_priority':pool.efa_priority,'recomputed_joint_index':inferred.sequential_reconstructed,'frozen_joint_index':pool.joint_index}).to_csv(output/'candidate_inference_comparison.csv',index=False)
     print(json.dumps(result,indent=2))
 
 
