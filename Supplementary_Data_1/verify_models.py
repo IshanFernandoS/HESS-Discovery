@@ -107,7 +107,32 @@ def main():
     np.testing.assert_allclose(comparison.recomputed_basin,comparison.Basin_score,atol=1e-8,rtol=0)
     result=dict(checkpoint_sha256=checksum,all_3301_efa_predictions_verified=True,efa_absolute_tolerance=5e-4,
                 maximum_efa_difference=float(np.max(abs(pred-pool.Predicted_EFA))),
+                mean_absolute_efa_difference=float(np.mean(abs(pred-pool.Predicted_EFA))),
+                predictions_exceeding_tolerance=int(np.sum(abs(pred-pool.Predicted_EFA)>5e-4)),
                 all_3301_filter1_scores_verified=True,active_inputs=active,reference_set_metrics=metrics)
+    from scipy.stats import spearmanr
+    import sys
+    sys.path.insert(0,str(ROOT/'screening'))
+    from joint_selection import reconstruct, qr, CUTS, F0
+    original=reconstruct(pool.copy())
+    inferred=pool.copy();inferred['Predicted_EFA']=pred
+    # Diagnostic recomputation: inferred scores are not expected to satisfy
+    # assertions against the frozen EFA rank column. Preserve that verifier.
+    new_indices=np.zeros(len(inferred));new_priorities=np.zeros(len(inferred))
+    for order,g in inferred.groupby('n_metals'):
+        qb=qr(g.Basin_score);vals=np.round(g.Predicted_EFA.to_numpy(),8)
+        new_priorities[g.index]=1-qr(vals)
+        frequency=np.zeros(len(g))
+        for cut in CUTS:
+            keep=qb<=cut
+            if keep.any():frequency[keep]+=(qr(vals[keep])[:,None]<=CUTS[None,:]).sum(axis=1)/1600
+        new_indices[g.index]=(frequency-F0)/(1-F0)
+    inferred['sequential_reconstructed']=new_indices
+    result['changed_within_order_efa_priorities']=int(np.sum(abs(new_priorities-pool.efa_priority)>1e-12))
+    result['prediction_spearman']=float(spearmanr(pred,pool.Predicted_EFA).statistic)
+    result['indices_changed_above_1e_minus_12']=int(np.sum(abs(original.sequential_reconstructed-inferred.sequential_reconstructed)>1e-12))
+    output=ROOT.parent/'results/release_verification';output.mkdir(parents=True,exist_ok=True)
+    (output/'inference_metrics.json').write_text(json.dumps(result,indent=2),encoding='utf8')
     print(json.dumps(result,indent=2))
 
 
