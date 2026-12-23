@@ -41,3 +41,6 @@ __pycache__/
 !/validation/NPJ_PROCESSING_SENSITIVITY/**/
 !/validation/NPJ_PROCESSING_SENSITIVITY/04_within_chemistry_contrasts/*.py
 /validation/**/reproducibility/verify_final.py
+
+# Original numerical kernels copied as data provenance are supplied in the LOCO ZIP.
+/validation/NPJ_PAIRED_LOCO_VALIDATION/00_audit/original_reference/

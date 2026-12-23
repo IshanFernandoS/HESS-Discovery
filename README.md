@@ -19,6 +19,7 @@ Within each cation order, Filter 1 retains a fraction alpha by B; Filter 2 ranks
 - `Supplementary_Data_3/`: experimental figure routines and raw-XRD plotting.
 - `validation/NPJ_COMPUTATIONAL_VALIDATION/`: phase benchmarks, independent GNN diagnostics, full-pool dropout and exact candidate-pool tests.
 - `validation/NPJ_BUDGET_DEPENDENT_VALIDATION/`: tied-shortlist budgets, aggregation and MCDM comparisons.
+- `validation/NPJ_PAIRED_LOCO_VALIDATION/`: paired experimental observation-omission sensitivity using unchanged full-pool priorities and the original 5,000 dropout draws.
 - `validation/NPJ_PROCESSING_SENSITIVITY/`: source-specific processing metadata and fixed-chemistry contrasts. These remain separate from the primary retention cohort.
 - `scripts/`: release verification, numerical tables, figure sources, timing and validation entry points.
 - `configs/` and `docs/`: deployed conventions, provenance and the manuscript reproduction map.
@@ -74,6 +75,10 @@ Seven descriptors reproduce from the archived reference inputs. MSI reconstructi
 `docs/manuscript_reproduction_map.csv` covers every main/SI figure and table in the accompanying source. Numeric source panels can be regenerated with `python scripts/reproduce_figures.py --all-components`. Author-supplied artwork inputs are retained separately in `figure_assets/` in the companion package and can be restored with `python scripts/restore_figure_artwork.py`. This restores source assets; it does not reapply manuscript LaTeX overlays or recalculate measurements. Final article layouts include manual assembly; source-panel reproduction must not be described as byte-identical regeneration of the assembled manuscript figures. Experimental scans, summary EDS and supplied microscopy images have distinct provenance; missing raw spectra or run logs are not reconstructed as measurements.
 
 `python scripts/run_full_validation.py` runs stored-output and independent mathematical checks. `--recompute` reruns existing numerical protocols from packaged inputs; it can be substantially slower. Full 5,000-sweep dropout regeneration is available through `validation/NPJ_COMPUTATIONAL_VALIDATION/06_uncertainty_propagation/draw_full_pool.py`, one of five registered seeds per invocation. Saved draws support verification without new inference. MCDM method inventories and exact boundary-tie conventions remain in their source modules.
+
+## Paired observation-omission sensitivity
+
+The separate paired LOCO analysis evaluates nine complete-vector observations and six-composition Y-free and new-specimen subsets. Only experimental evaluation membership changes; computational candidate pools and priorities remain fixed. See [the protocol, results and reproduction instructions](docs/paired_loco_sensitivity.md). Install its separately distributed full reproducibility ZIP with `python scripts/run_paired_loco.py --install /path/to/NPJ_PAIRED_LOCO_FULL_REPRODUCIBILITY.zip --check-only`, then run `python scripts/run_paired_loco.py`. The analysis does not establish uniform superiority across cohorts or shortlist objectives.
 
 ## Training and structure calculations
 
