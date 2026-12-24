@@ -46,6 +46,9 @@ def run(analysis, root=None, all_components=False):
     work, settings = prepare(root)
     if analysis not in settings["analyses"]:
         raise ValueError("Unknown analysis: " + analysis)
+    if analysis == "efa_benchmarks":
+        from .benchmarks import stage_resources
+        stage_resources(work, root)
     env = dict(os.environ, HESS_DATA_ROOT=str(data_root(root)), HEC_DATA1_SCREENING=str(work / "Supplementary_Data_1/screening"), NPJ_DATA1_SCREENING=str(work / "Supplementary_Data_1/screening"), HEC_DATA1_ROOT=str(work / "Supplementary_Data_1"), OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
     (work / "docs").mkdir(exist_ok=True)
     if analysis in {"selection_budgets", "multicriteria", "uncertainty", "reported_values"}:

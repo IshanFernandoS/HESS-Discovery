@@ -7,5 +7,3 @@
 *.npz -text
 *.pth -text
 *.pt -text
-# Preserve the original bytes referenced by benchmark freeze manifests.
-models/benchmark_reference/** -text whitespace=cr-at-eol

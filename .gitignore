@@ -7,9 +7,7 @@ build/
 dist/
 .DS_Store
 /data/*
-!/data/README.md
 /models/*
-!/models/README.md
 /results/
 *.zip
 *.pth
@@ -17,3 +15,9 @@ dist/
 *.joblib
 *.npy
 *.npz
+
+# Local scientific outputs and credentials
+/work/
+/regression.csv
+.env
+.env.*

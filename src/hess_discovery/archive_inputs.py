@@ -22,14 +22,6 @@ def copy(source, target):
 
 
 def prepare_inputs(work):
-    from .data import digest
-    for row in json.loads((SOURCE/'configs/benchmark_resources.json').read_text()):
-        source=SOURCE/row['path']
-        if digest(source)!=row['sha256']:
-            raise ValueError('Benchmark reference checksum mismatch: '+row['path'])
-        copy(source,work/row['work_path'])
-        if digest(work/row['work_path'])!=row['sha256']:
-            raise ValueError('Working benchmark reference differs: '+row['work_path'])
     mapping = json.loads((SOURCE/'configs/archive_resource_map.json').read_text())
     for target, source in mapping.items():
         copy(work/source, work/target)

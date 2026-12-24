@@ -1,1524 +1,1524 @@
 [
   {
-    "path": "models/benchmark_reference/task2_protocol.json",
+    "original_path": "models/benchmark_reference/task2_protocol.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2_protocol.json",
     "sha256": "afb97b30d3fed9ff8f69674713040de34c1a0a5387e2117a0825412de7e3377d",
     "bytes": 1768
   },
   {
-    "path": "models/benchmark_reference/support_inputs/basin_supports.csv",
+    "original_path": "models/benchmark_reference/support_inputs/basin_supports.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/support_inputs/basin_supports.csv",
     "sha256": "a1437cdb6c52ec9b70b373f216b041b4dfe8b31de263798509e37cfbcacc1fc7",
     "bytes": 129916
   },
   {
-    "path": "models/benchmark_reference/task2/A_11/frozen.json",
+    "original_path": "models/benchmark_reference/task2/A_11/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_11/frozen.json",
     "sha256": "f616a2f62e6e39a10becbaddbb7210670036763251fdd2eefa1bd137473efbe6",
     "bytes": 694
   },
   {
-    "path": "models/benchmark_reference/task2/A_11/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/A_11/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_11/forest.joblib",
     "sha256": "67a2fcad490ee11caa2450d5e30629592b74023a5d8d5000d763435691251a85",
     "bytes": 2174393
   },
   {
-    "path": "models/benchmark_reference/task2/A_11/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/A_11/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_11/gnn.pt",
     "sha256": "62a6f871997dad26caafa0dbfe7e27044c614afea88d72a3ccf9c642f057e122",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/A_11/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/A_11/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_11/hec5_holdout.csv",
     "sha256": "8dde829b66e30ba1ab1da5825d47c9cb9fcf7bd3919fbea232fc8b6d88536404",
     "bytes": 3383
   },
   {
-    "path": "models/benchmark_reference/task2/A_11/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/A_11/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_11/predictions_3301.csv",
     "sha256": "0460870e019ffc865d2e045ea7d7e24ee07799cea6bbc2bf8d69b5720f52a497",
     "bytes": 249598
   },
   {
-    "path": "models/benchmark_reference/task2/A_11/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/A_11/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_11/ridge.joblib",
     "sha256": "34a84ed13df254bd5a2ba6b641139414e0e1ee08a3b206863bb0f960b13d2c93",
     "bytes": 2864
   },
   {
-    "path": "models/benchmark_reference/task2/A_11/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/A_11/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_11/selection_history.csv",
     "sha256": "a9ff80bb42bb465ef428410469ff5fcc5b9ff6b4298605faa7484bc30c52d689",
     "bytes": 3545
   },
   {
-    "path": "models/benchmark_reference/task2/A_23/frozen.json",
+    "original_path": "models/benchmark_reference/task2/A_23/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_23/frozen.json",
     "sha256": "443a5ab28b8a10a70ddd2f86745f0bb6e8128b70f902ce06c260108fa642f158",
     "bytes": 694
   },
   {
-    "path": "models/benchmark_reference/task2/A_23/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/A_23/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_23/forest.joblib",
     "sha256": "fc074eed16941054e28c281b210c5342bf5e4154800956e262b2717a540a1a34",
     "bytes": 2180485
   },
   {
-    "path": "models/benchmark_reference/task2/A_23/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/A_23/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_23/gnn.pt",
     "sha256": "0e4905c3b733963dee3f171f93fb600298cb3c7a08cf65a801dd64b35db4a61b",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/A_23/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/A_23/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_23/hec5_holdout.csv",
     "sha256": "6bd3940dc704fd5887eff5bd9c99f5fcc9176645316ae0a81227c40b38d5ba57",
     "bytes": 3404
   },
   {
-    "path": "models/benchmark_reference/task2/A_23/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/A_23/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_23/predictions_3301.csv",
     "sha256": "a39054bf2c2463267cbd6658e886d104413f1ac174875990aa5ff2dd14f1f977",
     "bytes": 249671
   },
   {
-    "path": "models/benchmark_reference/task2/A_23/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/A_23/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_23/ridge.joblib",
     "sha256": "34a84ed13df254bd5a2ba6b641139414e0e1ee08a3b206863bb0f960b13d2c93",
     "bytes": 2864
   },
   {
-    "path": "models/benchmark_reference/task2/A_23/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/A_23/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_23/selection_history.csv",
     "sha256": "d533d95218a28551cebbc0093d8a043d5791f62d7ccca5675311028bfb7786cf",
     "bytes": 2914
   },
   {
-    "path": "models/benchmark_reference/task2/A_42/frozen.json",
+    "original_path": "models/benchmark_reference/task2/A_42/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_42/frozen.json",
     "sha256": "81cabbf95a9d95f3cb99eb7795ac74be7f5bbaaebd7b4e52df397cd8acdaab76",
     "bytes": 694
   },
   {
-    "path": "models/benchmark_reference/task2/A_42/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/A_42/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_42/forest.joblib",
     "sha256": "b3a93dfb6e88906a189d80d4e7fe1aa8ad09ab95f4805db34aa2e52c006d5f25",
     "bytes": 2176365
   },
   {
-    "path": "models/benchmark_reference/task2/A_42/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/A_42/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_42/gnn.pt",
     "sha256": "450e4c881f0363d3f9c14ba417b6c3cfbe465ce5c36ba69204ef6eb03a2a4ade",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/A_42/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/A_42/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_42/hec5_holdout.csv",
     "sha256": "1a2c859e1a4fd4f782f775568d13ed0b45ef2d9e7279f3a0b50de2723c2b2532",
     "bytes": 3251
   },
   {
-    "path": "models/benchmark_reference/task2/A_42/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/A_42/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_42/predictions_3301.csv",
     "sha256": "7efcc9d9a3aab348fa7c5bb531374eb4d403d0c75eefbb297960a89b36ce748e",
     "bytes": 249767
   },
   {
-    "path": "models/benchmark_reference/task2/A_42/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/A_42/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_42/ridge.joblib",
     "sha256": "34a84ed13df254bd5a2ba6b641139414e0e1ee08a3b206863bb0f960b13d2c93",
     "bytes": 2864
   },
   {
-    "path": "models/benchmark_reference/task2/A_42/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/A_42/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_42/selection_history.csv",
     "sha256": "bce631db30aeb7bf794b565cc5ea23f9fda979113fc3786bb3698a736a806711",
     "bytes": 2799
   },
   {
-    "path": "models/benchmark_reference/task2/A_71/frozen.json",
+    "original_path": "models/benchmark_reference/task2/A_71/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_71/frozen.json",
     "sha256": "9dc00e94cc2112b0d47b8451bd420782dc8b67ad3f37909d52b540d846578529",
     "bytes": 693
   },
   {
-    "path": "models/benchmark_reference/task2/A_71/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/A_71/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_71/forest.joblib",
     "sha256": "d1797c567bf101fe91cb8879d94f534fb89eca2050f4dd61973ddee3015b9741",
     "bytes": 2179464
   },
   {
-    "path": "models/benchmark_reference/task2/A_71/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/A_71/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_71/gnn.pt",
     "sha256": "9ab79f9f8b930674e972ee8ce671096b979c13ff96ac2c84e86b676e2cd017ba",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/A_71/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/A_71/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_71/hec5_holdout.csv",
     "sha256": "917f5d15fc6685dd1ba0749894af4559754e4f4ca009be18d5ca96a9583bb697",
     "bytes": 3312
   },
   {
-    "path": "models/benchmark_reference/task2/A_71/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/A_71/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_71/predictions_3301.csv",
     "sha256": "6b142e6f8572557bbb88bb1e588c2cafa5c74e4e85e816b4a7639429ed5a9570",
     "bytes": 248686
   },
   {
-    "path": "models/benchmark_reference/task2/A_71/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/A_71/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_71/ridge.joblib",
     "sha256": "34a84ed13df254bd5a2ba6b641139414e0e1ee08a3b206863bb0f960b13d2c93",
     "bytes": 2864
   },
   {
-    "path": "models/benchmark_reference/task2/A_71/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/A_71/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_71/selection_history.csv",
     "sha256": "6c3282cc9f29d9ff986dda42275beaa34b93d8ca1d0343164c027aab8dc12d1e",
     "bytes": 3571
   },
   {
-    "path": "models/benchmark_reference/task2/A_101/frozen.json",
+    "original_path": "models/benchmark_reference/task2/A_101/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_101/frozen.json",
     "sha256": "8ce5281c6e5896349a2d0808d35391368fab4800168125d8468d6e9ba736a11d",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/A_101/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/A_101/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_101/forest.joblib",
     "sha256": "8ad0cf841da19a2cb5bf05d35cb923fd9efdd4f8da9aeef20420b2431b11eb07",
     "bytes": 2176290
   },
   {
-    "path": "models/benchmark_reference/task2/A_101/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/A_101/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_101/gnn.pt",
     "sha256": "d6c749ad78f6ed0fd105200da217f4d1afdff1107138fcf3eda8944f9935af2a",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/A_101/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/A_101/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_101/hec5_holdout.csv",
     "sha256": "468541958ca797ec107586a17ded77a3dee5892c5bf597f4566a65dfed572751",
     "bytes": 3303
   },
   {
-    "path": "models/benchmark_reference/task2/A_101/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/A_101/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_101/predictions_3301.csv",
     "sha256": "bf8660531eed91e6c8f461fbf6e8ffad0b36346be8afcde7438e0f26b73cc4b7",
     "bytes": 249882
   },
   {
-    "path": "models/benchmark_reference/task2/A_101/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/A_101/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_101/ridge.joblib",
     "sha256": "34a84ed13df254bd5a2ba6b641139414e0e1ee08a3b206863bb0f960b13d2c93",
     "bytes": 2864
   },
   {
-    "path": "models/benchmark_reference/task2/A_101/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/A_101/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_101/selection_history.csv",
     "sha256": "8c868c7887cc95fedb62cae3621fc0c6da777ec6ebc99635f4773217c964acd1",
     "bytes": 3579
   },
   {
-    "path": "models/benchmark_reference/task2/A_131/frozen.json",
+    "original_path": "models/benchmark_reference/task2/A_131/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_131/frozen.json",
     "sha256": "9968c5ef597e1c417945b65bb2513b1673f252ba929df05cd2827bc70fc53309",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/A_131/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/A_131/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_131/forest.joblib",
     "sha256": "dafa9a4a96c0ce813945cc35ca2584d1f25cd24eb76578099d512e074083952f",
     "bytes": 2184090
   },
   {
-    "path": "models/benchmark_reference/task2/A_131/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/A_131/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_131/gnn.pt",
     "sha256": "ebb95fd99dc1ae4cf64da1a7a2edcc0ab1ec93986d86d00009f19add614dc83f",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/A_131/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/A_131/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_131/hec5_holdout.csv",
     "sha256": "9d9acff48655e5b50874c8de7c170faae3b0a5daa06b04f2118c36b4d5a68d5b",
     "bytes": 3399
   },
   {
-    "path": "models/benchmark_reference/task2/A_131/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/A_131/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_131/predictions_3301.csv",
     "sha256": "fc448b973fda6694b8ce30ec0e97b21544ee216805595bd51673ea24d2f6cfa3",
     "bytes": 249519
   },
   {
-    "path": "models/benchmark_reference/task2/A_131/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/A_131/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_131/ridge.joblib",
     "sha256": "34a84ed13df254bd5a2ba6b641139414e0e1ee08a3b206863bb0f960b13d2c93",
     "bytes": 2864
   },
   {
-    "path": "models/benchmark_reference/task2/A_131/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/A_131/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_131/selection_history.csv",
     "sha256": "b2c8a76e93dfc3c6253857a2e759018e99fcf6ed82e65a31112caf49e79042f9",
     "bytes": 3587
   },
   {
-    "path": "models/benchmark_reference/task2/A_151/frozen.json",
+    "original_path": "models/benchmark_reference/task2/A_151/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_151/frozen.json",
     "sha256": "96c15ee92c57564a64e272b24b10fa3d3dbdafd4ceed33131bd12bddef12dee5",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/A_151/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/A_151/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_151/forest.joblib",
     "sha256": "3e0039149fc2dff2900bb1ad15a776f7d7f74fcb8e4b68610d9b9c7bcc63d179",
     "bytes": 2180123
   },
   {
-    "path": "models/benchmark_reference/task2/A_151/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/A_151/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_151/gnn.pt",
     "sha256": "88f4ccb1480a939d1f767656a00072254384a03f44bc32acb0c0ea548f574338",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/A_151/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/A_151/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_151/hec5_holdout.csv",
     "sha256": "a402da8b9a9c7f01ee3e114e45129643a0822229416eadc69b87d2dff41b56d7",
     "bytes": 3377
   },
   {
-    "path": "models/benchmark_reference/task2/A_151/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/A_151/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_151/predictions_3301.csv",
     "sha256": "a29c7f6272b91b6573442101aeec4860e4ad324e1cba2150752b104c2269147a",
     "bytes": 249256
   },
   {
-    "path": "models/benchmark_reference/task2/A_151/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/A_151/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_151/ridge.joblib",
     "sha256": "34a84ed13df254bd5a2ba6b641139414e0e1ee08a3b206863bb0f960b13d2c93",
     "bytes": 2864
   },
   {
-    "path": "models/benchmark_reference/task2/A_151/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/A_151/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_151/selection_history.csv",
     "sha256": "198465f64ec725d0e9f70ba0cd06ac8a10d303612ff707f4b51e8fd468618cd6",
     "bytes": 3556
   },
   {
-    "path": "models/benchmark_reference/task2/A_173/frozen.json",
+    "original_path": "models/benchmark_reference/task2/A_173/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_173/frozen.json",
     "sha256": "8d01f24a91ef55b1377037bb479543740728424fd8110a6fcb57ced4cbfdd59a",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/A_173/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/A_173/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_173/forest.joblib",
     "sha256": "219e6a8909cd27892748fd201a39469f30a8c2a71518bbaf2df7ea5f6273c152",
     "bytes": 2185183
   },
   {
-    "path": "models/benchmark_reference/task2/A_173/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/A_173/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_173/gnn.pt",
     "sha256": "b1ec5607ca9221fbb734b6e010dd06d2a1b5e2882be63dfd01a0f16d9d745930",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/A_173/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/A_173/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_173/hec5_holdout.csv",
     "sha256": "0961290b9ebabced7f6bc652b5682a0e1881d960f91454e9e607e152b62edc1f",
     "bytes": 3347
   },
   {
-    "path": "models/benchmark_reference/task2/A_173/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/A_173/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_173/predictions_3301.csv",
     "sha256": "1eb46bef7d2c0c27c008333b5cf4a1f0a5a87d8aa10dd4556b935c9218a108bd",
     "bytes": 249283
   },
   {
-    "path": "models/benchmark_reference/task2/A_173/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/A_173/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_173/ridge.joblib",
     "sha256": "34a84ed13df254bd5a2ba6b641139414e0e1ee08a3b206863bb0f960b13d2c93",
     "bytes": 2864
   },
   {
-    "path": "models/benchmark_reference/task2/A_173/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/A_173/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_173/selection_history.csv",
     "sha256": "b07d94c0d54cdff0fb0b240029821de34d65b311b49240e00f23186b227d3931",
     "bytes": 2776
   },
   {
-    "path": "models/benchmark_reference/task2/A_191/frozen.json",
+    "original_path": "models/benchmark_reference/task2/A_191/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_191/frozen.json",
     "sha256": "dd8bd7dc5a2320284793543eb207e0e289867ea40abbb26794b44d29b84b34ba",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/A_191/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/A_191/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_191/forest.joblib",
     "sha256": "70b2c4d121d4cb17e1a454989ca65a1ea0880ae84cb88d33dc4e9c0ce45fc4de",
     "bytes": 2180661
   },
   {
-    "path": "models/benchmark_reference/task2/A_191/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/A_191/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_191/gnn.pt",
     "sha256": "41c03b61b77f5044e373e1aaac26b6f32bbcd2f0ea8fd879d44a48d02e4fdf54",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/A_191/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/A_191/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_191/hec5_holdout.csv",
     "sha256": "cdd7b680fca3bf4ba1b3e89c5012262e1f4abe8f28695dfffc897b6f7b0fed72",
     "bytes": 3363
   },
   {
-    "path": "models/benchmark_reference/task2/A_191/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/A_191/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_191/predictions_3301.csv",
     "sha256": "ef42257fe8cff9e18bd07989aaff38b179f40653e57b84a977e947ab40ba4d47",
     "bytes": 249636
   },
   {
-    "path": "models/benchmark_reference/task2/A_191/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/A_191/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_191/ridge.joblib",
     "sha256": "34a84ed13df254bd5a2ba6b641139414e0e1ee08a3b206863bb0f960b13d2c93",
     "bytes": 2864
   },
   {
-    "path": "models/benchmark_reference/task2/A_191/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/A_191/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_191/selection_history.csv",
     "sha256": "dd1387869255f385294c3f73028294811f472dcbcc693d112bcf9b85c4e168bb",
     "bytes": 2961
   },
   {
-    "path": "models/benchmark_reference/task2/A_223/frozen.json",
+    "original_path": "models/benchmark_reference/task2/A_223/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_223/frozen.json",
     "sha256": "93139e70278a8ad6134339f3af12c885128dd892cc786c5fda32a087d48c92b9",
     "bytes": 694
   },
   {
-    "path": "models/benchmark_reference/task2/A_223/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/A_223/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_223/forest.joblib",
     "sha256": "bcdca2cb454e7be6ce8ba466cd6a97040c11d49849bd049e3d17b35dfab4edd4",
     "bytes": 2179413
   },
   {
-    "path": "models/benchmark_reference/task2/A_223/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/A_223/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_223/gnn.pt",
     "sha256": "079dac562d23ece2d23a7a0fee5a5eb32a3db6f191852a634d73ce14b628522f",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/A_223/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/A_223/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_223/hec5_holdout.csv",
     "sha256": "53299aff0a7fdd31f38ae0247cdd5b66f4df002c6459bb423f8598ba1aaae70f",
     "bytes": 3396
   },
   {
-    "path": "models/benchmark_reference/task2/A_223/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/A_223/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_223/predictions_3301.csv",
     "sha256": "1f436a95043341105a02bd08c1a97d3fd141ca9e9060ee9dbf86d260c3a5b8bf",
     "bytes": 248763
   },
   {
-    "path": "models/benchmark_reference/task2/A_223/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/A_223/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_223/ridge.joblib",
     "sha256": "34a84ed13df254bd5a2ba6b641139414e0e1ee08a3b206863bb0f960b13d2c93",
     "bytes": 2864
   },
   {
-    "path": "models/benchmark_reference/task2/A_223/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/A_223/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/A_223/selection_history.csv",
     "sha256": "82d7a06bd4d6d3fc7555fc2086b5bf6675a1fe24c931cff0031ed24cc02966c8",
     "bytes": 3566
   },
   {
-    "path": "models/benchmark_reference/task2/B_11/frozen.json",
+    "original_path": "models/benchmark_reference/task2/B_11/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_11/frozen.json",
     "sha256": "6b4703b8966217f1da31f8b55a41dc51a8be43a8b00a41ac80fb293f8798451a",
     "bytes": 694
   },
   {
-    "path": "models/benchmark_reference/task2/B_11/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/B_11/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_11/forest.joblib",
     "sha256": "ce0aaa679cbe3cf3a790fd96151a2555c8da745548e946af525fcaea9f7134ed",
     "bytes": 2161588
   },
   {
-    "path": "models/benchmark_reference/task2/B_11/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/B_11/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_11/gnn.pt",
     "sha256": "3d36df1584154b4950ba0111e6382d53183d433455c33a898bc887c16443baac",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/B_11/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/B_11/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_11/hec5_holdout.csv",
     "sha256": "c288d237a842d7efbe272224abb44b5fd1df2ff7dc89263e131c9700099ba64d",
     "bytes": 3288
   },
   {
-    "path": "models/benchmark_reference/task2/B_11/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/B_11/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_11/predictions_3301.csv",
     "sha256": "b9981846f4696a4df4ad8fc56681df33523c920bd2194f1bf7f59ad8c42add5e",
     "bytes": 248993
   },
   {
-    "path": "models/benchmark_reference/task2/B_11/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/B_11/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_11/ridge.joblib",
     "sha256": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
     "bytes": 2862
   },
   {
-    "path": "models/benchmark_reference/task2/B_11/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/B_11/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_11/selection_history.csv",
     "sha256": "cef4e66eeec2139414445e76475b8c2f77516d60eccf6888696a222b5a4083ab",
     "bytes": 3572
   },
   {
-    "path": "models/benchmark_reference/task2/B_23/frozen.json",
+    "original_path": "models/benchmark_reference/task2/B_23/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_23/frozen.json",
     "sha256": "267b3137b46a8f118770c9a15d05209a686b40861af75370670a175eb9913272",
     "bytes": 693
   },
   {
-    "path": "models/benchmark_reference/task2/B_23/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/B_23/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_23/forest.joblib",
     "sha256": "8e008927e95692945179460ef0957c15c9a5be7df9da9ffa7f951edcddece7f4",
     "bytes": 2166594
   },
   {
-    "path": "models/benchmark_reference/task2/B_23/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/B_23/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_23/gnn.pt",
     "sha256": "ec6a22b70b80149aab31449eee56d68abca95e062ee74ec66edc67eed5dd7619",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/B_23/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/B_23/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_23/hec5_holdout.csv",
     "sha256": "b77e6a12db09c718014965c5a59a1355f6079c5263239e0aee56f8bfe96240ee",
     "bytes": 3343
   },
   {
-    "path": "models/benchmark_reference/task2/B_23/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/B_23/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_23/predictions_3301.csv",
     "sha256": "19431bef0495d176e328c227047df3c35c2197c2042cc67209e6c95041c9665e",
     "bytes": 249899
   },
   {
-    "path": "models/benchmark_reference/task2/B_23/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/B_23/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_23/ridge.joblib",
     "sha256": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
     "bytes": 2862
   },
   {
-    "path": "models/benchmark_reference/task2/B_23/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/B_23/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_23/selection_history.csv",
     "sha256": "8e80fe7388cfe77a38165c1016802014a1a3b2e2869ac95b9b193c79f312a20a",
     "bytes": 2982
   },
   {
-    "path": "models/benchmark_reference/task2/B_42/frozen.json",
+    "original_path": "models/benchmark_reference/task2/B_42/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_42/frozen.json",
     "sha256": "658c710f8d4408926c46c409e27d6c68dd7d86073fd5b33491bb1d80d08d59cc",
     "bytes": 694
   },
   {
-    "path": "models/benchmark_reference/task2/B_42/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/B_42/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_42/forest.joblib",
     "sha256": "22178904db556d174f1f007508db8750f0ea732379055773f898c8f7453c296c",
     "bytes": 2163038
   },
   {
-    "path": "models/benchmark_reference/task2/B_42/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/B_42/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_42/gnn.pt",
     "sha256": "e65792ed8808fe17e25b1fbe9c932028bc59547692c3f26e67430fa899fbe789",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/B_42/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/B_42/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_42/hec5_holdout.csv",
     "sha256": "c5fa8b7d974c7c6d6b4b9bbdf836b27f5f43ae33ba14a95cc48585d9bdb9cf24",
     "bytes": 3334
   },
   {
-    "path": "models/benchmark_reference/task2/B_42/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/B_42/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_42/predictions_3301.csv",
     "sha256": "781b9a11a1fed6480ee4b5c085f739445d6693257db9f7be6cccdebe108a555a",
     "bytes": 249090
   },
   {
-    "path": "models/benchmark_reference/task2/B_42/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/B_42/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_42/ridge.joblib",
     "sha256": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
     "bytes": 2862
   },
   {
-    "path": "models/benchmark_reference/task2/B_42/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/B_42/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_42/selection_history.csv",
     "sha256": "41066798f1a4a3fb24329729148437535bf5223a99d9e693e67fd59c5c3bc2fb",
     "bytes": 2834
   },
   {
-    "path": "models/benchmark_reference/task2/B_71/frozen.json",
+    "original_path": "models/benchmark_reference/task2/B_71/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_71/frozen.json",
     "sha256": "fe87c0762220dac60a53fef22b77f2ad95653ae78a0f6e7af570a757c73cf32f",
     "bytes": 693
   },
   {
-    "path": "models/benchmark_reference/task2/B_71/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/B_71/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_71/forest.joblib",
     "sha256": "3690ef68d535bdbdedd0c06dcd5932ca1d2c6931d9b04c0e530ed5c9f846d6c6",
     "bytes": 2170510
   },
   {
-    "path": "models/benchmark_reference/task2/B_71/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/B_71/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_71/gnn.pt",
     "sha256": "142727335396a216543c18d77f0a26e8456402e650fbf31c92979b2d44ce4898",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/B_71/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/B_71/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_71/hec5_holdout.csv",
     "sha256": "b98ab34889c459ca878bcc1315afe400977b7cc95babcf8791f9d4caee68726f",
     "bytes": 3377
   },
   {
-    "path": "models/benchmark_reference/task2/B_71/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/B_71/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_71/predictions_3301.csv",
     "sha256": "760cac7d2a191998004538a08aa6e5433411c16eda31c1794aeb73dc36f14620",
     "bytes": 249196
   },
   {
-    "path": "models/benchmark_reference/task2/B_71/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/B_71/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_71/ridge.joblib",
     "sha256": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
     "bytes": 2862
   },
   {
-    "path": "models/benchmark_reference/task2/B_71/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/B_71/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_71/selection_history.csv",
     "sha256": "ea2c91760abb66de72dc071f64641476bfc3112977ba79afcd1da770cb3836a5",
     "bytes": 3575
   },
   {
-    "path": "models/benchmark_reference/task2/B_101/frozen.json",
+    "original_path": "models/benchmark_reference/task2/B_101/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_101/frozen.json",
     "sha256": "52afaa0af229d415aa23fb95528e95fa130d38c51c46491746178177096ac73c",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/B_101/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/B_101/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_101/forest.joblib",
     "sha256": "9d4df48dfa1e65ed743687ae22b9dceebc96df73eb5561ac29d203bdad134e64",
     "bytes": 2166071
   },
   {
-    "path": "models/benchmark_reference/task2/B_101/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/B_101/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_101/gnn.pt",
     "sha256": "a8edfd56f8fa621a5f6d1255dedae371619ddd9832e2e687aced332aff3af2ce",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/B_101/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/B_101/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_101/hec5_holdout.csv",
     "sha256": "33c2f35264384d6e9021ecb73ee9ae017bdebc45969ca1fbfa08c57cb9d37824",
     "bytes": 3308
   },
   {
-    "path": "models/benchmark_reference/task2/B_101/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/B_101/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_101/predictions_3301.csv",
     "sha256": "6b5828fcbb7f96507a9265babe096cb9e9022c3389af917495b0d623e73eddc3",
     "bytes": 249975
   },
   {
-    "path": "models/benchmark_reference/task2/B_101/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/B_101/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_101/ridge.joblib",
     "sha256": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
     "bytes": 2862
   },
   {
-    "path": "models/benchmark_reference/task2/B_101/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/B_101/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_101/selection_history.csv",
     "sha256": "a5ca48a63914cd4f763a3271eeabbb42ac461debc49049d6a20bc106bd5a0cf2",
     "bytes": 3569
   },
   {
-    "path": "models/benchmark_reference/task2/B_131/frozen.json",
+    "original_path": "models/benchmark_reference/task2/B_131/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_131/frozen.json",
     "sha256": "545438b70587a02c9207cbf56c9e71d27eb29e47a7af9eba08e39ad8e02b1f25",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/B_131/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/B_131/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_131/forest.joblib",
     "sha256": "3be85df8eb4c0b979dc43178f05203113da22aadf53d37054a410e06c69e142e",
     "bytes": 2172472
   },
   {
-    "path": "models/benchmark_reference/task2/B_131/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/B_131/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_131/gnn.pt",
     "sha256": "21bf69dcab78564f2a1ffe9bbdc3f69a3f6f7ffef6871dc001205719f9411995",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/B_131/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/B_131/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_131/hec5_holdout.csv",
     "sha256": "ccd5179b81e0b1158c4f190255d1097fa985ffbb89ee727e6fd231dd30ab10c7",
     "bytes": 3393
   },
   {
-    "path": "models/benchmark_reference/task2/B_131/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/B_131/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_131/predictions_3301.csv",
     "sha256": "3e9ac7e91685246a4380ff147bfdf589156b4c152d74310fb40397e2376993f6",
     "bytes": 248858
   },
   {
-    "path": "models/benchmark_reference/task2/B_131/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/B_131/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_131/ridge.joblib",
     "sha256": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
     "bytes": 2862
   },
   {
-    "path": "models/benchmark_reference/task2/B_131/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/B_131/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_131/selection_history.csv",
     "sha256": "b3441fb824c537b7fba0d94d4c9918ff01738bc94062a0e92a84e62222110f71",
     "bytes": 3578
   },
   {
-    "path": "models/benchmark_reference/task2/B_151/frozen.json",
+    "original_path": "models/benchmark_reference/task2/B_151/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_151/frozen.json",
     "sha256": "7798bec7183f920ad05dd2c594bb43bb0eb49b11999be2acac1531b4e100f07a",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/B_151/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/B_151/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_151/forest.joblib",
     "sha256": "7288a42e83ef30c4dd34b446d6d154bcbb10d977c5129d8acac8b7fe5f01d018",
     "bytes": 2171096
   },
   {
-    "path": "models/benchmark_reference/task2/B_151/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/B_151/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_151/gnn.pt",
     "sha256": "b721c85deffeeecaae33fb78dc793f071f278b383ade7b42713297a667b75bba",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/B_151/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/B_151/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_151/hec5_holdout.csv",
     "sha256": "dc41875f1e2bd90cc9f1abd22dc2d6fa2cf9e98c923d44c41c146b7f9b26a97d",
     "bytes": 3431
   },
   {
-    "path": "models/benchmark_reference/task2/B_151/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/B_151/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_151/predictions_3301.csv",
     "sha256": "26159ed69b79a8e8d7ee5353cee6c88581e6ce7ca57a82b632e02423f29f89c5",
     "bytes": 249613
   },
   {
-    "path": "models/benchmark_reference/task2/B_151/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/B_151/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_151/ridge.joblib",
     "sha256": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
     "bytes": 2862
   },
   {
-    "path": "models/benchmark_reference/task2/B_151/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/B_151/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_151/selection_history.csv",
     "sha256": "41c8de0c07a2ef919aadfd1a932c3fde8f8a69c83d14639c218140da15cee217",
     "bytes": 3575
   },
   {
-    "path": "models/benchmark_reference/task2/B_173/frozen.json",
+    "original_path": "models/benchmark_reference/task2/B_173/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_173/frozen.json",
     "sha256": "3ed63ed08f7c6742f180fb4bb598331047656bafe023c7c470b1625b7e733bf8",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/B_173/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/B_173/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_173/forest.joblib",
     "sha256": "7f440825b9fc0f00946b1e5f2cdff9fbcd80d643eef4a99ab47866d25a869d99",
     "bytes": 2171960
   },
   {
-    "path": "models/benchmark_reference/task2/B_173/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/B_173/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_173/gnn.pt",
     "sha256": "a6066838fb5f2b484f5fd2094b4a945a7531f3cbd4429645d811863854e62961",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/B_173/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/B_173/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_173/hec5_holdout.csv",
     "sha256": "af92eda5ca9c02ff0884cee2b1de098a886606cbb1f35423b0fe18f82d4d550b",
     "bytes": 3396
   },
   {
-    "path": "models/benchmark_reference/task2/B_173/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/B_173/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_173/predictions_3301.csv",
     "sha256": "5614b1a1a0f018f18b5bd28c5f16f4e2814271355f066afa46ebdeac0a7915b4",
     "bytes": 249381
   },
   {
-    "path": "models/benchmark_reference/task2/B_173/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/B_173/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_173/ridge.joblib",
     "sha256": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
     "bytes": 2862
   },
   {
-    "path": "models/benchmark_reference/task2/B_173/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/B_173/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_173/selection_history.csv",
     "sha256": "47ed91895f75864dd9274c87c3b7e0eb68d777a2f097304a987ddc0da096ca33",
     "bytes": 2813
   },
   {
-    "path": "models/benchmark_reference/task2/B_191/frozen.json",
+    "original_path": "models/benchmark_reference/task2/B_191/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_191/frozen.json",
     "sha256": "53f372593caf47568498040337414db0d24748cb7e561b551dfa86db598a5611",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/B_191/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/B_191/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_191/forest.joblib",
     "sha256": "403eb66c976f034d53cec547dffdc5d0e6ea70a66649f22e3a263ba2b1457203",
     "bytes": 2168244
   },
   {
-    "path": "models/benchmark_reference/task2/B_191/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/B_191/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_191/gnn.pt",
     "sha256": "d782d52b1c6625c639d6ecd6d6d48bc6e20cdd5bcee746aa266a25c41459c8f1",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/B_191/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/B_191/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_191/hec5_holdout.csv",
     "sha256": "3b64128774a5e547ad249db2a7d5e55227923c2ade8d432533e1b753f45a0c1e",
     "bytes": 3402
   },
   {
-    "path": "models/benchmark_reference/task2/B_191/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/B_191/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_191/predictions_3301.csv",
     "sha256": "a6cfdaa4d7af7444d98f3e3775e5d1689a467116b7acb9cc83d4e25546daf38a",
     "bytes": 249630
   },
   {
-    "path": "models/benchmark_reference/task2/B_191/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/B_191/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_191/ridge.joblib",
     "sha256": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
     "bytes": 2862
   },
   {
-    "path": "models/benchmark_reference/task2/B_191/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/B_191/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_191/selection_history.csv",
     "sha256": "be6d5d2ab087e4f7fbb9d304fc6b20a2b8cf007a0f6f0d4ac39dfcad26c6e456",
     "bytes": 3581
   },
   {
-    "path": "models/benchmark_reference/task2/B_223/frozen.json",
+    "original_path": "models/benchmark_reference/task2/B_223/frozen.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_223/frozen.json",
     "sha256": "3f3ec5a249493375dbd8cadad8bd1076092f9e15e430155e7c09e337c89f180b",
     "bytes": 695
   },
   {
-    "path": "models/benchmark_reference/task2/B_223/forest.joblib",
+    "original_path": "models/benchmark_reference/task2/B_223/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_223/forest.joblib",
     "sha256": "f9621874f33d9d4e7291cca11d9d2e5c47e2da3ea3dd250fa37a7af1af6625ae",
     "bytes": 2167001
   },
   {
-    "path": "models/benchmark_reference/task2/B_223/gnn.pt",
+    "original_path": "models/benchmark_reference/task2/B_223/gnn.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_223/gnn.pt",
     "sha256": "b26cf21777d6606f658a0e3f77dc4d95ec2863f8aba8232a44bca9a4d9979ed9",
     "bytes": 49151
   },
   {
-    "path": "models/benchmark_reference/task2/B_223/hec5_holdout.csv",
+    "original_path": "models/benchmark_reference/task2/B_223/hec5_holdout.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_223/hec5_holdout.csv",
     "sha256": "641495bff5ca07be582e7d4fb69abd2e779fd0000c97ffc4dc56bf8774348f0f",
     "bytes": 3330
   },
   {
-    "path": "models/benchmark_reference/task2/B_223/predictions_3301.csv",
+    "original_path": "models/benchmark_reference/task2/B_223/predictions_3301.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_223/predictions_3301.csv",
     "sha256": "ddb1feed6d141d5721e24aca5e209505503ed0b4790badf5690d8c318fd2d45f",
     "bytes": 249585
   },
   {
-    "path": "models/benchmark_reference/task2/B_223/ridge.joblib",
+    "original_path": "models/benchmark_reference/task2/B_223/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_223/ridge.joblib",
     "sha256": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
     "bytes": 2862
   },
   {
-    "path": "models/benchmark_reference/task2/B_223/selection_history.csv",
+    "original_path": "models/benchmark_reference/task2/B_223/selection_history.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/task2/B_223/selection_history.csv",
     "sha256": "1670246e585c82137f3676cf960b4c80a5b1d7adeceafeb5ffb4a9b54cf6cb4a",
     "bytes": 3567
   },
   {
-    "path": "models/benchmark_reference/search/FROZEN.json",
+    "original_path": "models/benchmark_reference/search/FROZEN.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/FROZEN.json",
     "sha256": "43461b03543f064b6aa1f9604aa3546f8ae9b4f37399aed8a267c36f16d3ea45",
     "bytes": 9761
   },
   {
-    "path": "models/benchmark_reference/search/baseline_hec5_selection.csv",
+    "original_path": "models/benchmark_reference/search/baseline_hec5_selection.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/baseline_hec5_selection.csv",
     "sha256": "d8c66f8ba331cd5fbb6f1ef024ee82d2b86f9f57e94e9625cbccd815e206fc7e",
     "bytes": 340
   },
   {
-    "path": "models/benchmark_reference/search/baseline_pool_predictions.csv",
+    "original_path": "models/benchmark_reference/search/baseline_pool_predictions.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/baseline_pool_predictions.csv",
     "sha256": "ea595d5fe615f71f58c048a594214d29750f0f205bc4cc6024b080ff2556deda",
     "bytes": 495329
   },
   {
-    "path": "models/benchmark_reference/search/boosting.joblib",
+    "original_path": "models/benchmark_reference/search/boosting.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/boosting.joblib",
     "sha256": "d14855eed732caacaebf36770ac828dcdf575bf536dcb1c29ceb27f9ea0b29b6",
     "bytes": 256182
   },
   {
-    "path": "models/benchmark_reference/search/cv_00_0.json",
+    "original_path": "models/benchmark_reference/search/cv_00_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_00_0.json",
     "sha256": "9c6d54fb41f7f04fb570575434071eefe939f64e13a53fe007a7feca5e581d15",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_00_1.json",
+    "original_path": "models/benchmark_reference/search/cv_00_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_00_1.json",
     "sha256": "d64f8f647ab53617a7bd53dc277ee6a6b812425bcc5d3f724fbb33082d63eea0",
     "bytes": 102
   },
   {
-    "path": "models/benchmark_reference/search/cv_00_2.json",
+    "original_path": "models/benchmark_reference/search/cv_00_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_00_2.json",
     "sha256": "9c08a63ec2ee7e740a851faefb426247de9e308938af6493156c51d01fbb5eb5",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_01_0.json",
+    "original_path": "models/benchmark_reference/search/cv_01_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_01_0.json",
     "sha256": "533dd85837e7a18eafe6cefa6ca1c2094c1bb1ecdce2ce6dfea4941dfe5d6f6d",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_01_1.json",
+    "original_path": "models/benchmark_reference/search/cv_01_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_01_1.json",
     "sha256": "5e22a03e618b5ba3a4e072c93f4eacc116652418afa210f9f57813ff9f27633e",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_01_2.json",
+    "original_path": "models/benchmark_reference/search/cv_01_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_01_2.json",
     "sha256": "b285590783cb56609d19e37feae579cbf391f4a31aabe6c9d244cac57ea7e1ac",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_02_0.json",
+    "original_path": "models/benchmark_reference/search/cv_02_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_02_0.json",
     "sha256": "98522b921d699e4fb74ea90d7ac040144a9057c122e401eb705d464d4d3b751b",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_02_1.json",
+    "original_path": "models/benchmark_reference/search/cv_02_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_02_1.json",
     "sha256": "6d41faac282820f1679de3c4ecc71fbae0f027ebb7d4f6bf13b7e27d63ce88b9",
     "bytes": 102
   },
   {
-    "path": "models/benchmark_reference/search/cv_02_2.json",
+    "original_path": "models/benchmark_reference/search/cv_02_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_02_2.json",
     "sha256": "2a71ed7c2d0ab04707c0ef22ff1e37da8313e89203ab6f2adb32208c70bdb214",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_03_0.json",
+    "original_path": "models/benchmark_reference/search/cv_03_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_03_0.json",
     "sha256": "fdcc7210d6e222ff7607fc9b172a805890b1d7135713b8d9bfed9889e7d931e9",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_03_1.json",
+    "original_path": "models/benchmark_reference/search/cv_03_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_03_1.json",
     "sha256": "f33342bf8d21f85d3337321e5fac4fe69039b785d8399bb702858c79049c7077",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_03_2.json",
+    "original_path": "models/benchmark_reference/search/cv_03_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_03_2.json",
     "sha256": "3bd028bdd9e2853ca1865bfa0c64c30357219657f802a14a065cde022d49dbc4",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_04_0.json",
+    "original_path": "models/benchmark_reference/search/cv_04_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_04_0.json",
     "sha256": "cc4466aea44250f90e5bdc8c703b62dbb3c0bd1f9b4622183ed01e02e6a92f36",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_04_1.json",
+    "original_path": "models/benchmark_reference/search/cv_04_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_04_1.json",
     "sha256": "20d0e566b15fca343d30f22407744e3b3d8f0a9bd50b0a33588d9e2907dc3e55",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_04_2.json",
+    "original_path": "models/benchmark_reference/search/cv_04_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_04_2.json",
     "sha256": "4cad837c1be64a6f302b45a9eb8716b84282c889ca9eca361cf24b5289a56710",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_05_0.json",
+    "original_path": "models/benchmark_reference/search/cv_05_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_05_0.json",
     "sha256": "3dc88dc1ce94d0ba4c49209e136bbf07788a3eacf88a37f84d92ecba4f38c552",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_05_1.json",
+    "original_path": "models/benchmark_reference/search/cv_05_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_05_1.json",
     "sha256": "2ea520cacafa7e102e8abf10d94d2cd2de59041c89ecf598e758ed9e1386f9fa",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_05_2.json",
+    "original_path": "models/benchmark_reference/search/cv_05_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_05_2.json",
     "sha256": "ca104518937e1c1de95683ac33ffa758da93e8a426fa90ec4012f9d5dcdb7330",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_06_0.json",
+    "original_path": "models/benchmark_reference/search/cv_06_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_06_0.json",
     "sha256": "46768808e1df61af37360f7ce1136bb5e3482e7f254781325a0a15c581e6a6da",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_06_1.json",
+    "original_path": "models/benchmark_reference/search/cv_06_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_06_1.json",
     "sha256": "9130eb188d7d859e2392767f6cd3e9fff179b049b470d968aa75d08d1f4f758f",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_06_2.json",
+    "original_path": "models/benchmark_reference/search/cv_06_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_06_2.json",
     "sha256": "e0cbf50771f35f16330362e877ae36681647f3af981b23df82a0c59d9efa7779",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_07_0.json",
+    "original_path": "models/benchmark_reference/search/cv_07_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_07_0.json",
     "sha256": "57ace23aeeeb8b6c8e6e1b437ebe0a73f7c06b90d96fe3fe8a74ffa4032e7571",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_07_1.json",
+    "original_path": "models/benchmark_reference/search/cv_07_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_07_1.json",
     "sha256": "8c29cc44809bfc243c7afea61c30e6f4cb80c236a52c6082c9205c5f0881cb27",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_07_2.json",
+    "original_path": "models/benchmark_reference/search/cv_07_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_07_2.json",
     "sha256": "ea30c815be017733ae017f29e11f4ce8855046098b7bd511923c6be7e8733587",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_08_0.json",
+    "original_path": "models/benchmark_reference/search/cv_08_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_08_0.json",
     "sha256": "2e50d9fe0dfa843e7097932c351bdc9692d868bd77288eb91e2322722b943380",
     "bytes": 102
   },
   {
-    "path": "models/benchmark_reference/search/cv_08_1.json",
+    "original_path": "models/benchmark_reference/search/cv_08_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_08_1.json",
     "sha256": "9f6827c3876fbbbc8383c31804f421fb4c0a52d3532231385b8c6c1556fa5234",
     "bytes": 101
   },
   {
-    "path": "models/benchmark_reference/search/cv_08_2.json",
+    "original_path": "models/benchmark_reference/search/cv_08_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_08_2.json",
     "sha256": "073d22eba6af01c4a889cde2ed0f0c2a5e79b05f318ece2d0cbb5a3af4fbc924",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_09_0.json",
+    "original_path": "models/benchmark_reference/search/cv_09_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_09_0.json",
     "sha256": "6fb1e2167c47781476fd606276640cb21a2bdcc7912c6ca7c409604739ecdd17",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_09_1.json",
+    "original_path": "models/benchmark_reference/search/cv_09_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_09_1.json",
     "sha256": "2bf0c420101d4d7fe13520e5459b34ecb98764accbd8a664f368d3f9451ddb44",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_09_2.json",
+    "original_path": "models/benchmark_reference/search/cv_09_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_09_2.json",
     "sha256": "6c6361c491186d69b31554515229daeee92db86308a6716b8dc4dc50e9862aae",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_10_0.json",
+    "original_path": "models/benchmark_reference/search/cv_10_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_10_0.json",
     "sha256": "91b0abd8e6e5c594268183cb8fc44c0aadf717245cadca7a4fd40f551fcb49df",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_10_1.json",
+    "original_path": "models/benchmark_reference/search/cv_10_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_10_1.json",
     "sha256": "0f2b2e58fca82e5943a29e96a942782cdd8a1f3a00e96a0473c2d4750b234115",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_10_2.json",
+    "original_path": "models/benchmark_reference/search/cv_10_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_10_2.json",
     "sha256": "d0d4a977c1d252a58bfb8695e8402f9d801935953e1be21e8ac0734eae4fc530",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_11_0.json",
+    "original_path": "models/benchmark_reference/search/cv_11_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_11_0.json",
     "sha256": "8f7a5c8f0e98007ef0e1c4a9a989afd80e0cf65926a74804be504f12de1126df",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_11_1.json",
+    "original_path": "models/benchmark_reference/search/cv_11_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_11_1.json",
     "sha256": "c0a9b1bfbe9f359fc1417d91b763bd7a2ea047c2c7f8f7781333fddec1037c51",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_11_2.json",
+    "original_path": "models/benchmark_reference/search/cv_11_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_11_2.json",
     "sha256": "9055951ab36f52da7f3beffa1d0763d661299dab23863d8656c5d0548718da29",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_12_0.json",
+    "original_path": "models/benchmark_reference/search/cv_12_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_12_0.json",
     "sha256": "e073c5f6854d0427ebd238bd46a5b71f77006c936d867fd7648c77e626d4bfe7",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_12_1.json",
+    "original_path": "models/benchmark_reference/search/cv_12_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_12_1.json",
     "sha256": "8628f50c558a2c683d95fc85d4a477b9d4356a07ab33977bc5c3ecb323ea43d0",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_12_2.json",
+    "original_path": "models/benchmark_reference/search/cv_12_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_12_2.json",
     "sha256": "3defa7893d5b3185d59e1ebeaed6aa7e8f05db619b8353bc6503b5fc6c9c2389",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_13_0.json",
+    "original_path": "models/benchmark_reference/search/cv_13_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_13_0.json",
     "sha256": "7844b1aa01b5766513d76f6b51812dc8c00d03dd6f6fa2edbf47ef6083d08783",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_13_1.json",
+    "original_path": "models/benchmark_reference/search/cv_13_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_13_1.json",
     "sha256": "42f3665fee9b2d6cd7736b104eed9dace92da0d5682749ccf24c385f11985be7",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_13_2.json",
+    "original_path": "models/benchmark_reference/search/cv_13_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_13_2.json",
     "sha256": "273e10e628c46b9e5b16bcbf81e1a64164cfcb3351493fbcbec9854cb6374e2c",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_14_0.json",
+    "original_path": "models/benchmark_reference/search/cv_14_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_14_0.json",
     "sha256": "c4c2a9fe444272bdb043fd7a109a41f8cd6ad064ca3862028bfa33fcab474a35",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_14_1.json",
+    "original_path": "models/benchmark_reference/search/cv_14_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_14_1.json",
     "sha256": "8fd084ea4da9b69d2d47be2cb3fbcf5c9132fcd0dc369e42c14209a1199c691a",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_14_2.json",
+    "original_path": "models/benchmark_reference/search/cv_14_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_14_2.json",
     "sha256": "79611aea8440aca3f43d69e2dd297cae3bd74c22b9fc0c530fc7213619a55b96",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_15_0.json",
+    "original_path": "models/benchmark_reference/search/cv_15_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_15_0.json",
     "sha256": "140f20796fc4c6a1e9c9b11e3ab64577f81bf61781d644b609152b59eb697263",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_15_1.json",
+    "original_path": "models/benchmark_reference/search/cv_15_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_15_1.json",
     "sha256": "4352651c783018763692c9b8d08c5d0478bfbc1cfa83dcf5300064b1e799cd44",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_15_2.json",
+    "original_path": "models/benchmark_reference/search/cv_15_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_15_2.json",
     "sha256": "ef7673bec27fc3774e3159c807b66ac490f33a01d0ec41e918982798620f5483",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_16_0.json",
+    "original_path": "models/benchmark_reference/search/cv_16_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_16_0.json",
     "sha256": "611104d2bd1641cb379602bf660331075015feb4226c000d2a4d2755b06b5b63",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_16_1.json",
+    "original_path": "models/benchmark_reference/search/cv_16_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_16_1.json",
     "sha256": "77c03b2532eb26699f28518d66816e8802d5565fb40ad44bdadb843c48068dfb",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_16_2.json",
+    "original_path": "models/benchmark_reference/search/cv_16_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_16_2.json",
     "sha256": "e5c8cffed0eb4fa60718539622222d2532149b4ba5288df088c736ec3f28845c",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_17_0.json",
+    "original_path": "models/benchmark_reference/search/cv_17_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_17_0.json",
     "sha256": "71e42bece6865f272ec332ab2d04d512b8c3b82befebfc2bc1a6cd012b2a3a89",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_17_1.json",
+    "original_path": "models/benchmark_reference/search/cv_17_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_17_1.json",
     "sha256": "5f6d44d579e8a2bb69f7892b40a75941e63bb1bf63bcf2a1d9d5561dfbb48d37",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_17_2.json",
+    "original_path": "models/benchmark_reference/search/cv_17_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_17_2.json",
     "sha256": "3da2bf4b6fd09d35e2b15552a37a69aad5cc241bdf75b31903c10f1839d04d68",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_18_0.json",
+    "original_path": "models/benchmark_reference/search/cv_18_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_18_0.json",
     "sha256": "5c6c26e79bb75b2605cdec8fbe9331a10e591ffb11f182471da390a11bb806a1",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_18_1.json",
+    "original_path": "models/benchmark_reference/search/cv_18_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_18_1.json",
     "sha256": "0d16baf818209f31b780ad407a8fadca9c2081e1d20c64f180a57aa97fed8a9f",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_18_2.json",
+    "original_path": "models/benchmark_reference/search/cv_18_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_18_2.json",
     "sha256": "2fd2f033c75eb1f790852b60299eeb5ec5aa5e3a62a2780178d6d11bc87c3c6e",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_19_0.json",
+    "original_path": "models/benchmark_reference/search/cv_19_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_19_0.json",
     "sha256": "0d61bee80378a43e5cb7202973e0fe6b46fa25627740d408ac942bc826d91c42",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_19_1.json",
+    "original_path": "models/benchmark_reference/search/cv_19_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_19_1.json",
     "sha256": "f3506eac2f8d5b54af0e95b3faea43e749ca3fa0d28c229a6d4295f8e1ddcb6a",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_19_2.json",
+    "original_path": "models/benchmark_reference/search/cv_19_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_19_2.json",
     "sha256": "25e6026f4840153ce271d3b5206a6dcd596cf5a42b37917f87e2b268ad5da953",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_20_0.json",
+    "original_path": "models/benchmark_reference/search/cv_20_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_20_0.json",
     "sha256": "e49e198e3db2c78e343190c074158f812f9d08d714db1711f295e2c99e5c9069",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_20_1.json",
+    "original_path": "models/benchmark_reference/search/cv_20_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_20_1.json",
     "sha256": "d6e361069d434cdcebda0a6653162eb8156b3f243510eed626a088a9e79b3d2a",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_20_2.json",
+    "original_path": "models/benchmark_reference/search/cv_20_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_20_2.json",
     "sha256": "130416232b2b4f47072d48ca2284359564931d54d6bb5dfb95be128847b99794",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_21_0.json",
+    "original_path": "models/benchmark_reference/search/cv_21_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_21_0.json",
     "sha256": "9b58b13451a2f7c34030a102dfb9170f7b77e665cd48b886f962fb8081ff28e3",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_21_1.json",
+    "original_path": "models/benchmark_reference/search/cv_21_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_21_1.json",
     "sha256": "81d52c3ac4abb24d4aca010d871b635c0c3c1956f1244e27e89680e8a999b92f",
     "bytes": 103
   },
   {
-    "path": "models/benchmark_reference/search/cv_21_2.json",
+    "original_path": "models/benchmark_reference/search/cv_21_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_21_2.json",
     "sha256": "072cce81ea422075abed6ccf5fd21fea13de95b7dbc510857c2cd7cfac7f878a",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_22_0.json",
+    "original_path": "models/benchmark_reference/search/cv_22_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_22_0.json",
     "sha256": "d4645f08b014d50713a3e1d4a72a5b9312e97d9cec2d28ec805aa0d6efca30fc",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_22_1.json",
+    "original_path": "models/benchmark_reference/search/cv_22_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_22_1.json",
     "sha256": "8ae495997e86e79826f23edb143350d88d741dbd51a07e1db324a61404247b35",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_22_2.json",
+    "original_path": "models/benchmark_reference/search/cv_22_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_22_2.json",
     "sha256": "10d279c35136cb0a229eb1fa1624bd36f686148ae3223d4e4712b722e2fec1c8",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_23_0.json",
+    "original_path": "models/benchmark_reference/search/cv_23_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_23_0.json",
     "sha256": "3b2050e5c834a4b16beaf020bbb47d32d768125aa9c610c1fbc51b61d32bce10",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_23_1.json",
+    "original_path": "models/benchmark_reference/search/cv_23_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_23_1.json",
     "sha256": "ad7f1252fb6bafe8efe52d6f701f00ba5945ce0bb180393276bc3ddb92d03d8b",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_23_2.json",
+    "original_path": "models/benchmark_reference/search/cv_23_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_23_2.json",
     "sha256": "d2873e152e16b014f26c22ef6663f5a12d588e406a7c4651ef2600e5dba510bb",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_24_0.json",
+    "original_path": "models/benchmark_reference/search/cv_24_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_24_0.json",
     "sha256": "895968a60b326c8973686fd686b795973819d9eae36ef5f486b70411dae728bb",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_24_1.json",
+    "original_path": "models/benchmark_reference/search/cv_24_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_24_1.json",
     "sha256": "c7cceb1067807c341c3db780b4634cbcf47ec25b23da4ddebcf64cc751464864",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_24_2.json",
+    "original_path": "models/benchmark_reference/search/cv_24_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_24_2.json",
     "sha256": "b39cf1abbd7880f9389d9e42f708197d7a42306b64b392ffb96247a36f842f3f",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_25_0.json",
+    "original_path": "models/benchmark_reference/search/cv_25_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_25_0.json",
     "sha256": "dc6cb47d9000eaac58b0d0f868fa2b8ed3557275068c8edee40d08016bcd81bf",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_25_1.json",
+    "original_path": "models/benchmark_reference/search/cv_25_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_25_1.json",
     "sha256": "ce4b6bda78df83ef0e6d9f3ade1e5386859f70a041fd5a92c0b2db4083e913e9",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_25_2.json",
+    "original_path": "models/benchmark_reference/search/cv_25_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_25_2.json",
     "sha256": "6bc27f57bf3d09886f8e889ed611b4eda9f217184072514cfa2a5933a9ff358e",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_26_0.json",
+    "original_path": "models/benchmark_reference/search/cv_26_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_26_0.json",
     "sha256": "bbb722f7217967ca1dec28ea1e8ca6224af35c315aafb535c202c2236a5bcba4",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_26_1.json",
+    "original_path": "models/benchmark_reference/search/cv_26_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_26_1.json",
     "sha256": "aa1a4e8d06eee0e94009577b63d709e0c8e6015d52937609d9bdc8a66fb988b4",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_26_2.json",
+    "original_path": "models/benchmark_reference/search/cv_26_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_26_2.json",
     "sha256": "61d0a573d590be495927ef44dc1048397de808d82a9b2270609068b23fdc2d93",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_27_0.json",
+    "original_path": "models/benchmark_reference/search/cv_27_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_27_0.json",
     "sha256": "d4a5e2267aeac2e90e1e3713246272558324d909dc823fbf14949a875ba7ba50",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_27_1.json",
+    "original_path": "models/benchmark_reference/search/cv_27_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_27_1.json",
     "sha256": "b8a2f6ab4633f435f6a7eff58cd97be4786076d3ab9f7410dd4b85326e3d3ea6",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_27_2.json",
+    "original_path": "models/benchmark_reference/search/cv_27_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_27_2.json",
     "sha256": "3bd9dc043dcb640859ba79bc55649b2102bbcb0c5c60fa93a5121f50520a70d3",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_28_0.json",
+    "original_path": "models/benchmark_reference/search/cv_28_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_28_0.json",
     "sha256": "4f3f41f1d8db05d357833b366f34dc3e7bf88963598289c05529a65bef391f86",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_28_1.json",
+    "original_path": "models/benchmark_reference/search/cv_28_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_28_1.json",
     "sha256": "8bb2ba56ba8b365b6b45121fc3d045015d2fecf2b91d9ba4ba25318d2dca6153",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_28_2.json",
+    "original_path": "models/benchmark_reference/search/cv_28_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_28_2.json",
     "sha256": "304d959410a874405211373a248ccf9d3886b10c7fdc48c994d729e6e06757e1",
     "bytes": 104
   },
   {
-    "path": "models/benchmark_reference/search/cv_29_0.json",
+    "original_path": "models/benchmark_reference/search/cv_29_0.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_29_0.json",
     "sha256": "4cd5823bdda4770ea6344a806765203dfe123186dff6668e0345a229bf48ac78",
     "bytes": 105
   },
   {
-    "path": "models/benchmark_reference/search/cv_29_1.json",
+    "original_path": "models/benchmark_reference/search/cv_29_1.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_29_1.json",
     "sha256": "5539b91a5e2119de61f1924aef2d89d2f2520df6349889c1b1b2285d2cdc1531",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_29_2.json",
+    "original_path": "models/benchmark_reference/search/cv_29_2.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_29_2.json",
     "sha256": "a54185bfcde440806af6e9d4b55e5ed1247cffa62c21a1ac487a53cd3f263b29",
     "bytes": 106
   },
   {
-    "path": "models/benchmark_reference/search/cv_results.csv",
+    "original_path": "models/benchmark_reference/search/cv_results.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/cv_results.csv",
     "sha256": "032dd60581b1c58be279536a6515546e63a635035fb423d336b8d99451c456c4",
     "bytes": 4480
   },
   {
-    "path": "models/benchmark_reference/search/extra_trees.joblib",
+    "original_path": "models/benchmark_reference/search/extra_trees.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/extra_trees.joblib",
     "sha256": "f5227a31c0a4c8d5124caad5884787552693406a8c87894d9889bae56adba5db",
     "bytes": 9185185
   },
   {
-    "path": "models/benchmark_reference/search/final_hec5_selection.csv",
+    "original_path": "models/benchmark_reference/search/final_hec5_selection.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/final_hec5_selection.csv",
     "sha256": "b575630dd3f975a7560b8049ac443977a8ac11ec43398bf129be0b6198d2a7de",
     "bytes": 99
   },
   {
-    "path": "models/benchmark_reference/search/forest.joblib",
+    "original_path": "models/benchmark_reference/search/forest.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/forest.joblib",
     "sha256": "bf151ca005d0b72a160ed0d4383cca09244ad10157acd02e85bea29bb66ea80c",
     "bytes": 5835313
   },
   {
-    "path": "models/benchmark_reference/search/mlp.joblib",
+    "original_path": "models/benchmark_reference/search/mlp.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/mlp.joblib",
     "sha256": "35629ae985931105ccf340538b303339d25921e3eadab62be913481ae6c020a4",
     "bytes": 148217
   },
   {
-    "path": "models/benchmark_reference/search/predictions_11.csv",
+    "original_path": "models/benchmark_reference/search/predictions_11.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/predictions_11.csv",
     "sha256": "3e068210478e0d9cfe6ccc46e9ebbb113a6eacc4a30a05074e9ac942af4560bd",
     "bytes": 131353
   },
   {
-    "path": "models/benchmark_reference/search/predictions_23.csv",
+    "original_path": "models/benchmark_reference/search/predictions_23.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/predictions_23.csv",
     "sha256": "297d21cab5663c36a6bfe9e2753cfefa65023f825054676375ca30484cab0045",
     "bytes": 131280
   },
   {
-    "path": "models/benchmark_reference/search/predictions_42.csv",
+    "original_path": "models/benchmark_reference/search/predictions_42.csv",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/predictions_42.csv",
     "sha256": "c9ddbc282313a6f3d62aa23e230cf687dacac0e9537befb86da2a922d7311c34",
     "bytes": 131263
   },
   {
-    "path": "models/benchmark_reference/search/ridge.joblib",
+    "original_path": "models/benchmark_reference/search/ridge.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/ridge.joblib",
     "sha256": "1526f0d66feef6fa141efa347413cb7d0f9554610b6d480db221097e72b00c26",
     "bytes": 4249
   },
   {
-    "path": "models/benchmark_reference/search/scaler_11.joblib",
+    "original_path": "models/benchmark_reference/search/scaler_11.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/scaler_11.joblib",
     "sha256": "218102bf9eec13711ed115b2ddbe9fca9255511dbdf9220c9937f537d7596284",
     "bytes": 1431
   },
   {
-    "path": "models/benchmark_reference/search/scaler_23.joblib",
+    "original_path": "models/benchmark_reference/search/scaler_23.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/scaler_23.joblib",
     "sha256": "218102bf9eec13711ed115b2ddbe9fca9255511dbdf9220c9937f537d7596284",
     "bytes": 1431
   },
   {
-    "path": "models/benchmark_reference/search/scaler_42.joblib",
+    "original_path": "models/benchmark_reference/search/scaler_42.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/scaler_42.joblib",
     "sha256": "218102bf9eec13711ed115b2ddbe9fca9255511dbdf9220c9937f537d7596284",
     "bytes": 1431
   },
   {
-    "path": "models/benchmark_reference/search/search_space.json",
+    "original_path": "models/benchmark_reference/search/search_space.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/search_space.json",
     "sha256": "bd55f53b9be4c8e1e028a43abf8aa509e685dd35053b6a1daee744a92a020b66",
     "bytes": 6063
   },
   {
-    "path": "models/benchmark_reference/search/selected_11.pt",
+    "original_path": "models/benchmark_reference/search/selected_11.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/selected_11.pt",
     "sha256": "d53bd2c9dfdd57aeadeba1455dd00c3f7a01671f6c87796c1b5dbe433dded054",
     "bytes": 23623
   },
   {
-    "path": "models/benchmark_reference/search/selected_23.pt",
+    "original_path": "models/benchmark_reference/search/selected_23.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/selected_23.pt",
     "sha256": "0dad75e157edfbafb1ffcff6eaf6431830cf9e36d1e6d75df464b13f4515b8db",
     "bytes": 23623
   },
   {
-    "path": "models/benchmark_reference/search/selected_42.pt",
+    "original_path": "models/benchmark_reference/search/selected_42.pt",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/selected_42.pt",
     "sha256": "fdaea64ba5243d76146c1d5a0c82e72f605254a5451389a8c98c739032ed594d",
     "bytes": 23623
   },
   {
-    "path": "models/benchmark_reference/search/selected_config.json",
+    "original_path": "models/benchmark_reference/search/selected_config.json",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/selected_config.json",
     "sha256": "c524f0fa87fdedddf5333ea335891088dcdb56878fae930cfa21cfe6f7f8b457",
     "bytes": 227
   },
   {
-    "path": "models/benchmark_reference/search/svr.joblib",
+    "original_path": "models/benchmark_reference/search/svr.joblib",
     "work_path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/search/svr.joblib",
     "sha256": "c762628fe5d0eb11639d1c55088eae46bd2c12db158b3d6a262e780cc81be63e",
     "bytes": 330470

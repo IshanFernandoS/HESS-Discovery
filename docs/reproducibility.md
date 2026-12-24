@@ -1,15 +1,25 @@
-# Scientific reproduction
+# Reproduction
 
-Install the package and required inputs as described in [data and models](data_and_models.md). Run finite-grid and composition checks with:
+## Inputs and installation
+
+Install with `python -m pip install -e ".[models,validation]"` and obtain the three accompanying research archives:
+
+| Archive | Contents | Payload files |
+| --- | --- | ---: |
+| `Supplementary_Data_1.zip` | Descriptors, geometry, deployed weights, screening and sensitivity inputs | 104 |
+| `Supplementary_Data_2.zip` | Structures, surrogate energies and settings | 20 |
+| `Supplementary_Data_3.zip` | Matrix EDS, SEM, XRD, SPS and figure inputs | 21 |
 
 ```sh
+python -m hess_discovery.data --supplementary /path/to/archives
 python -m unittest discover -s tests -v
+python -m hess_discovery.verify
 python -m hess_discovery.verify --inference --output regression.csv
 ```
 
-Archive-backed tests use the same data configuration as the API. Missing data and optional model dependencies are reported as blocked/skipped rather than as passing scientific comparisons. `verify` compares original and recalculated quantities at the existing tolerances. It distinguishes preservation of the known 71 MSI differences from successful raw MSI reconstruction.
+Each archive contains `SHA256SUMS.txt`. Root-level, single-directory and double-directory layouts are supported with identical checksum, coverage, duplicate, path and conflict checks. `--datasets 1` installs screening inputs alone. Installer `--root`, analysis `--data-root`, or `HESS_DATA_ROOT` selects the resource directory. Running `python -m hess_discovery.data` verifies installed manifests. Deployed artifact identities are in `configs/scientific_artifact_hashes.json`.
 
-Distinct research analyses are available through one entry point:
+## Analyses
 
 ```sh
 python -m hess_discovery.reproduce reference
@@ -25,32 +35,27 @@ python -m hess_discovery.reproduce processing
 python -m hess_discovery.reproduce atomistic
 python -m hess_discovery.reproduce observation
 python -m hess_discovery.reproduce reported_values
+python -m hess_discovery.reproduce figures
 ```
 
-Pass `--data-root` when using a nondefault resource location. Outputs are written to that resource directory's `work/` tree. `configs/reproduction.json` retains the compatibility paths needed by the existing data packages while the public implementations use scientific names. It identifies one maintained source for identical old snapshots. Independently different architectures or scientific protocols remain distinct. No original data package is rewritten to accommodate the source layout.
+These cover reference identities/indices; pretrained support/EFA; descriptor references; phase calibration; transfer/search comparisons; competitor pools; exact tied budgets/baselines; multi-criteria preferences; stored dropout; processing contrasts; surrogate structures/energies; paired omission; numerical targets; and figure sources, respectively. All three archives are required for these extended entry points.
 
-| Scientific result | Reproduction |
-| --- | --- |
-| 3,301 candidates; original order and joint indices; 993/498 cuts; 201/498 matched overlap; retention/evenness associations | `verify` and `reproduce reference` |
-| Eight-input fitted support and graph-local EFA; HEC5 guard/HEC6 predictions | `verify --inference` and `reproduce pretrained` |
-| Raw reference reconstruction and MSI diagnosis | `reproduce descriptors` |
-| Phase calibration/label/seed diagnostics | `reproduce phase` |
-| Transfer and search-efficiency benchmarks | `reproduce efa_benchmarks` |
-| Exhaustive and all-order competitor-pool sensitivity | `reproduce candidate_pools` |
-| Exact boundary ties, selection-budget outcomes and baselines | `reproduce selection_budgets` |
-| Multi-criteria/preference comparisons and paired draw summaries | `reproduce multicriteria` |
-| Original full-pool and separate matched-order dropout ensembles | `reproduce uncertainty` |
-| Repeated-chemistry processing contrasts | `reproduce processing` |
-| MACE-MP/CHGNet stored energies, structures and settings | `reproduce atomistic` |
-| Paired composition-omission benchmarks | `reproduce observation` |
-| Published shortlist/cohort numeric targets | `reproduce reported_values` |
+Outputs are separate under the resource directory's `work/`; installed inputs remain unchanged. `configs/reproduction.json` maps compatibility paths to maintained implementations. Intermediates derive from released records and stored draws using original algorithms and seeds. Independent verification implementations remain separate. Table S33 checks all 66 cells at original tolerances, including VIKOR Y-free evenness 0.9656 (calculated 0.9655560375340901). Candidate-pool and preference calculations can take several minutes.
 
-`reproduce figures` regenerates the retention source panels; `reproduce figures --all-components` runs all originally supported numerical figure components. Final artwork may include manual assembly. `reproduce timing` measures current hardware using the original stage definitions. These commands do not invent missing raw spectra, scan records, fitting resources or original wall-clock timings.
+## Optional benchmark resources
 
-`python -m hess_discovery.verify --research` runs the principal stored-output checks, retaining nonzero status for failed published-value comparisons. The current Table S33 reference uses 0.9656 for the VIKOR Y-free evenness cell, and all 66 displayed cells are compared at the original tolerances. See [technical notes](technical_notes.md).
+Only `reproduce efa_benchmarks` downloads the frozen transfer/search references from the [existing GitHub release](https://github.com/IshanFernandoS/HESS-Discovery/releases/tag/v1.0.0). To prefetch for offline execution:
 
-The optional atomistic environment and exact ensemble/energy definitions are documented in [structure-resolved calculations](atomistic_calculations.md).
+```sh
+python -m hess_discovery.benchmarks
+```
 
-Training and new atomistic calculations are optional and are not part of lightweight reproduction. The original training seeds, splits, checkpoint-selection logic, graph paths and model hyperparameters are retained. Use `python training/train_gnn.py --help`, `python training/finetune_gnn.py --help` and `python training/fit_basin.py --help` for their original options. New checkpoints and fits must be written separately and must not replace the deployed artifacts.
+The 49,106,168-byte asset is SHA-256 verified using `configs/benchmark_download.json`. Its 234 unique files restore 254 original identities listed in `configs/benchmark_resources.json`; all model bytes, seed histories and freeze checksums are preserved. The verified content-addressed cache is reused offline. Ordinary screening and other reproduction modes require no benchmark download. No additional journal data archive is required.
 
-Extended commands reconstruct necessary intermediates from the release inputs using the original algorithms and fixed seeds. The dependency-listed benchmark model freezes are included in models/benchmark_reference/. First execution of candidate-pool and multi-criteria verification can take several minutes; subsequent checks reuse their working outputs. Missing-data failures remain nonzero and are not successful scientific reproductions.
+## Scope
+
+Missing inputs/dependencies and failed comparisons retain nonzero or explicitly skipped status. Lightweight CI tests software fixtures; archive-backed checks establish numerical reproduction. MSI source scope is documented in [methodology](methodology.md).
+
+EDS means/SDs do not establish missing spectra, region counts, detection limits or synthesis logs. The canonical Data 3 matrix file is `data/matrix_compositions.csv`. Two processing JSON resources retain ten source-specific vectors, DOI/locator metadata and separate matrix/specimen scopes. Dropout fractions and regional uncertainties are descriptive sensitivities, not independent synthesis replication.
+
+`reproduce figures` generates numerical/source panels, including released SEM, EDS, SPS and XRD. Final artwork includes manual assembly. After preceding analyses, `reproduce figures --all-components` generates additional supported components. `verify --research` runs the principal checks together. Optional `reproduce timing` measures current hardware; original timings are reaggregated from deposited records. Optional training commands in `training/` expose `--help`; new outputs must remain separate. For the optional substitution-pair cross-check, set `HESS_SUBSTITUTION_PAIR_REFERENCE` to its reference CSV. Atomistic settings and historical DFT scope are [documented separately](atomistic_calculations.md).

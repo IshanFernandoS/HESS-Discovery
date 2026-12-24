@@ -1,6 +1,6 @@
 """Check shortlist integrity, rank conventions, full-universe conditioning and pair counts."""
 from pathlib import Path
-import math,json
+import math,json,os
 import pandas as pd
 import numpy as np
 D=Path(__file__).resolve().parent;R=D.parent
@@ -23,8 +23,9 @@ def main():
   a,b=metals(x.A),metals(x.B);assert len(a)==len(b)==x.order and len(a-b)==len(b-a)==1 and 'Y' not in a|b
   np.testing.assert_allclose(full.at[x.A,'Joint index']-full.at[x.B,'Joint index'],x.delta_index,atol=1e-12)
  historical=pd.read_csv(D/'historical_sixteen_fixed_budget_pairs.csv');assert len(historical)==16
- reference=Path.home()/'HEC_followup_20261220/HEC_next_runs/results/one_substitution_pairs.csv'
- if reference.exists():
+ reference=os.environ.get('HESS_SUBSTITUTION_PAIR_REFERENCE')
+ if reference:
+  reference=Path(reference)
   old=pd.read_csv(reference);old=old[old.order.eq(9)&old.opposed_at_fixed_budget]
   assert {frozenset((r.A,r.B)) for r in historical.itertuples()}=={frozenset((r.A_joint_higher,r.B_joint_lower)) for r in old.itertuples()}
  h=pairs[pairs.Y_free & pairs.order.eq(9) & pairs.joint_vs_EFA_reversal];assert len(h)==112 and (h['delta_Minimum percentile']>0).all()
