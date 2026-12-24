@@ -38,7 +38,7 @@ def prepare(root=None):
         os.replace(temporary, target)
     return work, settings
 
-def run(analysis, root=None):
+def run(analysis, root=None, all_components=False):
     work, settings = prepare(root)
     if analysis not in settings["analyses"]:
         raise ValueError("Unknown analysis: " + analysis)
@@ -49,7 +49,8 @@ def run(analysis, root=None):
         for folder in ["00_audit", "02_baseline_reproduction", "03_primary_nine_compositions", "04_y_free_sensitivity", "05_new_experimental_series", "06_paired_comparisons", "07_rank_stability", "08_correlation_sensitivity", "09_source_sensitivity", "10_figures", "11_tables", "12_overleaf", "14_reports", "15_tests"]:
             (work / "validation/NPJ_PAIRED_LOCO_VALIDATION" / folder).mkdir(parents=True, exist_ok=True)
     for command in settings["analyses"][analysis]:
-        subprocess.run([sys.executable, str(work / command)], cwd=work, env=env, check=True)
+        arguments = ["--all-components"] if analysis == "figures" and all_components else []
+        subprocess.run([sys.executable, str(work / command), *arguments], cwd=work, env=env, check=True)
     return work
 
 def main():
@@ -57,8 +58,11 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("analysis", choices=list(settings["analyses"]))
     p.add_argument("--data-root", type=Path)
+    p.add_argument("--all-components", action="store_true", help="Include all originally supported numerical figure components")
     a = p.parse_args()
-    print("Outputs:", run(a.analysis, a.data_root))
+    if a.all_components and a.analysis != "figures":
+        p.error("--all-components applies to figures only")
+    print("Outputs:", run(a.analysis, a.data_root, a.all_components))
 
 if __name__ == "__main__":
     main()

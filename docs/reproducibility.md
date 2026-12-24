@@ -45,7 +45,7 @@ Pass `--data-root` when using a nondefault resource location. Outputs are writte
 | Paired composition-omission benchmarks | `reproduce observation` |
 | Published shortlist/cohort numeric targets | `reproduce reported_values` |
 
-`reproduce figures` regenerates available numerical source panels; final artwork may include manual assembly. `reproduce timing` measures current hardware using the original stage definitions. These commands do not invent missing raw spectra, scan records, fitting resources or original wall-clock timings.
+`reproduce figures` regenerates the retention source panels; `reproduce figures --all-components` runs all originally supported numerical figure components. final artwork may include manual assembly. `reproduce timing` measures current hardware using the original stage definitions. These commands do not invent missing raw spectra, scan records, fitting resources or original wall-clock timings.
 
 `python -m hess_discovery.verify --research` runs the principal stored-output checks, retaining nonzero status for failed published-value comparisons. In particular, the existing VIKOR cell remains a known failure; it is not waived by this restructuring. See [technical notes](technical_notes.md).
 
