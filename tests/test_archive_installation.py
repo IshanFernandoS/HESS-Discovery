@@ -44,13 +44,15 @@ class ArchiveTests(unittest.TestCase):
 
     def test_symlink_member_rejected(self):
         with TemporaryDirectory() as tmp:
-            archive=self.archive(tmp)
+            manifest=hashlib.sha256(b'synthetic fixture\n').hexdigest()+'  data/example.txt\n'
+            manifest+=hashlib.sha256(b'outside.txt').hexdigest()+'  linked.txt\n'
+            archive=self.archive(tmp,manifest=manifest)
             link=zipfile.ZipInfo('linked.txt')
             link.create_system=3
             link.external_attr=(0o120777 << 16)
             with zipfile.ZipFile(archive,'a') as z:
                 z.writestr(link,'outside.txt')
-            with self.assertRaises(ValueError):
+            with self.assertRaisesRegex(ValueError,'Symbolic links'):
                 install_supplementary(tmp,Path(tmp)/'installed',(1,))
 
     def test_invalid_archives(self):
