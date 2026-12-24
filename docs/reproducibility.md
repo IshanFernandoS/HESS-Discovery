@@ -49,4 +49,6 @@ Pass `--data-root` when using a nondefault resource location. Outputs are writte
 
 `python -m hess_discovery.verify --research` runs the principal stored-output checks, retaining nonzero status for failed published-value comparisons. In particular, the existing VIKOR cell remains a known failure; it is not waived by this restructuring. See [technical notes](technical_notes.md).
 
+The optional atomistic environment and exact ensemble/energy definitions are documented in [structure-resolved calculations](atomistic_calculations.md).
+
 Training and new atomistic calculations are optional and are not part of lightweight reproduction. The original training seeds, splits, checkpoint-selection logic, graph paths and model hyperparameters are retained. Use `python training/train_gnn.py --help`, `python training/finetune_gnn.py --help` and `python training/fit_basin.py --help` for their original options. New checkpoints and fits must be written separately and must not replace the deployed artifacts.

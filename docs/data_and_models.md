@@ -35,3 +35,5 @@ The deployed checkpoint SHA-256 is `1bfa6021665cd666bdfa4ab6449643f1d4e7ef7acfc9
 Raw model/data inputs remain separate from `work/`, where reproduction commands stage their working files and outputs. The maintained code is materialized into the archive-internal layout there so existing relative imports and scientific assertions remain usable without publishing duplicate source snapshots. Installed resources are not overwritten by analysis.
 
 MIT applies to author-written software, not automatically to measurements, microscopy, trained weights or external models. AFLOW, VASP resources and licensed pseudopotentials must be obtained under their own terms where a calculation requires them. No new public release assets or external repository deposits are created by installation.
+
+Optional new MACE-MP/CHGNet calculations retain their original [calculation dependencies](../validation/atomistic/requirements-calculation.txt) and [structure/energy conventions](atomistic_calculations.md). Use a separate calculation environment; do not substitute or overwrite the deposited energies.
