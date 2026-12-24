@@ -1,0 +1,14 @@
+{
+  "kind": "gat",
+  "layers": 1,
+  "hidden": 16,
+  "heads": 4,
+  "dropout": 0.0,
+  "lr": 0.01,
+  "wd": 0.0,
+  "pool": "mean",
+  "batch": 32,
+  "patience": 4,
+  "selected_config": 3,
+  "cv_mae": 5.671436364310129
+}

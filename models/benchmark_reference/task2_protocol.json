@@ -1,0 +1,36 @@
+{
+  "arms": {
+    "A": "490 HEC5 training; 55 HEC5 holdout",
+    "B": "exclude (CrNbTaTiZr)C5 and (CrHfNbTaZr)C5 by unordered metal set before fitting, 488/55"
+  },
+  "seeds": [
+    11,
+    23,
+    42,
+    71,
+    101,
+    131,
+    151,
+    173,
+    191,
+    223
+  ],
+  "architecture": "Supplied verify_models.DeployedEncoder from random initialization; one active GATv2 layer, GraphNorm per composition, same fixed elemental features",
+  "optimizer": "Adam",
+  "loss": "SmoothL1",
+  "weight_decay": 1e-06,
+  "batch_size": 32,
+  "learning_rates": [
+    0.0002,
+    0.001
+  ],
+  "epochs": 300,
+  "evaluate_every": 5,
+  "patience_evaluations": 12,
+  "clip_norm": 5,
+  "select": "minimum 55-HEC5 holdout MAE (ties earlier epoch then lower learning rate); no HEC6 labels or frozen EFA for fitting",
+  "features": "unscaled graph inputs exactly as reference; baselines use metal-only feature mean, population standard deviation and number of metals",
+  "baselines": "fixed Ridge(alpha=1) after training-only standardization; RandomForestRegressor(300 trees, all features, leaf size 1) on unscaled descriptors; same seeds and arms. Ensemble arithmetic mean over all five seeds.",
+  "report": "freeze all model files and predictions before opening HEC6 targets for scoring; round composition EFA to 8 decimals for screening, fixed 40 x 40 grid. Top-k = ceiling(10% of order), include boundary ties; reference sequential set also reported. Fixed primary focus contrasts HEC9 Sc-Y, Re-Sc and HEC10 ReSc-ReY. Both original and five-label-excluded Filter 1.",
+  "device": "CPU float32, 1 torch thread per independent seed, PyTorch deterministic CPU; native PyG graphs for inference, equal-size HEC5 tensor batching checked against PyG Batch."
+}

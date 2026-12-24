@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 title: HESS-Discovery
-message: "Please cite this software and the accompanying research manuscript."
+message: "Please cite this software and Computational screening and experimental characterization of higher-order high-entropy carbides."
 authors:
   - family-names: Fernando
     given-names: Ishan

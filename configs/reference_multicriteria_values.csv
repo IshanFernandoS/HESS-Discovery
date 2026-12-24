@@ -1,0 +1,12 @@
+manuscript_method,archive_method,precision3_percent,exact3_percent,all9_retention,all9_evenness,Yfree6_retention,Yfree6_evenness
+EFA percentile,EFA percentile,52.12,4.44,0.4516,0.9615,0.4875,0.9673
+Arithmetic mean,WSM,69.94,23.23,0.4718,0.9637,0.5481,0.9751
+Fixed-ideal TOPSIS,TOPSIS fixed,69.81,24.32,0.4814,0.9649,0.5539,0.9756
+Vector-normalized TOPSIS,TOPSIS vector,68.88,22.28,0.4778,0.9644,0.5502,0.9752
+VIKOR,VIKOR,56.97,2.84,0.4064,0.9547,0.4751,0.9656
+Chebyshev,Chebyshev,67.57,22.48,0.4882,0.9656,0.5568,0.9755
+Pareto percentile,Pareto percentile,64.07,18.25,0.4294,0.9579,0.5421,0.9751
+Pareto depth,Pareto depth,41.73,0.17,0.3048,0.9403,0.4722,0.9657
+Reversed sequential,Reversed sequence,71.27,26.36,0.4797,0.9646,0.5561,0.9759
+Independent intersection,Simultaneous intersection,70.27,24.57,0.4836,0.9651,0.5552,0.9757
+Joint-selection index,Joint index,72.62,28.32,0.4966,0.9673,0.5582,0.9764

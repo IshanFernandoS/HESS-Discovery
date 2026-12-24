@@ -1,25 +1,56 @@
-# Reproduction scope
+# Scientific reproduction
 
-The authoritative manuscript export identifies five main figures, two main tables, sixteen supplementary figures and thirty-three supplementary tables. Their complete map is manuscript_reproduction_map.csv. The source manuscript is intentionally not included in the code release.
+Install the package and required inputs as described in [data and models](data_and_models.md). Run finite-grid and composition checks with:
 
-The reference checkpoint SHA-256 is 1bfa6021665cd666bdfa4ab6449643f1d4e7ef7acfc9992bd7317a520fbc6473. Current CPU inference agrees with stored EFA to the existing absolute tolerance 5e-4. Four within-order EFA percentile positions differ under current floating-point inference; no frozen joint indices change. Stored EFA remains the source for exact reported ranking reproduction. This is not a claim of bitwise model-training reproducibility.
+```sh
+python -m unittest discover -s tests -v
+python -m hess_discovery.verify --inference --output regression.csv
+```
 
-The three original supplementary manifests cover 106, 35 and 13 files. Validation source code and numeric inputs preserve existing relative paths for compatibility. Reference snapshots within validation are intentional provenance/dependency resources, not alternative selected models.
+Archive-backed tests use the same data configuration as the API. Missing data and optional model dependencies are reported as blocked/skipped rather than as passing scientific comparisons. `verify` compares original and recalculated quantities at the existing tolerances. It distinguishes preservation of the known 71 MSI differences from successful raw MSI reconstruction.
 
-Additional validation data are in a separate local release candidate; no permanent public deposit has yet been assigned. Until that deposit is approved, an external reader needs that companion package in addition to the original three archives. Verification and output-regeneration commands fail explicitly if their inputs are absent.
+Distinct research analyses are available through one entry point:
 
-Full-pool dropout arrays are large and remain outside Git. The five archived sampling seeds are 11, 23, 42, 71 and 101. Reproduction reads those paired arrays; it does not replace them with independent candidate draws. Independent retraining diagnostics are separate from deployed-checkpoint dropout. Full inference regeneration can be run from the original seed/count script after inspecting its arguments.
+```sh
+python -m hess_discovery.reproduce reference
+python -m hess_discovery.reproduce pretrained
+python -m hess_discovery.reproduce descriptors
+python -m hess_discovery.reproduce phase
+python -m hess_discovery.reproduce efa_benchmarks
+python -m hess_discovery.reproduce candidate_pools
+python -m hess_discovery.reproduce selection_budgets
+python -m hess_discovery.reproduce multicriteria
+python -m hess_discovery.reproduce uncertainty
+python -m hess_discovery.reproduce processing
+python -m hess_discovery.reproduce atomistic
+python -m hess_discovery.reproduce observation
+python -m hess_discovery.reproduce reported_values
+```
 
-Mean and SD experimental summaries are deposited; unprovided EDS region spectra/counts and instrument detection limits cannot be reconstructed from them. Existing microscope/profile source assets support the corresponding assembled source plots. Later source audits identified unresolved run-level processing provenance. Current manuscript statements and numeric raw metadata are preserved separately; repository preparation has not resolved conflicting nominal/actual temperatures or inferred missing dwell/pressure values.
+Pass `--data-root` when using a nondefault resource location. Outputs are written to that resource directory's `work/` tree. `configs/reproduction.json` retains the compatibility paths needed by the existing data packages while the public implementations use scientific names. It identifies one maintained source for identical old snapshots. Independently different architectures or scientific protocols remain distinct. No original data package is rewritten to accommodate the source layout.
 
-The article includes manually assembled panels and illustration elements. Available numerical panels can be regenerated; exact final artwork assembly is not automated for every figure. The reproduction map distinguishes this from missing source measurements. The lattice-reflection fitting and recovered SPS-chart transformation underlying the revised artwork require separate exact source linkage where not identified in the deposited scripts.
+| Scientific result | Reproduction |
+| --- | --- |
+| 3,301 candidates; original order and joint indices; 993/498 cuts; 201/498 matched overlap; retention/evenness associations | `verify` and `reproduce reference` |
+| Eight-input fitted support and graph-local EFA; HEC5 guard/HEC6 predictions | `verify --inference` and `reproduce pretrained` |
+| Raw reference reconstruction and MSI diagnosis | `reproduce descriptors` |
+| Phase calibration/label/seed diagnostics | `reproduce phase` |
+| Transfer and search-efficiency benchmarks | `reproduce efa_benchmarks` |
+| Exhaustive and all-order competitor-pool sensitivity | `reproduce candidate_pools` |
+| Exact boundary ties, selection-budget outcomes and baselines | `reproduce selection_budgets` |
+| Multi-criteria/preference comparisons and paired draw summaries | `reproduce multicriteria` |
+| Original full-pool and separate matched-order dropout ensembles | `reproduce uncertainty` |
+| Repeated-chemistry processing contrasts | `reproduce processing` |
+| MACE-MP/CHGNet stored energies, structures and settings | `reproduce atomistic` |
+| Paired composition-omission benchmarks | `reproduce observation` |
+| Published shortlist/cohort numeric targets | `reproduce reported_values` |
 
-Model weights, measured compositions, descriptor values and screening scores are unchanged. The 71 MSI lookup reconstruction differences remain unresolved; no alternative values have been substituted. Foundation-potential agreement is a cross-model diagnostic, not an independent experimental validation of EFA or retention.
+`reproduce figures` regenerates the retention source panels; `reproduce figures --all-components` runs all originally supported numerical figure components. Final artwork may include manual assembly. `reproduce timing` measures current hardware using the original stage definitions. These commands do not invent missing raw spectra, scan records, fitting resources or original wall-clock timings.
 
-Timing verification reruns the measured workflow on current hardware. Exact historical wall-clock seconds are not acceptance criteria. Configuration loading is excluded from the documented stage benchmark. No new GNN training or foundation-model simulations are needed for lightweight reproduction.
+`python -m hess_discovery.verify --research` runs the principal stored-output checks, retaining nonzero status for failed published-value comparisons. The current Table S33 reference uses 0.9656 for the VIKOR Y-free evenness cell, and all 66 displayed cells are compared at the original tolerances. See [technical notes](technical_notes.md).
 
-On Windows, clone into a short directory and enable `git config core.longpaths true` in that checkout. Archived reference trees preserve long names to keep existing scripts compatible.
+The optional atomistic environment and exact ensemble/energy definitions are documented in [structure-resolved calculations](atomistic_calculations.md).
 
-Two dropout ensembles are deposited. The matched-pair analysis uses the complete HEC9/HEC10 order pools (220 + 66 candidates), with seeds 42, 123, 2024, 2025 and 2026. The extended HEC5?HEC11/shortlist analysis uses all 3,301 candidates and seeds 11, 23, 42, 71 and 101. They are distinct stochastic samples. Their counts need not coincide. `python scripts/verify_dropout_ensembles.py` independently verifies all 20,000 archived matched-query indices from the first ensemble; shortlist checks use the second. Neither ensemble is overwritten to match the other.
+Training and new atomistic calculations are optional and are not part of lightweight reproduction. The original training seeds, splits, checkpoint-selection logic, graph paths and model hyperparameters are retained. Use `python training/train_gnn.py --help`, `python training/finetune_gnn.py --help` and `python training/fit_basin.py --help` for their original options. New checkpoints and fits must be written separately and must not replace the deployed artifacts.
 
-The current strict full-validation entry point finishes with the Table S33 consistency check and returns nonzero for the documented VIKOR cell. This is not waived by the independent computational checks. See known_issues.md before claiming publication readiness.
+Extended commands reconstruct necessary intermediates from the release inputs using the original algorithms and fixed seeds. The dependency-listed benchmark model freezes are included in models/benchmark_reference/. First execution of candidate-pool and multi-criteria verification can take several minutes; subsequent checks reuse their working outputs. Missing-data failures remain nonzero and are not successful scientific reproductions.
