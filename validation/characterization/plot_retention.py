@@ -28,5 +28,5 @@ def main():
  if a.all_components:
   scripts=['Supplementary_Data_1/analyses/filter_ablation/plot_filter_ablation.py','Supplementary_Data_1/reproduce_source_figures.py','validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/plot_phase.py','validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/plot_transfer_assembled.py','validation/NPJ_COMPUTATIONAL_VALIDATION/02_candidate_pool_sensitivity/plot_pool_figures.py','validation/NPJ_COMPUTATIONAL_VALIDATION/06_uncertainty_propagation/plot_uncertainty.py','validation/NPJ_BUDGET_DEPENDENT_VALIDATION/plot_budget_figures.py','validation/NPJ_PROCESSING_SENSITIVITY/04_within_chemistry_contrasts/plot_processing.py']
   for s in scripts:print(s,flush=True);subprocess.run([sys.executable,str(R/s)],cwd=R,check=True)
- print('Regenerated numeric source panels. See docs/manuscript_reproduction_map.csv for assembly status.')
+ print('Regenerated numerical source panels. See the package docs/reproducibility.md for assembly scope.')
 if __name__=='__main__':main()
