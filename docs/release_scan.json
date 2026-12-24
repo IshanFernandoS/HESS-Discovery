@@ -1,7 +1,0 @@
-{
-  "python_scripts_parsed": 200,
-  "imported_modules_AST_identical_to_preserved_sources": 145,
-  "imported_modules_AST_changed": [],
-  "release_scan_issues": [],
-  "algorithms_models_measurements_and_scores_changed": false
-}

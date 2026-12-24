@@ -1,0 +1,64 @@
+"""Run distinct scientific reproductions against the unchanged archived inputs."""
+from pathlib import Path
+import argparse
+import json
+import os
+import shutil
+import subprocess
+import sys
+from .resources import data_root
+
+SOURCE = Path(__file__).resolve().parents[2]
+
+def copy_input(source, target):
+    source, target = Path(source), Path(target)
+    if not target.exists() or (source.stat().st_size, source.stat().st_mtime_ns) != (target.stat().st_size, target.stat().st_mtime_ns):
+        shutil.copy2(source, target)
+    return str(target)
+
+def prepare(root=None):
+    """Overlay canonical scientific code on a separate resource working copy.
+
+    Archive-internal paths are preserved for compatibility; installed inputs are
+    never overwritten. Identical old code paths share one maintained source file.
+    """
+    root = data_root(root)
+    work = root / "work"
+    work.mkdir(parents=True, exist_ok=True)
+    settings = json.loads((SOURCE / "configs/reproduction.json").read_text())
+    for name in ["Supplementary_Data_1", "Supplementary_Data_2", "Supplementary_Data_3", "validation"]:
+        source = root / name
+        if source.is_dir():
+            shutil.copytree(source, work / name, dirs_exist_ok=True, copy_function=copy_input)
+    for old, new in {**settings["scientific_code_aliases"], **settings["resource_aliases"]}.items():
+        target = work / old
+        target.parent.mkdir(parents=True, exist_ok=True)
+        temporary = target.with_name(target.name + f".stage-{os.getpid()}")
+        shutil.copy2(SOURCE / new, temporary)
+        os.replace(temporary, target)
+    return work, settings
+
+def run(analysis, root=None):
+    work, settings = prepare(root)
+    if analysis not in settings["analyses"]:
+        raise ValueError("Unknown analysis: " + analysis)
+    env = dict(os.environ, HESS_DATA_ROOT=str(data_root(root)), HEC_DATA1_SCREENING=str(work / "Supplementary_Data_1/screening"), NPJ_DATA1_SCREENING=str(work / "Supplementary_Data_1/screening"), HEC_DATA1_ROOT=str(work / "Supplementary_Data_1"), OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", MKL_NUM_THREADS="1", PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
+    (work / "docs").mkdir(exist_ok=True)
+    # The observation driver expects empty result directories, not replacement inputs.
+    if analysis == "observation":
+        for folder in ["00_audit", "02_baseline_reproduction", "03_primary_nine_compositions", "04_y_free_sensitivity", "05_new_experimental_series", "06_paired_comparisons", "07_rank_stability", "08_correlation_sensitivity", "09_source_sensitivity", "10_figures", "11_tables", "12_overleaf", "14_reports", "15_tests"]:
+            (work / "validation/NPJ_PAIRED_LOCO_VALIDATION" / folder).mkdir(parents=True, exist_ok=True)
+    for command in settings["analyses"][analysis]:
+        subprocess.run([sys.executable, str(work / command)], cwd=work, env=env, check=True)
+    return work
+
+def main():
+    settings = json.loads((SOURCE / "configs/reproduction.json").read_text())
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("analysis", choices=list(settings["analyses"]))
+    p.add_argument("--data-root", type=Path)
+    a = p.parse_args()
+    print("Outputs:", run(a.analysis, a.data_root))
+
+if __name__ == "__main__":
+    main()
