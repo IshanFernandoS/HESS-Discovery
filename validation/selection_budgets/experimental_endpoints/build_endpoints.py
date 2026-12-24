@@ -9,9 +9,9 @@ METHODS=['Joint index','Raw EFA','EFA percentile','EFA threshold frequency','EFA
 def metals(c):return sorted(re.findall('[A-Z][a-z]?',c.split(')')[0]))
 def main():
  D.mkdir(exist_ok=True)
- paths={'records':SOURCE/'Supplementary_Data_1/screening/retention_records.csv','vectors':SOURCE/'Supplementary_Data_1/data/figure3/Figure3B_plotted_cation_profiles.csv','TableS12':SOURCE/'Supplementary_Data_3/data/matrix_compositions_Table_S12.csv','methods':R/'00_data_audit/frozen_method_score_source.csv'}
+ paths={'records':SOURCE/'Supplementary_Data_1/screening/retention_records.csv','vectors':SOURCE/'Supplementary_Data_1/data/figure3/Figure3B_plotted_cation_profiles.csv','matrix_eds':SOURCE/'Supplementary_Data_3/data/matrix_compositions.csv','methods':R/'00_data_audit/frozen_method_score_source.csv'}
  hashes={n:dict(path=str(p.relative_to(R.parent)),sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for n,p in paths.items()}
- rec=pd.read_csv(paths['records'],float_precision='round_trip');vec=pd.read_csv(paths['vectors'],float_precision='round_trip');s12=pd.read_csv(paths['TableS12'],float_precision='round_trip')
+ rec=pd.read_csv(paths['records'],float_precision='round_trip');vec=pd.read_csv(paths['vectors'],float_precision='round_trip');matrix_eds=pd.read_csv(paths['matrix_eds'],float_precision='round_trip')
  scores=pd.read_csv(paths['methods'],float_precision='round_trip');assert len(scores)==3301
  (R/'01_screening_methods').mkdir(exist_ok=True)
  scores[['Composition','n_metals',*METHODS]].to_csv(R/'01_screening_methods/candidate_scores.csv',index=False,float_format='%.17g')
@@ -34,7 +34,7 @@ def main():
    dd.update(reported_vector_sum_percent=float(x.sum()),reported_cation_percentages_json=json.dumps(dict(zip(g.element,x)),sort_keys=True),normalized_cation_fractions_json=json.dumps(dict(zip(g.element,v)),sort_keys=True),cation_ratios_reported_basis_json=json.dumps(dict(zip(g.element,unclosed)),sort_keys=True),cation_ratios_closed_json=json.dumps(dict(zip(g.element,rr)),sort_keys=True),vector_sampling_scope='; '.join(g.source_location.unique()),vector_source_doi='; '.join(g.source_doi.unique()),vector_r_min_reported_basis=float(unclosed.min()),vector_r_min_closed=float(rr.min()),r_min_closed=float(rr.min()) if row.same_scope_complete_vector_available else np.nan,r_min_reconstructed_reported_basis=float(unclosed.min()) if row.same_scope_complete_vector_available else np.nan,N_eff_reconstructed=E*n,N_eff_over_n_reconstructed=E,mean_absolute_deviation=float(abs(v-nom).mean()),rms_deviation=float(np.sqrt(np.mean((v-nom)**2))),TV_distance=float(.5*abs(v-nom).sum()),second_lowest_retention=float(np.sort(rr)[1]),mean_two_lowest_retention=float(np.sort(rr)[:2].mean()),JS_divergence_nats=float(js))
    for cut in [.1,.2,.5,.8,1.0]:dd[f'fraction_cations_above_{cut:.1f}_nominal']=float(np.mean(rr>=cut))
    if row.this_work:
-    sd=s12[s12.sample_label.eq(row.sample)&s12.nominally_present].set_index('element')
+    sd=matrix_eds[matrix_eds.sample_label.eq(row.sample)&matrix_eds.nominally_present].set_index('element')
     np.testing.assert_allclose(sd.loc[g.element,'mean_metal_cation_at_percent'],x,rtol=0,atol=0)
     dd['cation_regional_SD_percent_json']=json.dumps(sd.sd_metal_cation_at_percent.to_dict(),sort_keys=True)
     dd['cation_uncertainty_interpretation']='between-matrix-region SD; covariance and independent synthesis replicates unavailable'

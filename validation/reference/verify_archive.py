@@ -45,23 +45,10 @@ def verify_files(folder):
 
 
 def stage_zip(path, stage):
+    from hess_discovery.data import install_supplementary
     folder = path.stem
-    with zipfile.ZipFile(path) as z:
-        members = [item.filename for item in z.infolist() if not item.is_dir()]
-        roots = [prefix for prefix in (folder + "/", f"{folder}/{folder}/")
-                 if prefix + "SHA256SUMS.txt" in members]
-        if len(roots) != 1 or len(set(members)) != len(members):
-            raise ValueError(f"Unexpected archive layout: {path.name}")
-        prefix = roots[0]
-        manifest = z.read(prefix + "SHA256SUMS.txt")
-        records = entries(manifest)
-        if set(members) != {prefix + n for n in [*records, "SHA256SUMS.txt"]}:
-            raise ValueError(f"Manifest coverage mismatch: {path.name}")
-        for name in [*records, "SHA256SUMS.txt"]:
-            output = stage / folder / name
-            output.parent.mkdir(parents=True, exist_ok=True)
-            with z.open(prefix + name) as source, output.open("wb") as target:
-                shutil.copyfileobj(source, target)
+    number = int(folder.rsplit('_',1)[1])
+    install_supplementary(path.parent, stage, (number,))
     verify_files(stage / folder)
 
 

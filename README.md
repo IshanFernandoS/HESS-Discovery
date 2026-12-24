@@ -1,17 +1,30 @@
 # HESS-Discovery
 
-HESS-Discovery screens and prioritizes equimolar higher-order high-entropy carbides using physics-informed descriptors, graph neural network predictions of entropy-forming ability (EFA), and threshold-integrated joint selection.
+Scientific software accompanying *Computational screening and experimental characterization of higher-order high-entropy carbides*.
 
-## Installation and quick start
+HESS-Discovery prioritizes equimolar carbides using eight descriptor inputs, a Gaussian-mixture basin-support model and a graph-local neural network for entropy-forming ability (EFA). Screening applies EFA ranking conditional on the descriptor-supported set within each cation order.
 
-Use Python 3.10 or later in a virtual environment:
+## Installation
+
+Use Python 3.10 or later in an activated virtual environment:
 
 ```sh
 python -m pip install -e ".[models,validation]"
+```
+
+The `models` extra enables pretrained inference; `validation` adds numerical and plotting dependencies. Training and new atomistic calculations use separate workflows.
+
+## Supplementary data
+
+Obtain `Supplementary_Data_1.zip`, `Supplementary_Data_2.zip` and `Supplementary_Data_3.zip` accompanying the research. Place them together and run:
+
+```sh
 python -m hess_discovery.data --supplementary /path/to/archives
 ```
 
-The data command installs the three original supplementary archives into a separate cache and verifies their internal checksums. Set `HESS_DATA_ROOT` or pass `data_root=` to use another location.
+The installer verifies each internal SHA-256 manifest and installs 104, 20 and 21 payload files respectively. Root-level manifests and single- and double-directory layouts are supported. Existing conflicting files are preserved. Set `HESS_DATA_ROOT` to choose a resource directory instead of `~/.cache/hess-discovery`.
+
+## Screening example
 
 ```python
 from hess_discovery import HESSDiscovery
@@ -25,33 +38,35 @@ results = model.screen(candidates)
 results.to_csv("screening_results.csv", index=False)
 ```
 
-This performs actual checkpoint inference and ranks against the original full reference universe. Use `pool="custom"` to rank only the supplied competitors, or `predictions="frozen"` for explicitly declared reproduction of the deposited EFA predictions. Neither option refits a model.
+This runs the deployed checkpoint and ranks against the full reference universe. Use `pool="custom"` to rank among the supplied competitors or `predictions="frozen"` to verify deposited predictions. The supported domain comprises 3,301 equimolar HEC5–HEC11 compositions from 12 metals.
 
-## Computational workflow
+## Joint-selection index
 
-Eight descriptor inputs define the fitted Gaussian-mixture basin-support mapping. A graph-local GNN predicts EFA. Within each cation order, candidates first pass a basin-support cut and then an EFA cut conditional on those survivors. Inclusion is integrated across the original 40 ? 40 grid of retained fractions from 0.05 to 0.50:
+The selected fraction, $f$, is integrated over the established 40 × 40 threshold grid:
 
-$$I = \frac{f-0.075625}{1-0.075625}.$$
+$$
+I = \frac{f-0.075625}{1-0.075625}.
+$$
 
-Scores are rounded to eight decimals before descending midpoint ranking, with average ranks for ties and inclusive cut boundaries. The index depends on competitor membership; it is a screening priority, not an experimental retention estimate. [Methodology](docs/methodology.md) describes the model, descriptors, calibration and numerical conventions.
+Scores are rounded to eight decimals before descending midpoint ranking; ties receive average ranks and cut boundaries are inclusive. The index is a candidate-pool-dependent screening priority. See [methodology](docs/methodology.md) for descriptors, calibration and numerical conventions.
 
-## Supported compositions
-
-The supported domain contains all 3,301 equimolar HEC5?HEC11 compositions drawn from Cr, Hf, Mo, Nb, Re, Sc, Ta, Ti, V, W, Y and Zr. Unsupported elements, cation orders and explicitly nonconforming carbon stoichiometries raise errors. The deposited descriptor inputs are retained, including MSI values whose reconstruction from the available lookup remains unresolved; [technical notes](docs/technical_notes.md) describe the evidence.
-
-## Data, examples and verification
-
-- [Data and pretrained models](docs/data_and_models.md): required files, archive installation, permissions and resource locations.
-- [Executable examples](examples/screen_candidates.py): individual EFA predictions, reference screening and custom-pool ranking using real compositions.
-- [Scientific reproduction](docs/reproducibility.md): reference results, model benchmarks, uncertainty, selection budgets, processing comparisons and observation sensitivity.
+## Verification
 
 ```sh
 python -m unittest discover -s tests -v
+python -m hess_discovery.verify
 python -m hess_discovery.verify --inference
+python -m hess_discovery.reproduce reference
+python -m hess_discovery.reproduce atomistic
 ```
 
-Model weights and large data remain outside Git. The validation implementations retain distinct scientific analyses while identical source snapshots share one maintained implementation. Training commands are provided separately and are not needed to use the pretrained models.
+These distinguish deposited-input verification from checkpoint inference. Lightweight CI uses synthetic software fixtures and does not establish archive-backed scientific reproduction. Independent reconstruction currently reproduces seven descriptors; MSI raw-source provenance remains unresolved.
+
+- [Data and models](docs/data_and_models.md): installation and resource locations.
+- [Scientific reproduction](docs/reproducibility.md): commands, input scope and conventions.
+- [Technical scope](docs/technical_notes.md): source limitations and extended verification requirements.
+- [Examples](examples/screen_candidates.py): pretrained and custom-pool screening.
 
 ## Citation and licence
 
-See [CITATION.cff](CITATION.cff) for the software citation. Author-written code is distributed under the [MIT licence](LICENSE). Data, microscopy, pretrained artifacts and third-party resources retain their applicable terms; the software licence does not relicense those materials.
+See [CITATION.cff](CITATION.cff). Author-written code uses the [MIT licence](LICENSE). Experimental data, trained artifacts and third-party resources retain their applicable terms. No article DOI or publication status is implied.

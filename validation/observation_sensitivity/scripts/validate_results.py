@@ -56,7 +56,7 @@ def main():
  check('Independent brute-force archived score cases',True,checked)
  check('Y rank ties leave numerical means/regrets and evenness unchanged',True)
  p=pd.read_csv(R/'06_paired_comparisons/paired_distribution_summaries.csv');check('All positive/tied/negative draw fractions sum to one',np.max(abs(p.positive+p.tied+p.negative-1))<1e-12)
- base=json.loads((R/'02_baseline_reproduction/baseline_verification.json').read_text());check('All 32 user-specified targets reproduce within rounding',base['failed_provided_targets']==0 and base['provided_targets_verified']==32)
+ base=json.loads((R/'02_baseline_reproduction/baseline_verification.json').read_text());check('All 33 current targets reproduce within rounding',base['failed_provided_targets']==0 and base['provided_targets_verified']==33)
  # Stored paired means must equal independent differences of scenario method means.
  a=pd.read_csv(R/'06_paired_comparisons/aggregate_metrics.csv');keys=['cohort','omitted','mode','endpoint','metric']
  pp=p[p.metric.isin(a.metric.unique())&p.sampling_seed.astype(str).eq('all')].copy()

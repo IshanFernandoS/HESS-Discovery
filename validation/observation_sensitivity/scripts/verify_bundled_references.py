@@ -1,4 +1,4 @@
-"""Check immutable copied scientific references and original expected means."""
+"""Check deposited input identities and independently reconstructed expectations."""
 from pathlib import Path
 import hashlib
 import numpy as np,pandas as pd
@@ -15,6 +15,6 @@ def main():
    for d in defs[defs.source.eq('mcdm')].itertuples():
     actual=z['metrics'][:,names.index(d.method),:,e,2];err=float(abs(actual-prior['expected'][:,methods.index(d.original_label),:actual.shape[1]]).max());assert err<3e-12;rows.append(dict(cohort=co,endpoint=ep,method=d.method,maximum_absolute_error=err))
  pd.DataFrame(rows).to_csv(R/'15_tests/bundled_reference_reproduction.csv',index=False)
- print('Verified',len(manifest),'immutable reference files and',len(rows),'original draw-level outcome arrays.')
+ print('Verified',len(manifest),'deposited input files and',len(rows),'independently reconstructed draw-level outcome comparisons.')
 
 if __name__=='__main__':main()

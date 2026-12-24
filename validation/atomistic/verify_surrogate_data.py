@@ -71,10 +71,19 @@ def main():
             assert '..' not in Path(member.name).parts and not Path(member.name).is_absolute()
             seen.add(member.name)
     assert len(seen)==39502
+    referenced=set()
     for manifest in [BASE/'data/structure_manifest.csv',
                      h/'data/hec6_representative_structure_manifest.csv',
                      FV/'data/hec6_new_pocc_configuration_manifest.csv']:
-        assert set(pd.read_csv(manifest).structure_path)<=seen
+        paths=set(pd.read_csv(manifest).structure_path)
+        assert paths<=seen
+        referenced.update(paths)
+    assert referenced==seen, 'Every stored structure must correspond to an energy/configuration record'
+    mace=pd.read_csv(FV/'data/mace_hec6_new_pocc.csv')
+    chgnet=pd.read_csv(FV/'data/chgnet_hec6_new_pocc.csv')
+    keys=['composition','structure_path']
+    assert not mace.duplicated(keys).any() and not chgnet.duplicated(keys).any()
+    assert set(map(tuple,mace[keys].to_numpy()))==set(map(tuple,chgnet[keys].to_numpy()))
     script=BASE/'scripts/plot_external_rank_validation.py'
     spec=importlib.util.spec_from_file_location('external_rank_validation',script)
     module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)

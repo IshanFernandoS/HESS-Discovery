@@ -47,8 +47,10 @@ Pass `--data-root` when using a nondefault resource location. Outputs are writte
 
 `reproduce figures` regenerates the retention source panels; `reproduce figures --all-components` runs all originally supported numerical figure components. Final artwork may include manual assembly. `reproduce timing` measures current hardware using the original stage definitions. These commands do not invent missing raw spectra, scan records, fitting resources or original wall-clock timings.
 
-`python -m hess_discovery.verify --research` runs the principal stored-output checks, retaining nonzero status for failed published-value comparisons. In particular, the existing VIKOR cell remains a known failure; it is not waived by this restructuring. See [technical notes](technical_notes.md).
+`python -m hess_discovery.verify --research` runs the principal stored-output checks, retaining nonzero status for failed published-value comparisons. The current Table S33 reference uses 0.9656 for the VIKOR Y-free evenness cell, and all 66 displayed cells are compared at the original tolerances. See [technical notes](technical_notes.md).
 
 The optional atomistic environment and exact ensemble/energy definitions are documented in [structure-resolved calculations](atomistic_calculations.md).
 
 Training and new atomistic calculations are optional and are not part of lightweight reproduction. The original training seeds, splits, checkpoint-selection logic, graph paths and model hyperparameters are retained. Use `python training/train_gnn.py --help`, `python training/finetune_gnn.py --help` and `python training/fit_basin.py --help` for their original options. New checkpoints and fits must be written separately and must not replace the deployed artifacts.
+
+Extended commands reconstruct necessary intermediates from the release inputs using the original algorithms and fixed seeds. The dependency-listed benchmark model freezes are included in models/benchmark_reference/. First execution of candidate-pool and multi-criteria verification can take several minutes; subsequent checks reuse their working outputs. Missing-data failures remain nonzero and are not successful scientific reproductions.

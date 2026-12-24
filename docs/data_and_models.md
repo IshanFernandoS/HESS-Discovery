@@ -1,39 +1,35 @@
 # Data and pretrained models
 
-Resources are stored outside the source tree, by default in `~/.cache/hess-discovery`. Set `HESS_DATA_ROOT` or use an explicit `data_root` argument to choose another location. The package does not search a developer's workstation for hidden inputs.
+The research data are supplied as three separate archives:
 
-| Use | Required resources |
-| --- | --- |
-| Enumeration and finite-grid unit tests | Package only |
-| Pretrained EFA inference, B, reference/custom screening | Supplementary Data 1 |
-| Foundation-potential energy verification | Supplementary Data 2 and the documented reference inputs |
-| Experimental characterization plots | Supplementary Data 3, with supporting screening inputs where required |
-| Extended phase, transfer, budget and uncertainty benchmarks | Original supplementary data plus `HESS_validation_data_npj_20261222.zip` |
-| Paired observation-omission analysis | Original data plus `NPJ_PAIRED_LOCO_FULL_REPRODUCIBILITY.zip` |
+| Archive | Contents | Payload files |
+| --- | --- | ---: |
+| `Supplementary_Data_1.zip` | Descriptors, fitted geometry, weights, screening, endpoints and sensitivity inputs | 104 |
+| `Supplementary_Data_2.zip` | MACE-MP/CHGNet configurations, energies and settings | 20 |
+| `Supplementary_Data_3.zip` | Matrix EDS, figure inputs, six XRD patterns and SPS curves | 21 |
 
-The existing additional archive names are retained as input identifiers; the public source folders use scientific analysis names. No publication status, repository DOI or public deposit URL is implied by those names. Release assets remain subject to the authors' distribution approval.
-
-## Install unchanged archives
+Each also contains `SHA256SUMS.txt`. No archive-level checksum is hardcoded. Install without extracting or repacking:
 
 ```sh
-python -m hess_discovery.data --supplementary /path/to/archives --datasets 1
+python -m hess_discovery.data --supplementary /path/to/archives
 ```
 
-Use `--datasets 1 2 3` for all three original ZIPs. Each supplementary archive's own SHA256SUMS manifest is verified; no obsolete archive-level checksum is hardcoded. The original single- and double-directory archive roots are supported. Differing existing files are preserved and reported as conflicts.
+Use `--datasets 1` for pretrained screening alone. `--root /path/to/resources` selects the installation directory; analysis commands use `--data-root`, or the shared `HESS_DATA_ROOT` variable. Root-level, single-directory and legacy double-directory manifests have identical verification requirements. Checksums, coverage, duplicate names, path safety and conflicts are checked before installation.
 
-```sh
-python -m hess_discovery.data --validation /path/to/HESS_validation_data_npj_20261222.zip
-python -m hess_discovery.data --observation /path/to/NPJ_PAIRED_LOCO_FULL_REPRODUCIBILITY.zip
-```
+Resources default to `~/.cache/hess-discovery`. The package does not search workstation directories. Extended reproduction stages all three datasets into a separate `work/` tree; installed payloads are never rewritten.
 
-Use `--root /path/to/resources` with any command to select another location. An already installed data directory can be imported using `--from-directory`; only known checksum-listed scientific inputs are copied. Original archives, datasets, checkpoints and manifests are not edited. The optional observation installer reads only its required frozen inputs and independently archived numerical references, not its full report/output tree.
+## Derived compatibility inputs
 
-## Resource integrity and rights
+`configs/archive_resource_map.json` maps released inputs to the relative paths used by the maintained scientific implementations. Structure manifests are reconstructed from exact energy-table paths and configuration identifiers. Released complete-vector records and saved 5,000-pass priorities supply tied-shortlist and paired omission inputs. No dropout ensemble is resampled. Independent exact-subset calculations provide a separate check of paired outcome expectations.
 
-The deployed checkpoint SHA-256 is `1bfa6021665cd666bdfa4ab6449643f1d4e7ef7acfc9992bd7317a520fbc6473`. `configs/scientific_artifact_hashes.json` records the original scientific artifact identities. Data 1 includes the fitted geometry/scaler, element features, descriptor references, model-development inputs and frozen reference priorities. Data 2 supplies structure-resolved ensembles, energy outputs and settings; Data 3 supplies experimental characterization inputs.
+`configs/observation_methods.csv` preserves method roles and labels. Two compact processing-reference JSON files contain ten source-specific composition vectors and necessary scope metadata absent from the three archives. Source DOIs and locators are retained; matrix-region and specimen-level measurements remain separate.
 
-Raw model/data inputs remain separate from `work/`, where reproduction commands stage their working files and outputs. The maintained code is materialized into the archive-internal layout there so existing relative imports and scientific assertions remain usable without publishing duplicate source snapshots. Installed resources are not overwritten by analysis.
+The additional frozen GNN benchmark references are supplied in models/benchmark_reference/ and verified against configs/benchmark_resources.json. Preference, candidate-pool and uncertainty intermediates are reconstructed with the original fixed seeds and algorithms. No extra validation archive is required. See [technical scope](technical_notes.md) and [reproduction](reproducibility.md).
 
-MIT applies to author-written software, not automatically to measurements, microscopy, trained weights or external models. AFLOW, VASP resources and licensed pseudopotentials must be obtained under their own terms where a calculation requires them. No new public release assets or external repository deposits are created by installation.
+## Integrity and rights
 
-Optional new MACE-MP/CHGNet calculations retain their original [calculation dependencies](../validation/atomistic/requirements-calculation.txt) and [structure/energy conventions](atomistic_calculations.md). Use a separate calculation environment; do not substitute or overwrite the deposited energies.
+`configs/scientific_artifact_hashes.json` records artifact identities. The deployed checkpoint SHA-256 is `1bfa6021665cd666bdfa4ab6449643f1d4e7ef7acfc9992bd7317a520fbc6473`.
+
+MIT covers author-written code. Measurements, microscopy, trained artifacts and third-party resources retain their terms. VASP and PAW-PBE potentials require separate licences. Representative DFT templates do not establish historical execution parameters or potential variants.
+
+Optional new surrogate calculations use the separate [calculation environment](../validation/atomistic/requirements-calculation.txt) and [ensemble conventions](atomistic_calculations.md). They are unnecessary for verifying stored energies.

@@ -1,0 +1,16 @@
+{
+  "seed": 191,
+  "arm": "B",
+  "n_train": 488,
+  "best_val_mae": 12.552053624933416,
+  "epoch": 285,
+  "lr": 0.001,
+  "sha256": {
+    "forest.joblib": "403eb66c976f034d53cec547dffdc5d0e6ea70a66649f22e3a263ba2b1457203",
+    "gnn.pt": "d782d52b1c6625c639d6ecd6d6d48bc6e20cdd5bcee746aa266a25c41459c8f1",
+    "hec5_holdout.csv": "3b64128774a5e547ad249db2a7d5e55227923c2ade8d432533e1b753f45a0c1e",
+    "predictions_3301.csv": "a6cfdaa4d7af7444d98f3e3775e5d1689a467116b7acb9cc83d4e25546daf38a",
+    "ridge.joblib": "e26e1cc1000b9c57abd01feda08127e1adff06a23781b7a037a94a1573907aa5",
+    "selection_history.csv": "be6d5d2ab087e4f7fbb9d304fc6b20a2b8cf007a0f6f0d4ac39dfcad26c6e456"
+  }
+}

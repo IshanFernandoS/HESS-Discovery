@@ -6,7 +6,7 @@ from sklearn.metrics import roc_auc_score,average_precision_score
 from run_phase import HERE,ROOT,PROJECT,DATA,metric,read
 P=HERE/'inputs'
 if not DATA.exists():DATA=P/'data1'
-files=['analyses/descriptor_support/inputs/descriptor_inputs.csv','analyses/descriptor_support/inputs/descriptor_schema.json','analyses/descriptor_support/inputs/gmm_responsibilities.npz','screening/frozen_scores_3301.csv','screening/candidate_pool_scores.csv','screening/retention_records.csv','screening/classical_chemistry_features.csv','release_artifacts/basin_geometry.joblib','release_artifacts/hec5_split.csv','release_artifacts/hec6_validation_targets.csv']
+files=['analyses/descriptor_support/inputs/descriptor_inputs.csv','analyses/descriptor_support/inputs/descriptor_schema.json','screening/frozen_scores_3301.csv','screening/candidate_pool_scores.csv','screening/retention_records.csv','release_artifacts/basin_geometry.joblib','release_artifacts/hec5_split.csv','release_artifacts/hec6_validation_targets.csv']
 provenance=[]
 for name in files:
  dst=P/'data1'/name;dst.parent.mkdir(parents=True,exist_ok=True)

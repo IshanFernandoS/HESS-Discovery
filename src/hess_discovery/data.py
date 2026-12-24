@@ -3,6 +3,7 @@ from pathlib import Path, PurePosixPath
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import zipfile
 from .resources import data_root
@@ -16,7 +17,7 @@ def digest(path):
 
 def safe_path(name):
     p = PurePosixPath(name)
-    if p.is_absolute() or ".." in p.parts or "\\" in name or ":" in name or name != p.as_posix():
+    if not name or name == "." or p.is_absolute() or ".." in p.parts or "\\" in name or ":" in name or name != p.as_posix():
         raise ValueError("Invalid resource path: " + name)
     return p
 
@@ -26,9 +27,13 @@ def manifest_entries(text):
         if not line.strip():
             continue
         h, name = line.split(None, 1)
+        if not re.fullmatch(r"[0-9a-fA-F]{64}", h):
+            raise ValueError("Invalid SHA-256 checksum.")
         name = name.lstrip("*")
         safe_path(name)
         rows.append({"path": name, "sha256": h})
+    if not rows:
+        raise ValueError("Empty checksum manifest.")
     if len({r["path"] for r in rows}) != len(rows):
         raise ValueError("Duplicate checksum entries.")
     return rows
@@ -46,12 +51,21 @@ def put(payload, destination, expected=None):
     destination.write_bytes(payload)
 
 def install_supplementary(archives, root=None, numbers=(1, 2, 3)):
-    """Accept the original one- or two-level archive roots and internal manifests."""
+    """Verify root-level, single-directory and double-directory ZIP layouts."""
     target = data_root(root)
     for number in numbers:
         folder = f"Supplementary_Data_{number}"
+        if not (target / folder).resolve().is_relative_to(target.resolve()):
+            raise ValueError("Supplementary directory escapes data root.")
         with zipfile.ZipFile(Path(archives) / (folder + ".zip")) as z:
-            roots = [p for p in (folder + "/", folder + "/" + folder + "/") if p + "SHA256SUMS.txt" in z.namelist()]
+            names = z.namelist()
+            if len(names) != len(set(names)):
+                raise ValueError("Duplicate archive members.")
+            for item in z.infolist():
+                safe_path(item.filename.rstrip("/") if item.is_dir() else item.filename)
+                if (item.external_attr >> 16) & 0o170000 == 0o120000:
+                    raise ValueError("Symbolic links are not supported.")
+            roots = [p for p in ("", folder + "/", folder + "/" + folder + "/") if p + "SHA256SUMS.txt" in names]
             if len(roots) != 1:
                 raise ValueError("Unexpected supplementary archive structure.")
             prefix = roots[0]
@@ -61,6 +75,22 @@ def install_supplementary(archives, root=None, numbers=(1, 2, 3)):
             expected = {prefix + row["path"] for row in rows} | {prefix + "SHA256SUMS.txt"}
             if len(set(members)) != len(members) or set(members) != expected:
                 raise ValueError("Supplementary manifest coverage mismatch.")
+            # Preflight every checksum and conflict before writing this archive.
+            for row in rows:
+                payload = z.read(prefix + row["path"])
+                if hashlib.sha256(payload).hexdigest() != row["sha256"]:
+                    raise ValueError("Resource checksum mismatch: " + row["path"])
+                destination = target / folder / row["path"]
+                base = (target / folder).resolve()
+                if not destination.resolve().is_relative_to(base):
+                    raise ValueError("Extraction path escapes data root.")
+                if destination.exists() and digest(destination) != row["sha256"]:
+                    raise ValueError("Existing resource differs and was preserved: " + str(destination))
+            manifest = target / folder / "SHA256SUMS.txt"
+            if not manifest.resolve().is_relative_to((target / folder).resolve()):
+                raise ValueError("Checksum manifest escapes data root.")
+            if manifest.exists() and digest(manifest) != hashlib.sha256(text).hexdigest():
+                raise ValueError("Existing checksum manifest differs and was preserved.")
             for row in rows:
                 put(z.read(prefix + row["path"]), target / folder / row["path"], row["sha256"])
             put(text, target / folder / "SHA256SUMS.txt")

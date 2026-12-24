@@ -1,0 +1,21 @@
+method,role,source,original_label,selection_ties,favourable_direction
+Raw predicted EFA,primary,mcdm,Raw EFA,Exact equality of the archived numerical priorities; no new rounding,larger
+Within-order EFA percentile,primary,mcdm,EFA percentile,Exact equality of the archived numerical priorities; no new rounding,larger
+Arithmetic mean,primary,mcdm,WSM,Exact equality of the archived numerical priorities; no new rounding,larger
+Geometric mean,primary,baseline,Geometric mean,Exact equality of the archived numerical priorities; no new rounding,larger
+Fixed-ideal TOPSIS,primary,mcdm,TOPSIS fixed,Exact equality of the archived numerical priorities; no new rounding,larger
+Vector-normalized TOPSIS,primary,mcdm,TOPSIS vector,Exact equality of the archived numerical priorities; no new rounding,larger
+VIKOR,primary,mcdm,VIKOR,Exact equality of the archived numerical priorities; no new rounding,larger
+Chebyshev,primary,mcdm,Chebyshev,Exact equality of the archived numerical priorities; no new rounding,larger
+Pareto percentile,primary,mcdm,Pareto percentile,Exact equality of the archived numerical priorities; no new rounding,larger
+Pareto depth,primary,mcdm,Pareto depth,Exact equality of the archived numerical priorities; no new rounding,larger
+Reversed sequential,primary,mcdm,Reversed sequence,Exact equality of the archived numerical priorities; no new rounding,larger
+Independent intersection,primary,mcdm,Simultaneous intersection,Exact equality of the archived numerical priorities; no new rounding,larger
+Joint-selection index,primary,mcdm,Joint index,Exact equality of the archived numerical priorities; no new rounding,larger
+Raw Filter-1 support,diagnostic,mcdm,Basin support,Exact equality of the archived numerical priorities; no new rounding,larger
+Within-order Filter-1 percentile,diagnostic,mcdm,Basin percentile,Exact equality of the archived numerical priorities; no new rounding,larger
+Filter-1 selection frequency,diagnostic,static,Filter1_threshold_frequency,Exact equality of the archived numerical priorities; no new rounding,larger
+EFA-only matched-budget frequency,diagnostic,mcdm,EFA matched-budget frequency,Exact equality of the archived numerical priorities; no new rounding,larger
+EFA-only own-threshold frequency,diagnostic,mcdm,EFA threshold frequency,Exact equality of the archived numerical priorities; no new rounding,larger
+Minimum percentile diagnostic,diagnostic,baseline,Minimum percentile,Exact equality of the archived numerical priorities; no new rounding,larger
+WPM implementation diagnostic,diagnostic,mcdm,WPM,Exact equality of the archived numerical priorities; no new rounding,larger

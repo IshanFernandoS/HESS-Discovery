@@ -1,5 +1,5 @@
 # Archived source-panel names are retained for input compatibility.
-# Current article identifiers are mapped in docs/manuscript_reproduction_map.csv.
+# Numerical source exports and assembly scope are described in docs/reproducibility.md.
 """Plot the deposited source data for Figs. 1-4 and S13 (individual panel exports).
 
 Usage: python reproduce_source_figures.py

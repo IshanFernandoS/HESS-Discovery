@@ -47,6 +47,24 @@ def verify(root=None, inference=False, output=None):
     control = pd.read_csv(first / "screening/frozen_scores_3301.csv", float_precision="round_trip")
     add("matched-budget EFA indices", control.EFA_matched_budget_index, actual.efa_matched_frequency, 2e-12)
     add("own-threshold EFA frequencies", control.EFA_threshold_frequency, actual.efa_threshold_frequency, 1e-12)
+    # Reaggregate the original benchmark records; do not time this machine.
+    timing = first / "analyses/computational_timing"
+    repeats = pd.read_csv(timing / "stage_repeats.csv", float_precision="round_trip")
+    stored = pd.read_csv(timing / "stage_summary.csv", float_precision="round_trip").set_index("component")
+    measured = repeats.groupby("component").seconds.agg(["median", "min", "max"]).loc[stored.index]
+    add("six archived benchmark medians and ranges", stored[["median", "min", "max"]], measured, 1e-12)
+    add("five original repeats per benchmark component", np.repeat(5, len(stored)), repeats.groupby("component").size().loc[stored.index], 0)
+    from sklearn.metrics import mean_absolute_error, r2_score
+    from scipy.stats import spearmanr
+    cv = pd.read_csv(first / "analyses/hec6_checkpoint_selection/hec6_nested_grouped_cv.csv", float_precision="round_trip")
+    prediction = cv[cv.row_type.eq("prediction")]
+    summary = cv[cv.row_type.eq("pooled_summary")].iloc[0]
+    add("HEC6 held-out-selection predictions", 22, prediction.held_out_composition.nunique(), 0)
+    add("HEC6 held-out-selection folds", 5, prediction.fold.nunique(), 0)
+    recomputed = [mean_absolute_error(prediction.reference_EFA, prediction.nested_predicted_EFA),
+                  r2_score(prediction.reference_EFA, prediction.nested_predicted_EFA),
+                  spearmanr(prediction.reference_EFA, prediction.nested_predicted_EFA).statistic]
+    add("pooled held-out-selection MAE/R2/rho", summary[["fold_mae", "fold_r2", "fold_spearman_rho"]].to_numpy(float), recomputed, 1e-12)
     if inference:
         values = model.predict_efa(candidates)
         add("deployed EFA inference", frozen.Predicted_EFA, values, 5e-4)

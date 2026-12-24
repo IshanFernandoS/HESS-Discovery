@@ -6,7 +6,7 @@ from scipy.stats import rankdata
 R=Path(__file__).resolve().parents[1]
 def main():
  D=R/'validation/NPJ_BUDGET_DEPENDENT_VALIDATION/08_uncertainty_and_robustness';m=pd.read_csv(R/'validation/NPJ_BUDGET_DEPENDENT_VALIDATION/02_experimental_endpoints/master_observations.csv').set_index('record_id')
- z=np.load(D/'dropout_measured_scores.npz');methods=z['methods'].tolist();records=z['record_ids'].tolist()
+ z=np.load(D/'complete_vector_measured_scores.npz');methods=z['methods'].tolist();records=z['record_ids'].tolist()
  f=m.loc[records];ids=np.where(f.same_scope_complete_vector_available.astype(bool))[0];y=f.iloc[ids].r_min.to_numpy();s=z['scores'][:,methods.index('Joint index'),:][:,ids]
  lo=rankdata(-np.round(s,12),axis=1,method='min')-1;hi=rankdata(-np.round(s,12),axis=1,method='max');inclusion=np.clip((3-lo)/(hi-lo),0,1)
  oracle=np.zeros(len(y));oracle[np.argsort(-y)[:3]]=1
@@ -22,7 +22,7 @@ def main():
  add('Shortlist Precision@3',72.62,100*precision,.005);add('Shortlist exact top-three recovery',28.32,100*np.mean(exact),.005)
  for cohort,n,reported in [('complete_vector_9',9,[.4966,.9673]),('Y_free_complete_6',6,[.5582,.9764])]:
   for endpoint,target in zip(['r_min','N_eff_over_n'],reported):
-   with np.load(D/('draw_expected_'+cohort+'_'+endpoint+'.npz')) as a:
+   with np.load(D/('complete_vector_expected_'+cohort+'_'+endpoint+'.npz')) as a:
     ix=a['methods'].tolist().index('Joint index');v=a['expected'][:,ix,:n-1].mean()
    add(cohort+' all nontrivial budgets '+endpoint,target,v,.00005)
  P=R/'validation/NPJ_COMPUTATIONAL_VALIDATION/02_candidate_pool_sensitivity';d=pd.read_csv(P/'exact_size_matched_rho_distribution.csv');j=json.loads((P/'exact_summary.json').read_text())

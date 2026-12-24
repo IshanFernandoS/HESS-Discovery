@@ -4,8 +4,8 @@ import pandas as pd,numpy as np
 R=Path(__file__).resolve().parents[1]
 def main():
  D=R/'validation/NPJ_BUDGET_DEPENDENT_VALIDATION/16_MCDM_benchmarks/06_uncertainty_propagation'
- budget=pd.read_csv(D/'mcdm_uncertainty_budget_performance.csv');budget=budget[budget.source.eq('EFA_only_equal_weights')]
- inclusion=pd.read_csv(D/'mcdm_selection_inclusion.csv');inclusion=inclusion[inclusion.source.eq('EFA_only_equal_weights')&inclusion.cohort.eq('complete_vector_9')&inclusion.endpoint.eq('r_min')&inclusion.k.eq(3)]
+ budget=pd.read_csv(D/'complete_vector_budget_performance.csv');budget=budget[budget.source.eq('EFA_only_equal_weights')]
+ inclusion=pd.read_csv(D/'complete_vector_selection_inclusion.csv');inclusion=inclusion[inclusion.source.eq('EFA_only_equal_weights')&inclusion.cohort.eq('complete_vector_9')&inclusion.endpoint.eq('r_min')&inclusion.k.eq(3)]
  master=pd.read_csv(R/'validation/NPJ_BUDGET_DEPENDENT_VALIDATION/02_experimental_endpoints/master_observations.csv');g=master[master.same_scope_complete_vector_available.astype(bool)];oracle=set(g.nlargest(3,'r_min').record_id)
  reference=pd.read_csv(R/'docs/table_S33_reported_values.csv');rows=[]
  for _,ref in reference.iterrows():

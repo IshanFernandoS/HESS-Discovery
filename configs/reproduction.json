@@ -204,7 +204,8 @@
     "validation/NPJ_PROCESSING_SENSITIVITY/04_within_chemistry_contrasts/plot_processing.py": "validation/processing_sensitivity/within_chemistry_contrasts/plot_processing.py",
     "validation/NPJ_PROCESSING_SENSITIVITY/04_within_chemistry_contrasts/run_contrasts.py": "validation/processing_sensitivity/within_chemistry_contrasts/run_contrasts.py",
     "verify_archive.py": "validation/reference/verify_archive.py",
-    "Supplementary_Data_1/graphs.py": "training/graphs.py"
+    "Supplementary_Data_1/graphs.py": "training/graphs.py",
+    "Supplementary_Data_3/publication_figures/plot_archive_characterization.py": "validation/characterization/plot_archive_characterization.py"
   },
   "resource_aliases": {
     "docs/table_S33_reported_values.csv": "configs/reference_multicriteria_values.csv",
@@ -268,7 +269,10 @@
       "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/evaluate_search.py"
     ],
     "figures": [
-      "scripts/reproduce_figures.py"
+      "scripts/reproduce_figures.py",
+      "Supplementary_Data_1/reproduce_source_figures.py",
+      "Supplementary_Data_3/plot_xrd.py",
+      "Supplementary_Data_3/publication_figures/plot_archive_characterization.py"
     ],
     "timing": [
       "scripts/benchmark_screening.py"
