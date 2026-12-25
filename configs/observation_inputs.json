@@ -1,0 +1,112 @@
+{
+  "scope": "Paired experimental observation omission; unchanged original 3301-candidate priorities and 5000 draws",
+  "archive_name": "NPJ_PAIRED_LOCO_FULL_REPRODUCIBILITY.zip",
+  "archive_prefix": "NPJ_PAIRED_LOCO_VALIDATION",
+  "files": [
+    {
+      "path": "01_input_inventory/frozen_measured_priorities.npz",
+      "sha256": "9be5b316f20905ce83ad83ea623393237ac4136030aedc93a13fe2055ada10f3",
+      "bytes": 2935127
+    },
+    {
+      "path": "01_input_inventory/original_nine_records.csv",
+      "sha256": "e1fa9669bc278b62124b8d97eeeb5a3935c76b27ba842f483348e6e0832b2c40",
+      "bytes": 23617
+    },
+    {
+      "path": "01_input_inventory/method_definitions.csv",
+      "sha256": "e8536f15ee57ff17b344209e45fb107d42d8b70b6534c9e607c905206846d6ec",
+      "bytes": 2654
+    },
+    {
+      "path": "01_input_inventory/frozen_candidate_universe.csv",
+      "sha256": "c07569338e14d933d53031634c5e5868059d6f49c7dca5c33a37f2d97d4fa5c9",
+      "bytes": 1090920
+    },
+    {
+      "path": "01_input_inventory/original_vector_provenance.csv",
+      "sha256": "3ff943dcbf847b928f2930d03186ceebc67bf2ccbac82dc033527b24e9b82a51",
+      "bytes": 26885
+    },
+    {
+      "path": "01_input_inventory/cohorts.json",
+      "sha256": "27609b16ccf54df23daa7162c5fcb63195cc02d23ca942de70833c1911e3a413",
+      "bytes": 544
+    },
+    {
+      "path": "01_input_inventory/source_inventory.csv",
+      "sha256": "e0c706c238ad3f50e37d1a0eeb33a4f81016e8be7d076cfd52dd0d25ebd54f03",
+      "bytes": 3248
+    },
+    {
+      "path": "01_input_inventory/prior_manuscript_table_S33_targets.csv",
+      "sha256": "7d50378f4186fe33fa168d2e0b717cc8bf5261f4bb776748d227daee34630e9b",
+      "bytes": 6758
+    },
+    {
+      "path": "01_input_inventory/original_method_and_benchmark_manifest.csv",
+      "sha256": "67dd9bf7347f60261a14d85ae25249cb2f8921c7f6d12db9f04e740cba3eedd6",
+      "bytes": 4280
+    },
+    {
+      "path": "00_audit/original_reference/budget_engine.py",
+      "sha256": "c4077bbfc53bd8c3f8dba27fe0e8cadfa9cda9809dc5a661698f28a492af6a47",
+      "bytes": 2468
+    },
+    {
+      "path": "00_audit/original_reference/08_uncertainty_and_robustness/uncertainty_budgets.py",
+      "sha256": "bd2669d646dcd981993a26b1c18770d0dd21be3f2004556805e4a1bdc649855c",
+      "bytes": 7972
+    },
+    {
+      "path": "00_audit/original_reference/16_MCDM_benchmarks/01_method_implementation/mcdm.py",
+      "sha256": "6954e8f6c58ab3df712c89a68c69d4933b0abe136a66457499b25be4f6b0e22d",
+      "bytes": 11836
+    },
+    {
+      "path": "00_audit/original_reference/16_MCDM_benchmarks/06_uncertainty_propagation/run_mcdm_uncertainty.py",
+      "sha256": "0aba24bebfc2cf0abc2647af54464484c84a929041ee776895869e67c757f6bc",
+      "bytes": 4931
+    },
+    {
+      "path": "00_audit/original_reference/16_MCDM_benchmarks/06_uncertainty_propagation/normalize_numerical_ties.py",
+      "sha256": "eefe9350be4ffd246135ef3e3821ef401103d09b712b2b34111fc34d66f31639",
+      "bytes": 2085
+    },
+    {
+      "path": "00_audit/original_reference/16_MCDM_benchmarks/06_uncertainty_propagation/analyse_mcdm_uncertainty.py",
+      "sha256": "500e5e2e6124b41a312783a0f65c54c0c2e601e51d1cc55f58b0cea590fc0e66",
+      "bytes": 8147
+    },
+    {
+      "path": "00_audit/original_reference/16_MCDM_benchmarks/06_uncertainty_propagation/expected_EFA_only_equal_weights_complete_vector_9_r_min.npz",
+      "sha256": "c2e5844ecbe399003ddae494b5051cdd8e98e72e97fec295c736f8080587bc12",
+      "bytes": 1038522
+    },
+    {
+      "path": "00_audit/original_reference/16_MCDM_benchmarks/06_uncertainty_propagation/expected_EFA_only_equal_weights_complete_vector_9_N_eff_over_n.npz",
+      "sha256": "d8098175588142ce4f1e9f391202892a28b8ddba9e68b2e0e8e5df4347ccd279",
+      "bytes": 1119040
+    },
+    {
+      "path": "00_audit/original_reference/16_MCDM_benchmarks/06_uncertainty_propagation/expected_EFA_only_equal_weights_Y_free_complete_6_r_min.npz",
+      "sha256": "c7171190a051320096cad5f884d55ed2372fe7c281f6c57dd87d1f98d34fd0a4",
+      "bytes": 427178
+    },
+    {
+      "path": "00_audit/original_reference/16_MCDM_benchmarks/06_uncertainty_propagation/expected_EFA_only_equal_weights_Y_free_complete_6_N_eff_over_n.npz",
+      "sha256": "8a6940135b86c7475b174fa591e6c36b3eb6f629741ecabda0cace326c8e0ca3",
+      "bytes": 431364
+    },
+    {
+      "path": "00_audit/original_reference/16_MCDM_benchmarks/06_uncertainty_propagation/expected_EFA_only_equal_weights_new_6_r_min.npz",
+      "sha256": "efebbe5adafec6044687b68a055bdd7267049b52efc08ac0d9d6fc7f529f312d",
+      "bytes": 443792
+    },
+    {
+      "path": "00_audit/original_reference/16_MCDM_benchmarks/06_uncertainty_propagation/expected_EFA_only_equal_weights_new_6_N_eff_over_n.npz",
+      "sha256": "c9f751360d5788f249f9aef88bde0be2a8874d70306abda9c11b45bb57a2da10",
+      "bytes": 450531
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: software
+title: HESS-Discovery
+message: "Please cite this software and Computational screening and experimental characterization of higher-order high-entropy carbides."
+authors:
+  - family-names: Fernando
+    given-names: Ishan
+  - family-names: Poloni
+    given-names: Erik
+  - family-names: Reece
+    given-names: Michael
+  - family-names: Haq
+    given-names: Sajad
+  - family-names: Footer
+    given-names: Charles
+  - family-names: Hao
+    given-names: Yang
+repository-code: "https://github.com/IshanFernandoS/HESS-Discovery"
+license: MIT

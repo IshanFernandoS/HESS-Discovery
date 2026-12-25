@@ -1,0 +1,49 @@
+{
+  "matched_pair_ensemble": {
+    "orders": [
+      9,
+      10
+    ],
+    "seeds": [
+      42,
+      123,
+      2024,
+      2025,
+      2026
+    ],
+    "sweeps": 5000,
+    "all_20000_query_indices_verified": true,
+    "counts": {
+      "HEC10": {
+        "positive": 4654,
+        "tied": 11,
+        "negative": 335
+      },
+      "HEC9": {
+        "positive": 4683,
+        "tied": 39,
+        "negative": 278
+      }
+    }
+  },
+  "all_order_shortlist_ensemble": {
+    "orders": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "seeds": [
+      11,
+      23,
+      42,
+      71,
+      101
+    ],
+    "sweeps": 5000
+  },
+  "interpretation": "Different seed/scope ensembles; paired results must not be substituted for all-order shortlist draws."
+}
