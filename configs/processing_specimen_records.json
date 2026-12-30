@@ -1,0 +1,142 @@
+[
+  {
+    "record_id": "Qin2022_HEC9",
+    "Composition": "(CrHfMoNbTaTiVWZr)C9",
+    "doi": "10.1007/s40145-022-0594-2",
+    "reported_intended_metals_at_pct": {
+      "Ti": 4.68,
+      "Zr": 4.27,
+      "Hf": 3.18,
+      "V": 4.07,
+      "Nb": 4.23,
+      "Ta": 3.83,
+      "Cr": 4.48,
+      "Mo": 4.0,
+      "W": 3.91
+    },
+    "reported_other_elements_at_pct": {
+      "C": 49.54,
+      "O": 13.81
+    },
+    "nominal_metal_fractions": {
+      "Ti": 0.1111111111111111,
+      "Zr": 0.1111111111111111,
+      "Hf": 0.1111111111111111,
+      "V": 0.1111111111111111,
+      "Nb": 0.1111111111111111,
+      "Ta": 0.1111111111111111,
+      "Cr": 0.1111111111111111,
+      "Mo": 0.1111111111111111,
+      "W": 0.1111111111111111
+    },
+    "measurement_scope": "Specimen elemental/mapping summary; carbide matrix not isolated",
+    "source_locator": "Table 1, row HEC9; Sections 2, 3.1, 3.3 and Figs. 2/4",
+    "source_url": "https://doi.org/10.1007/s40145-022-0594-2",
+    "measurement_uncertainty": "Not reported for composition vector; no error bars inferred"
+  },
+  {
+    "record_id": "Qin2022_HEC9-5C",
+    "Composition": "(CrHfMoNbTaTiVWZr)C9",
+    "doi": "10.1007/s40145-022-0594-2",
+    "reported_intended_metals_at_pct": {
+      "Ti": 4.7,
+      "Zr": 4.16,
+      "Hf": 3.24,
+      "V": 4.04,
+      "Nb": 4.3,
+      "Ta": 4.03,
+      "Cr": 4.41,
+      "Mo": 3.99,
+      "W": 4.06
+    },
+    "reported_other_elements_at_pct": {
+      "C": 52.83,
+      "O": 10.24
+    },
+    "nominal_metal_fractions": {
+      "Ti": 0.1111111111111111,
+      "Zr": 0.1111111111111111,
+      "Hf": 0.1111111111111111,
+      "V": 0.1111111111111111,
+      "Nb": 0.1111111111111111,
+      "Ta": 0.1111111111111111,
+      "Cr": 0.1111111111111111,
+      "Mo": 0.1111111111111111,
+      "W": 0.1111111111111111
+    },
+    "measurement_scope": "Specimen elemental/mapping summary; carbide matrix not isolated",
+    "source_locator": "Table 1, row HEC9-5C; Sections 2, 3.1, 3.3 and Figs. 2/4",
+    "source_url": "https://doi.org/10.1007/s40145-022-0594-2",
+    "measurement_uncertainty": "Not reported for composition vector; no error bars inferred"
+  },
+  {
+    "record_id": "Qin2022_ht-HEC9",
+    "Composition": "(CrHfMoNbTaTiVWZr)C9",
+    "doi": "10.1007/s40145-022-0594-2",
+    "reported_intended_metals_at_pct": {
+      "Ti": 5.88,
+      "Zr": 5.89,
+      "Hf": 4.54,
+      "V": 3.93,
+      "Nb": 5.29,
+      "Ta": 5.12,
+      "Cr": 0.8,
+      "Mo": 3.76,
+      "W": 4.02
+    },
+    "reported_other_elements_at_pct": {
+      "C": 58.85,
+      "O": 1.92
+    },
+    "nominal_metal_fractions": {
+      "Ti": 0.1111111111111111,
+      "Zr": 0.1111111111111111,
+      "Hf": 0.1111111111111111,
+      "V": 0.1111111111111111,
+      "Nb": 0.1111111111111111,
+      "Ta": 0.1111111111111111,
+      "Cr": 0.1111111111111111,
+      "Mo": 0.1111111111111111,
+      "W": 0.1111111111111111
+    },
+    "measurement_scope": "Specimen elemental/mapping summary; carbide matrix not isolated",
+    "source_locator": "Table 3, row ht-HEC9; Sections 2, 3.1, 3.3 and Figs. 2/4",
+    "source_url": "https://doi.org/10.1007/s40145-022-0594-2",
+    "measurement_uncertainty": "Not reported for composition vector; no error bars inferred"
+  },
+  {
+    "record_id": "Qin2022_ht-HEC9-5C",
+    "Composition": "(CrHfMoNbTaTiVWZr)C9",
+    "doi": "10.1007/s40145-022-0594-2",
+    "reported_intended_metals_at_pct": {
+      "Ti": 5.01,
+      "Zr": 4.82,
+      "Hf": 4.09,
+      "V": 4.13,
+      "Nb": 4.45,
+      "Ta": 4.01,
+      "Cr": 3.63,
+      "Mo": 4.24,
+      "W": 4.12
+    },
+    "reported_other_elements_at_pct": {
+      "C": 61.04,
+      "O": 0.46
+    },
+    "nominal_metal_fractions": {
+      "Ti": 0.1111111111111111,
+      "Zr": 0.1111111111111111,
+      "Hf": 0.1111111111111111,
+      "V": 0.1111111111111111,
+      "Nb": 0.1111111111111111,
+      "Ta": 0.1111111111111111,
+      "Cr": 0.1111111111111111,
+      "Mo": 0.1111111111111111,
+      "W": 0.1111111111111111
+    },
+    "measurement_scope": "Specimen elemental/mapping summary; carbide matrix not isolated",
+    "source_locator": "Table 3, row ht-HEC9-5C; Sections 2, 3.1, 3.3 and Figs. 2/4",
+    "source_url": "https://doi.org/10.1007/s40145-022-0594-2",
+    "measurement_uncertainty": "Not reported for composition vector; no error bars inferred"
+  }
+]

@@ -1,0 +1,574 @@
+[
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/frozen_method_score_source.csv",
+    "sha256": "787ae1e5cdc66bd6c0fc44951585b2485ded8e69e8c454835bed875519f9956f"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/analyses/descriptor_support/inputs/descriptor_inputs.csv",
+    "sha256": "3d662209b706cbdeeb8fa2d2038c0e8b18da64f8234abe78a099c9d50b1aaee6"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/analyses/descriptor_support/inputs/descriptor_schema.json",
+    "sha256": "179e0b8fa6a569cea3913fe8bb5bb24278914e4a72fadf13ec25ae5e41622b5e"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/data/figure3/Figure3B_plotted_cation_profiles.csv",
+    "sha256": "2e0387b5d31efd81eb9d2012d6959f9829eb076f82f323c54d5ba8189e1c7835"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/basin_bic_search.csv",
+    "sha256": "8db581c37fb60451a8d666a1c4bf7e7ecbd602f7007551ba72410f421d27aa0e"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/basin_geometry.joblib",
+    "sha256": "7076feb43a7a5ad43f99c4a2efc3c6fa4a8a8cf2256051c4e05e04fb097fb7ca"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/basin_inputs.csv",
+    "sha256": "a749781f495ff9bd8805202b80442ec74dd0ad538b465ff6a80cd915acf5fdbb"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/element_features.csv",
+    "sha256": "33d7c39cf43b4bd4f90c9d4536983219bc743a4c4519c15b4e4e0e62b8aab0df"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/filter1_fit_settings.json",
+    "sha256": "4947b62bd93be5cdbfaa523c06a6d3cf98a5759e5a7ecf0de327b669e1b8dcc3"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/finetuned_checkpoint.pth",
+    "sha256": "1bfa6021665cd666bdfa4ab6449643f1d4e7ef7acfc9992bd7317a520fbc6473"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/gnn_training_protocol.json",
+    "sha256": "aab74b2f186528298a09472c2e3f67cba8d08f76043c6581473f5c102fe63a30"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/hec5_split.csv",
+    "sha256": "e9785f20c3fd7fd2807d40f55e66edbdff259f8972b312b3e003b595e86e4863"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/HEC5_training_targets.csv",
+    "sha256": "9882714b97789e5278ae645cdd8f6c4ca04dcdadb2d9107a3714930bd1a12e7f"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/hec6_predictions.csv",
+    "sha256": "e32439140e6066e87b2a20e4b51b94413bf7d7744edd07ad3b43433a1f2a62fa"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/hec6_validation_targets.csv",
+    "sha256": "20d8149b0f33e633a9a192b033da68781fef272bc451a6f920a86af4a2e27db5"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/holdout_predictions.csv",
+    "sha256": "8db877f2180a194b34df7128f7f268f18bfcc65b44ad8201aee71af2d672645a"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/original_checkpoint.pth",
+    "sha256": "1259b6a1423bfcbe00a99056e93f652ba7bd12af71cd356ed71bc2ff4da60b23"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/run_summary.json",
+    "sha256": "9b461dd2bb3d4cfad0965a2c54dce55b727baac44775c894c3dcce563c3a35da"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/release_artifacts/training_history.csv",
+    "sha256": "3d3de026075bc8a3039886f07fa40b04836a2f433de96b56aac71ff299374202"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/screening/candidate_pool_scores.csv",
+    "sha256": "2edf4cc9a19928de2657aac77515bb3b081c6c7ea3ecddafc6f5007fd3a8aa89"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/screening/frozen_scores_3301.csv",
+    "sha256": "6910026d38a464fe111ba862d61a9f64be709f9201d08fc29e14861d3bcbb0da"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_1/screening/retention_records.csv",
+    "sha256": "dc4d3f8d390600903e489c43feeed20cd283fc86b3ed2589f5e52dbdd18971c6"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/00_data_audit/source_data/Supplementary_Data_3/data/matrix_compositions.csv",
+    "sha256": "dda945a7b65a18e2f07d34672e818bab70e06fea6a1780a5832ac9653e348982"
+  },
+  {
+    "path": "validation/NPJ_BUDGET_DEPENDENT_VALIDATION/08_uncertainty_and_robustness/source_inputs/draw_columns.csv",
+    "sha256": "fc5f7bd1b3c990510ce110e32064bb41470518be52f9bfdd877efbea84943947"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/01_screening_baselines/candidate_scores.csv",
+    "sha256": "787ae1e5cdc66bd6c0fc44951585b2485ded8e69e8c454835bed875519f9956f"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/01_screening_baselines/cohort_metrics.csv",
+    "sha256": "71c0b2713ad8848e0ee273448264d18f69f3310bd19bcf8fe631b167cdf30e60"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/01_screening_baselines/leave_group_out.csv",
+    "sha256": "fc0842ccd5cc6bd4adfec66b74dd95404d77a4356fbb0585a4e198be717cfda7"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/01_screening_baselines/source_group_resampling_draws.csv",
+    "sha256": "80e9f38a2bf6aab351044489a78ece22ec0242caeaa84658f018a12549ca1b40"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/01_screening_baselines/source_group_resampling_summary.csv",
+    "sha256": "8106e7b3c32e489edcaaac71f311ad57ec05ae73c44d6a8c938eedc7d14629f2"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/03_overlap_free_validation/chemistry_source_overlap.csv",
+    "sha256": "1ecebd2e400641b4af26d7dd81e53c16f6df2b6296adcbba31624cd8ec24c30a"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/03_overlap_free_validation/phase_exclusion_candidate_scores.csv",
+    "sha256": "3d924dbd16dfb17c7419ce34a4de09e6e2927605df6be83d95a9af4988775348"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/03_overlap_free_validation/phase_exclusion_retention_associations.csv",
+    "sha256": "d3ecb68f6dd21d45f3c58fd6b07636afd30622b9742c1fc1e22eee90a31cbcde"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/03_overlap_free_validation/phase_scenario_audit.csv",
+    "sha256": "fe2dce79944d76a8afd03c92e2774884d53fbb57bbca2c595d572fa6c3d887e3"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/HEC_next_runs/inputs/configuration_energies.csv",
+    "sha256": "4056ba8f58a7301d2b1e748c5c98e15e643f5208020c6e0517a3400604ed89e6"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/HEC_next_runs/inputs/element_features.csv",
+    "sha256": "33d7c39cf43b4bd4f90c9d4536983219bc743a4c4519c15b4e4e0e62b8aab0df"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/HEC_next_runs/inputs/external_efa.csv",
+    "sha256": "05becde6f1ce2a6f766e8e237d8d89a926d83711533934ac237357e231c768ff"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/HEC_next_runs/inputs/frozen_scores_3301.csv",
+    "sha256": "6910026d38a464fe111ba862d61a9f64be709f9201d08fc29e14861d3bcbb0da"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/HEC_next_runs/inputs/gnn_training_protocol.json",
+    "sha256": "aab74b2f186528298a09472c2e3f67cba8d08f76043c6581473f5c102fe63a30"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/HEC_next_runs/inputs/hec5_split.csv",
+    "sha256": "e9785f20c3fd7fd2807d40f55e66edbdff259f8972b312b3e003b595e86e4863"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/HEC_next_runs/inputs/hec6_nested_grouped_cv.csv",
+    "sha256": "70c3277dde3e35241c1c8581df44d55e685ab8cd47d556d4ce92dd951f8d9e3d"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/HEC_next_runs/inputs/hec6_validation_targets.csv",
+    "sha256": "20d8149b0f33e633a9a192b033da68781fef272bc451a6f920a86af4a2e27db5"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/HEC_next_runs/inputs/model_resources.json",
+    "sha256": "1bc8721e849c9acbb1088dea061d4ca46250eee3fe8e98c62c4618d596e90f14"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/support_inputs/descriptor_inputs.csv",
+    "sha256": "3d662209b706cbdeeb8fa2d2038c0e8b18da64f8234abe78a099c9d50b1aaee6"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/04_hec5_only_gnn/support_inputs/descriptor_schema.json",
+    "sha256": "179e0b8fa6a569cea3913fe8bb5bb24278914e4a72fadf13ec25ae5e41622b5e"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/comparative_performance.csv",
+    "sha256": "80e1bf542b849f35023740bc80fd732f0e81c16de3623a508d6e803e04dd9d89"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/out_of_fold_predictions.csv",
+    "sha256": "334a602a1101e7bd71ec6426bc7ff9213a1e1aadfb476aeea9ce8d6c67eced86"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/archived_characterization_36.csv",
+    "sha256": "a82233ad0c80393c9ec05e8e470f222cf3efb8773e042876b23c403361b5ea27"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/expanded_literature.csv",
+    "sha256": "6dc60224b7764e710f62def7afac49d8d3151b20b6d39670bded0d36682619eb"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/fold_membership.csv",
+    "sha256": "2feb04c5c6662fbd32a65078bd5b45aa331b3f7f71c353e94ad8a0baf63ac074"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/phase_compilation_45.csv",
+    "sha256": "854a22458872df29658ae80941256bf4b2a139b9a44c02ef5b63d4a07677b024"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/data1/analyses/descriptor_support/inputs/descriptor_inputs.csv",
+    "sha256": "3d662209b706cbdeeb8fa2d2038c0e8b18da64f8234abe78a099c9d50b1aaee6"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/data1/analyses/descriptor_support/inputs/descriptor_schema.json",
+    "sha256": "179e0b8fa6a569cea3913fe8bb5bb24278914e4a72fadf13ec25ae5e41622b5e"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/data1/release_artifacts/basin_geometry.joblib",
+    "sha256": "7076feb43a7a5ad43f99c4a2efc3c6fa4a8a8cf2256051c4e05e04fb097fb7ca"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/data1/release_artifacts/hec5_split.csv",
+    "sha256": "e9785f20c3fd7fd2807d40f55e66edbdff259f8972b312b3e003b595e86e4863"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/data1/release_artifacts/hec6_validation_targets.csv",
+    "sha256": "20d8149b0f33e633a9a192b033da68781fef272bc451a6f920a86af4a2e27db5"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/data1/screening/candidate_pool_scores.csv",
+    "sha256": "2edf4cc9a19928de2657aac77515bb3b081c6c7ea3ecddafc6f5007fd3a8aa89"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/data1/screening/frozen_scores_3301.csv",
+    "sha256": "6910026d38a464fe111ba862d61a9f64be709f9201d08fc29e14861d3bcbb0da"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/05_filter1_benchmarks/inputs/data1/screening/retention_records.csv",
+    "sha256": "dc4d3f8d390600903e489c43feeed20cd283fc86b3ed2589f5e52dbdd18971c6"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/06_uncertainty_propagation/draw_columns.csv",
+    "sha256": "fc5f7bd1b3c990510ce110e32064bb41470518be52f9bfdd877efbea84943947"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/06_uncertainty_propagation/method_selection_stability.csv",
+    "sha256": "c28764881bcfd60e7f0e1e9b26eca0b121ca0fbfe39a98dc01f4f407db3a4188"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/06_uncertainty_propagation/uncertainty_calibration.csv",
+    "sha256": "ef04cfdb00ea2209829b92dc68486a642426a12dbf08b967763e76577ab2374c"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/06_uncertainty_propagation/uncertainty_error_records.csv",
+    "sha256": "e5a48b92ee30b42b8f14cb0836d27a587aa8c20faeb5810a4f09ab317f4736a6"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/candidate_pool_deletion/inputs/shared_deletion_masks.npz",
+    "sha256": "5015f66001d91d62eaa84a0479db3e973815d9f782df3f6e6d18ff74488db9e5"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/candidate_pool_deletion/inputs/single_sample_deletion_draws.csv",
+    "sha256": "6a0530352ed1faa0173b972d33aff62ac5dcc2be344ab21f8563b36459b0e0d3"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/candidate_pool_deletion/outputs/composition_rank_and_index_summary.csv",
+    "sha256": "0b3007f85a5e07a45f83b3fbdd8f9571dc417ff44880623838f2e0a933f867ac"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/candidate_pool_deletion/outputs/order_preservation_summary.csv",
+    "sha256": "4a5c4f822a6dc4a4847251aa0db7d40f7d51d69eb95e408d5bc74a48199f580f"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/candidate_pool_deletion/outputs/pool_query_scores.csv",
+    "sha256": "ae1160e1292bfd45884c037a52917b698001eea171c10a7f62909bb7f093e17d"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/candidate_pool_deletion/outputs/pool_sensitivity_summary.csv",
+    "sha256": "2403311b6cf2f534f03587710e651fc3f16f0c06032770b0f6774dadd9075a41"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/candidate_pool_deletion/outputs/rank_leave_one_out.csv",
+    "sha256": "44ab17b2965a2fb323e4631763e7abdd4452bc5c70f7e933cdef84eb3b51a2aa"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/descriptor_support/inputs/descriptor_inputs.csv",
+    "sha256": "3d662209b706cbdeeb8fa2d2038c0e8b18da64f8234abe78a099c9d50b1aaee6"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/descriptor_support/inputs/descriptor_schema.json",
+    "sha256": "179e0b8fa6a569cea3913fe8bb5bb24278914e4a72fadf13ec25ae5e41622b5e"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/filter1_support_sensitivity/beta_support/filter1_beta_support_sensitivity_candidates.csv",
+    "sha256": "d81326c26fcb059ebfc84448980d599392ab4d0f29b1aa205cfd84832555ac35"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/filter1_support_sensitivity/components/filter1_component_evidence.csv",
+    "sha256": "678936747026b55ff16af0e69d9477ca44340005d96cdf75ed718662d054dd06"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/filter1_support_sensitivity/pseudocount/experimental_candidate_alpha_sensitivity.csv",
+    "sha256": "16edf183fc67cd153c8e5f0732c4e7352a1f117fda197af1b18c48ceb8692a41"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/filter1_support_sensitivity/pseudocount/pseudocount_rank_stability.csv",
+    "sha256": "70c4de21462595ddec4d0d827aef29623e7ca588347bf03962defcebd79a9047"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/filter1_support_sensitivity/pseudocount/pseudocount_selected_set_stability.csv",
+    "sha256": "4ca1becc3fd18d149345e34cf5b6b24350cc59e688dab6c2d3d78dc97f596732"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/filter_ablation/phase_metrics.csv",
+    "sha256": "ec52b8ea1f6a5a8eb01944129c2f97c4c40d8434da59fb52b51189818a07bb06"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/gnn_dropout/results/candidate_rank_distributions.csv",
+    "sha256": "cbd25fd4f5b834d6c3a6c3f761fb0f88a5b2e1fbbdc151a45e65eff5af3cea5a"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/gnn_dropout/results/paired_difference_summary.csv",
+    "sha256": "2f95ba49bd7e8f761f44d85f525415e189f364df15c60a516b4a6e29eb89a341"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/hec6_checkpoint_selection/hec6_nested_grouped_cv.csv",
+    "sha256": "70c3277dde3e35241c1c8581df44d55e685ab8cd47d556d4ce92dd951f8d9e3d"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/hec6_checkpoint_selection/hec6_nested_leave_one_out_predictions.csv",
+    "sha256": "fcbfd348042d5a0c3bd83128d4001b33f513b758f47c0421f79d8370baf6353b"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/hec6_checkpoint_selection/hec6_nested_performance_summary.csv",
+    "sha256": "7856e79bcfc46a163bb8c594b71ddf9d0ed397d27bba9e200722fd1fa403433f"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/integration_limits/integration_limit_metrics.csv",
+    "sha256": "9b3af79bc916614a6c0e5fbb2c7fcfddc0284e0c74033ad859ffef9b90f7f7c8"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/phase_evaluation/hec6_phase_metrics.csv",
+    "sha256": "cc10a892092c0ae0d6c57010fa7e183c2cfe618fac8f5cae0a619ef977bafb25"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/phase_evaluation/hec6_phase_records.csv",
+    "sha256": "d5f5b23527e023d01f6ef0fe990e0fceb6ffe5d05064fc6b465a5e38eb39a747"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/pooled_pool_sensitivity/paired_correlations_by_draw.csv",
+    "sha256": "6f63cf32b19a4b7156a3f49d44efa73ade89e8b17a7655ed2fb05f817c3163cd"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/pooled_pool_sensitivity/summary_own_frequency.csv",
+    "sha256": "74d6fcadba42b6dea86136f99d359f75a07b3d23f647daeac434a3347eb72fa6"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/processing_routes/route_records.csv",
+    "sha256": "be9562efa2fddec9d25fc8d2714f8839e1e7c549e8bd88198b98dcea7a38a7db"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/selection_budget/outputs/pooled_budget_inclusion_weights.csv",
+    "sha256": "cad081c7d497691f5a299bf4856814bdb15b50e762384dde597d49b972ade71e"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/selection_budget/outputs/pooled_budget_summary.csv",
+    "sha256": "67ade6e3ec9f06df8c5c295bfcfb9d1bab85be83e30b9eb8d3edaa04db667add"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/selection_budget/outputs/within_order_budget_inclusion_weights.csv",
+    "sha256": "e313a91ad927104fe68daeb924c2b6aac77a83b483fee29773066bcadbc47c6b"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/analyses/selection_budget/outputs/within_order_budget_summary.csv",
+    "sha256": "324aeaa579699541d5e16a99d7d7b08cdb457288925f0c709f7ae45c875e42b4"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/data/cohorts/relationship_records.csv",
+    "sha256": "5e2823529ce2b9f3e642d7b14bf08b140d0773c4c78399513b71aa988897b01b"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/data/experimental/TableS12_matrix_composition.csv",
+    "sha256": "ec81034fc6d01973be2c6083da1c1497a76f5ab881777b154df9ac46f6800cb7"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/data/figure3/Figure3A_plotted_data.csv",
+    "sha256": "ffe89032c03581b20dbea296e3bbc1a142922a022d693d8d33864e9ec83144be"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/data/figure3/Figure3B_plotted_cation_profiles.csv",
+    "sha256": "2e0387b5d31efd81eb9d2012d6959f9829eb076f82f323c54d5ba8189e1c7835"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/data/figure4/Figure4C_composition_paths.csv",
+    "sha256": "d9cf822838f34ae59043fef7f8620084a68e770151bf946128edc7c4ea985a2e"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/data/figure4/paired_delta_summary.csv",
+    "sha256": "c79e1e28df570c966e56301b04166b10c9a859629c70fca56e2f5d0b62abc61f"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/data/figure4/panelB_draw_level_derived.csv",
+    "sha256": "738b928c6787716e7206e74d3b63ed38c1f1b9111489dd41ed51462c6a66fec6"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/data/figure4/panelB_summary_derived.csv",
+    "sha256": "77cb76459fce733c2ae30e05cb1b44706e0bec176d1a1b08696a8535fdee9ebc"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/data/figure4/query_indices_by_pass.csv",
+    "sha256": "97cdbacdbe48c775ec33b9efa742b8efe790c9c2089d62315d82bf050166336a"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/data/figure4/seed_summary.csv",
+    "sha256": "c85dc882dca4b2edba77cb8b4f227b150291cd97b15fad29378835ad587c021e"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/basin_bic_search.csv",
+    "sha256": "8db581c37fb60451a8d666a1c4bf7e7ecbd602f7007551ba72410f421d27aa0e"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/basin_geometry.joblib",
+    "sha256": "7076feb43a7a5ad43f99c4a2efc3c6fa4a8a8cf2256051c4e05e04fb097fb7ca"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/basin_inputs.csv",
+    "sha256": "a749781f495ff9bd8805202b80442ec74dd0ad538b465ff6a80cd915acf5fdbb"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/element_features.csv",
+    "sha256": "33d7c39cf43b4bd4f90c9d4536983219bc743a4c4519c15b4e4e0e62b8aab0df"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/filter1_fit_settings.json",
+    "sha256": "4947b62bd93be5cdbfaa523c06a6d3cf98a5759e5a7ecf0de327b669e1b8dcc3"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/finetuned_checkpoint.pth",
+    "sha256": "1bfa6021665cd666bdfa4ab6449643f1d4e7ef7acfc9992bd7317a520fbc6473"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/gnn_training_protocol.json",
+    "sha256": "aab74b2f186528298a09472c2e3f67cba8d08f76043c6581473f5c102fe63a30"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/hec5_split.csv",
+    "sha256": "e9785f20c3fd7fd2807d40f55e66edbdff259f8972b312b3e003b595e86e4863"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/HEC5_training_targets.csv",
+    "sha256": "9882714b97789e5278ae645cdd8f6c4ca04dcdadb2d9107a3714930bd1a12e7f"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/hec6_predictions.csv",
+    "sha256": "e32439140e6066e87b2a20e4b51b94413bf7d7744edd07ad3b43433a1f2a62fa"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/hec6_validation_targets.csv",
+    "sha256": "20d8149b0f33e633a9a192b033da68781fef272bc451a6f920a86af4a2e27db5"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/holdout_predictions.csv",
+    "sha256": "8db877f2180a194b34df7128f7f268f18bfcc65b44ad8201aee71af2d672645a"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/original_checkpoint.pth",
+    "sha256": "1259b6a1423bfcbe00a99056e93f652ba7bd12af71cd356ed71bc2ff4da60b23"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/run_summary.json",
+    "sha256": "9b461dd2bb3d4cfad0965a2c54dce55b727baac44775c894c3dcce563c3a35da"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/release_artifacts/training_history.csv",
+    "sha256": "3d3de026075bc8a3039886f07fa40b04836a2f433de96b56aac71ff299374202"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/screening/candidate_pool_scores.csv",
+    "sha256": "2edf4cc9a19928de2657aac77515bb3b081c6c7ea3ecddafc6f5007fd3a8aa89"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/screening/frozen_scores_3301.csv",
+    "sha256": "6910026d38a464fe111ba862d61a9f64be709f9201d08fc29e14861d3bcbb0da"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/screening/retention_records.csv",
+    "sha256": "dc4d3f8d390600903e489c43feeed20cd283fc86b3ed2589f5e52dbdd18971c6"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/screening/outputs/all_order_threshold_budgets.csv",
+    "sha256": "99e781c4009b99160388717ddcbb0dc9bf394b6b72290435f67d344f9cdc823e"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_1/screening/outputs/retention_per_record_baselines.csv",
+    "sha256": "7c8ea29f107a42ff8ec9d5392d5d9c7d05a7efd175644f25fef80e0f6996c051"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/publication_rank_metrics.csv",
+    "sha256": "d2ad5cd6fcd480a885b6df895b84f2f3dca27a64888d9c4566ce03001e209499"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/configurations.tar.gz",
+    "sha256": "891baebe0e1b1b4a3c9dc8494e0c92c30596d0876c4a601c45583c0455081039"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/model_resources.json",
+    "sha256": "1bc8721e849c9acbb1088dea061d4ca46250eee3fe8e98c62c4618d596e90f14"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/data/chgnet_hec6_new_pocc.csv",
+    "sha256": "61e9549fbed88d1e4201e6639477753b1843a954c9cb95e22620e865e4760601"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/data/hec6_chgnet_efa_vs_dft.csv",
+    "sha256": "f20a63a17fd998b8eff03d473803a15806964c822ea3f499ed7f4bde47212f63"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/data/hec6_mace_efa_vs_dft.csv",
+    "sha256": "bfc21c25caf5b0dfc4c12053594d01e2ef667f43ac7a2408722a4d8f264a471f"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/data/mace_hec6_new_pocc.csv",
+    "sha256": "d49de3b55d44989803c11592768de22ad28444cb8726c49274e3605e1d830c5d"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/representative_ensembles/data/configuration_energies.csv",
+    "sha256": "4056ba8f58a7301d2b1e748c5c98e15e643f5208020c6e0517a3400604ed89e6"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/representative_ensembles/data/external_efa.csv",
+    "sha256": "05becde6f1ce2a6f766e8e237d8d89a926d83711533934ac237357e231c768ff"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/representative_ensembles/hec6_representative_benchmark/data/hec6_reference_efa.csv",
+    "sha256": "bfc21c25caf5b0dfc4c12053594d01e2ef667f43ac7a2408722a4d8f264a471f"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/representative_ensembles/hec6_representative_benchmark/data/hec6_representative_configuration_energies.csv",
+    "sha256": "b3f70790fc38e49c7a3a30d0b53dec16f9d05179ca344e87cdfb9e4ac4839903"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/representative_ensembles/hec6_representative_benchmark/data/hec6_representative_efa.csv",
+    "sha256": "83b9e0a5b2959e2c8f5e7a0ad5ce754e7274dca48e9539faddd256df6985dd5c"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/representative_ensembles/hec6_representative_benchmark/tables/hec6_representative_metrics_by_N.csv",
+    "sha256": "8d4ad8e2705cb3d3107e9aea16ca75f6ae94467a273ec824468ca3cf413804be"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/representative_ensembles/hec6_representative_benchmark/tables/hec6_representative_vs_regenerated_pocc.csv",
+    "sha256": "1df73478669f566a7afd5a1e5c13fa4ea5160623a6373e3284b550fd1231db9d"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/representative_ensembles/tables/matched_pair_results.csv",
+    "sha256": "d8faa6260fbff4430245864aaf7a4187f27abe00c8ee2892cc1201219aa0002d"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/foundation_efa_validation/representative_ensembles/tables/order_specific_metrics.csv",
+    "sha256": "11f6c58830b226084d234a6926b51890bf706b90b9c0e3933b44b3cf5657ba7d"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/hec6_gnn_reference/hec6_nested_leave_one_out_predictions.csv",
+    "sha256": "fcbfd348042d5a0c3bd83128d4001b33f513b758f47c0421f79d8370baf6353b"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_2/hec6_gnn_reference/hec6_nested_performance_summary.csv",
+    "sha256": "7856e79bcfc46a163bb8c594b71ddf9d0ed397d27bba9e200722fd1fa403433f"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_3/data/matrix_compositions.csv",
+    "sha256": "dda945a7b65a18e2f07d34672e818bab70e06fea6a1780a5832ac9653e348982"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_3/data/sample_source_mapping.csv",
+    "sha256": "9a48acf58abc0edc2cda222c788b88fac2c7437c774d6e7b32d255bb2a7f184b"
+  },
+  {
+    "path": "validation/NPJ_COMPUTATIONAL_VALIDATION/reproducibility/source_data/Supplementary_Data_3/data/secondary_region_summary.csv",
+    "sha256": "f85091bf296d342a92c90ca0a96b4112709c19e3574aa56f0dd1a7f288719225"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "path": "Supplementary_Data_1/release_artifacts/basin_bic_search.csv",
+    "sha256": "8db581c37fb60451a8d666a1c4bf7e7ecbd602f7007551ba72410f421d27aa0e"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/basin_geometry.joblib",
+    "sha256": "7076feb43a7a5ad43f99c4a2efc3c6fa4a8a8cf2256051c4e05e04fb097fb7ca"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/basin_inputs.csv",
+    "sha256": "a749781f495ff9bd8805202b80442ec74dd0ad538b465ff6a80cd915acf5fdbb"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/element_features.csv",
+    "sha256": "33d7c39cf43b4bd4f90c9d4536983219bc743a4c4519c15b4e4e0e62b8aab0df"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/filter1_fit_settings.json",
+    "sha256": "4947b62bd93be5cdbfaa523c06a6d3cf98a5759e5a7ecf0de327b669e1b8dcc3"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/finetuned_checkpoint.pth",
+    "sha256": "1bfa6021665cd666bdfa4ab6449643f1d4e7ef7acfc9992bd7317a520fbc6473"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/gnn_training_protocol.json",
+    "sha256": "aab74b2f186528298a09472c2e3f67cba8d08f76043c6581473f5c102fe63a30"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/hec5_split.csv",
+    "sha256": "e9785f20c3fd7fd2807d40f55e66edbdff259f8972b312b3e003b595e86e4863"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/HEC5_training_targets.csv",
+    "sha256": "9882714b97789e5278ae645cdd8f6c4ca04dcdadb2d9107a3714930bd1a12e7f"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/hec6_predictions.csv",
+    "sha256": "e32439140e6066e87b2a20e4b51b94413bf7d7744edd07ad3b43433a1f2a62fa"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/hec6_validation_targets.csv",
+    "sha256": "20d8149b0f33e633a9a192b033da68781fef272bc451a6f920a86af4a2e27db5"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/holdout_predictions.csv",
+    "sha256": "8db877f2180a194b34df7128f7f268f18bfcc65b44ad8201aee71af2d672645a"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/original_checkpoint.pth",
+    "sha256": "1259b6a1423bfcbe00a99056e93f652ba7bd12af71cd356ed71bc2ff4da60b23"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/run_summary.json",
+    "sha256": "9b461dd2bb3d4cfad0965a2c54dce55b727baac44775c894c3dcce563c3a35da"
+  },
+  {
+    "path": "Supplementary_Data_1/release_artifacts/training_history.csv",
+    "sha256": "3d3de026075bc8a3039886f07fa40b04836a2f433de96b56aac71ff299374202"
+  }
+]

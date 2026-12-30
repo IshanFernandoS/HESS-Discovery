@@ -1,0 +1,241 @@
+[
+  {
+    "record_id": "Guo2023_As_prepared",
+    "Composition": "(HfNbTaTiZr)C5",
+    "doi": "10.1016/j.ceramint.2023.09.115",
+    "nominal_fractions": {
+      "Hf": 0.2,
+      "Ta": 0.2,
+      "Ti": 0.2,
+      "Nb": 0.2,
+      "Zr": 0.2
+    },
+    "reported_values": {
+      "Hf": 15.73,
+      "Ta": 22.78,
+      "Ti": 19.34,
+      "Nb": 27.77,
+      "Zr": 14.39
+    },
+    "scope": "identified HEC matrix phase by EDS",
+    "source_location": "Table 3 (HEC-phase metal vector); Section 3.1; Table 1 annealing; Section 2.1 processing",
+    "source_url": "https://www.researchgate.net/publication/373876105_Annealing_of_a_Hf02Ta02Ti02Nb02Zr02C_high-entropy_ceramic_up_to_2100_C_In-situ_removal_of_oxide_impurities_and_microstructural_modification",
+    "uncertainty_definition": "reported plus/minus; SD versus SE and EDS sampling count not established in accessible original text",
+    "processing": {
+      "precursors": "equimolar Hf/Ta/Ti/Nb/Zr metals and carbon; steel-ball mechanical activation then SHS",
+      "consolidation": "SPS",
+      "SPS_temperature_C": 1800,
+      "SPS_dwell_min": 10,
+      "SPS_uniaxial_pressure_MPa": 50,
+      "SPS_vacuum_Pa": 20,
+      "annealing_temperature_C": null,
+      "annealing_dwell_h": null,
+      "annealing_atmosphere": null
+    },
+    "phase_fractions_Table3_percent": {
+      "HEC_matrix": 91.54,
+      "HfZr_oxide": 4.14,
+      "pores_or_carbon": 4.32
+    }
+  },
+  {
+    "record_id": "Guo2023_HT2000_1",
+    "Composition": "(HfNbTaTiZr)C5",
+    "doi": "10.1016/j.ceramint.2023.09.115",
+    "nominal_fractions": {
+      "Hf": 0.2,
+      "Ta": 0.2,
+      "Ti": 0.2,
+      "Nb": 0.2,
+      "Zr": 0.2
+    },
+    "reported_values": {
+      "Hf": 18.58,
+      "Ta": 21.39,
+      "Ti": 18.9,
+      "Nb": 23.94,
+      "Zr": 17.19
+    },
+    "scope": "identified HEC matrix phase by EDS",
+    "source_location": "Table 3 (HEC-phase metal vector); Section 3.1; Table 1 annealing; Section 2.1 processing",
+    "source_url": "https://www.researchgate.net/publication/373876105_Annealing_of_a_Hf02Ta02Ti02Nb02Zr02C_high-entropy_ceramic_up_to_2100_C_In-situ_removal_of_oxide_impurities_and_microstructural_modification",
+    "uncertainty_definition": "reported plus/minus; SD versus SE and EDS sampling count not established in accessible original text",
+    "processing": {
+      "precursors": "equimolar Hf/Ta/Ti/Nb/Zr metals and carbon; steel-ball mechanical activation then SHS",
+      "consolidation": "SPS",
+      "SPS_temperature_C": 1800,
+      "SPS_dwell_min": 10,
+      "SPS_uniaxial_pressure_MPa": 50,
+      "SPS_vacuum_Pa": 20,
+      "annealing_temperature_C": 2000,
+      "annealing_dwell_h": 1,
+      "annealing_atmosphere": "vacuum to 1500 C, then Ar at positive pressure 3-4 kPa"
+    },
+    "phase_fractions_Table3_percent": {
+      "HEC_matrix": 95.82,
+      "HfZr_oxide": 0.21,
+      "pores_or_carbon": 3.97
+    }
+  },
+  {
+    "record_id": "Guo2023_HT2100_1",
+    "Composition": "(HfNbTaTiZr)C5",
+    "doi": "10.1016/j.ceramint.2023.09.115",
+    "nominal_fractions": {
+      "Hf": 0.2,
+      "Ta": 0.2,
+      "Ti": 0.2,
+      "Nb": 0.2,
+      "Zr": 0.2
+    },
+    "reported_values": {
+      "Hf": 19.25,
+      "Ta": 20.56,
+      "Ti": 18.46,
+      "Nb": 23.7,
+      "Zr": 18.03
+    },
+    "scope": "identified HEC matrix phase by EDS",
+    "source_location": "Table 3 (HEC-phase metal vector); Section 3.1; Table 1 annealing; Section 2.1 processing",
+    "source_url": "https://www.researchgate.net/publication/373876105_Annealing_of_a_Hf02Ta02Ti02Nb02Zr02C_high-entropy_ceramic_up_to_2100_C_In-situ_removal_of_oxide_impurities_and_microstructural_modification",
+    "uncertainty_definition": "reported plus/minus; SD versus SE and EDS sampling count not established in accessible original text",
+    "processing": {
+      "precursors": "equimolar Hf/Ta/Ti/Nb/Zr metals and carbon; steel-ball mechanical activation then SHS",
+      "consolidation": "SPS",
+      "SPS_temperature_C": 1800,
+      "SPS_dwell_min": 10,
+      "SPS_uniaxial_pressure_MPa": 50,
+      "SPS_vacuum_Pa": 20,
+      "annealing_temperature_C": 2100,
+      "annealing_dwell_h": 1,
+      "annealing_atmosphere": "vacuum to 1500 C, then Ar at positive pressure 3-4 kPa"
+    },
+    "phase_fractions_Table3_percent": {
+      "HEC_matrix": 95.24,
+      "HfZr_oxide": 0.2,
+      "pores_or_carbon": 4.56
+    }
+  },
+  {
+    "record_id": "Guo2023_HT2000_6",
+    "Composition": "(HfNbTaTiZr)C5",
+    "doi": "10.1016/j.ceramint.2023.09.115",
+    "nominal_fractions": {
+      "Hf": 0.2,
+      "Ta": 0.2,
+      "Ti": 0.2,
+      "Nb": 0.2,
+      "Zr": 0.2
+    },
+    "reported_values": {
+      "Hf": 19.55,
+      "Ta": 20.84,
+      "Ti": 19.04,
+      "Nb": 21.89,
+      "Zr": 18.67
+    },
+    "scope": "identified HEC matrix phase by EDS",
+    "source_location": "Table 3 (HEC-phase metal vector); Section 3.1; Table 1 annealing; Section 2.1 processing",
+    "source_url": "https://www.researchgate.net/publication/373876105_Annealing_of_a_Hf02Ta02Ti02Nb02Zr02C_high-entropy_ceramic_up_to_2100_C_In-situ_removal_of_oxide_impurities_and_microstructural_modification",
+    "uncertainty_definition": "reported plus/minus; SD versus SE and EDS sampling count not established in accessible original text",
+    "processing": {
+      "precursors": "equimolar Hf/Ta/Ti/Nb/Zr metals and carbon; steel-ball mechanical activation then SHS",
+      "consolidation": "SPS",
+      "SPS_temperature_C": 1800,
+      "SPS_dwell_min": 10,
+      "SPS_uniaxial_pressure_MPa": 50,
+      "SPS_vacuum_Pa": 20,
+      "annealing_temperature_C": 2000,
+      "annealing_dwell_h": 6,
+      "annealing_atmosphere": "vacuum to 1500 C, then Ar at positive pressure 3-4 kPa"
+    },
+    "phase_fractions_Table3_percent": {
+      "HEC_matrix": 84.78,
+      "HfZr_oxide": 0.17,
+      "pores_or_carbon": 15.05
+    }
+  },
+  {
+    "record_id": "Guo2023_HT2100_6",
+    "Composition": "(HfNbTaTiZr)C5",
+    "doi": "10.1016/j.ceramint.2023.09.115",
+    "nominal_fractions": {
+      "Hf": 0.2,
+      "Ta": 0.2,
+      "Ti": 0.2,
+      "Nb": 0.2,
+      "Zr": 0.2
+    },
+    "reported_values": {
+      "Hf": 19.41,
+      "Ta": 20.67,
+      "Ti": 18.91,
+      "Nb": 22.71,
+      "Zr": 18.3
+    },
+    "scope": "identified HEC matrix phase by EDS",
+    "source_location": "Table 3 (HEC-phase metal vector); Section 3.1; Table 1 annealing; Section 2.1 processing",
+    "source_url": "https://www.researchgate.net/publication/373876105_Annealing_of_a_Hf02Ta02Ti02Nb02Zr02C_high-entropy_ceramic_up_to_2100_C_In-situ_removal_of_oxide_impurities_and_microstructural_modification",
+    "uncertainty_definition": "reported plus/minus; SD versus SE and EDS sampling count not established in accessible original text",
+    "processing": {
+      "precursors": "equimolar Hf/Ta/Ti/Nb/Zr metals and carbon; steel-ball mechanical activation then SHS",
+      "consolidation": "SPS",
+      "SPS_temperature_C": 1800,
+      "SPS_dwell_min": 10,
+      "SPS_uniaxial_pressure_MPa": 50,
+      "SPS_vacuum_Pa": 20,
+      "annealing_temperature_C": 2100,
+      "annealing_dwell_h": 6,
+      "annealing_atmosphere": "vacuum to 1500 C, then Ar at positive pressure 3-4 kPa"
+    },
+    "phase_fractions_Table3_percent": {
+      "HEC_matrix": 82.25,
+      "HfZr_oxide": 0.19,
+      "pores_or_carbon": 17.56
+    }
+  },
+  {
+    "record_id": "Qin2020_HEC",
+    "Composition": "(HfNbTaTiZr)C5",
+    "doi": "10.1016/j.jeurceramsoc.2020.05.040",
+    "nominal_fractions": {
+      "Ti": 0.2,
+      "Zr": 0.2,
+      "Nb": 0.2,
+      "Hf": 0.2,
+      "Ta": 0.2
+    },
+    "reported_values": {
+      "Ti": 20.0,
+      "Zr": 21.0,
+      "Nb": 21.0,
+      "Hf": 18.0,
+      "Ta": 17.0,
+      "W": 3.0
+    },
+    "scope": "single-phase HEC end-member carbide phase, EDS metal basis",
+    "source_location": "Table 1 HEC end member; Sections 2.1-2.2 and 3.3; Fig.5",
+    "source_url": "https://patrickehopkins.com/wp-content/uploads/2020/12/qin2020aa.pdf",
+    "uncertainty_definition": "Table1 gives two-decimal formula fractions without SD; text states means/SD from multiple locations, but no numeric phase-composition SD transcribed from Fig.5",
+    "processing": {
+      "precursors": "equimolar TiC/ZrC/NbC/HfC/TaC plus about1wt% graphite; metal-basis stoichiometry specified in methods",
+      "high_energy_ball_milling_min": 100,
+      "milling_environment": "Ar; WC-lined jar and WC media; stearic acid lubricant",
+      "SPS_vacuum_Torr": 0.01,
+      "preholds_C_min": [
+        [
+          1400,
+          80
+        ],
+        [
+          1600,
+          80
+        ]
+      ],
+      "prehold_pressure_MPa": 5,
+      "peak_temperature_C": 2200,
+      "peak_dwell_min": 20,
+      "peak_pressure_MPa": 80
+    }
+  }
+]

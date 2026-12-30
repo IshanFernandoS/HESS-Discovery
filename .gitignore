@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv*/
+build/
+dist/
+.DS_Store
+/data/*
+/models/*
+/results/
+*.zip
+*.pth
+*.pt
+*.joblib
+*.npy
+*.npz
+
+# Local scientific outputs and credentials
+/work/
+/regression.csv
+.env
+.env.*
